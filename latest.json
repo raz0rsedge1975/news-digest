@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-28T19:00:14.547Z",
-  "timestamp": "28.11.2026, 20:00:14",
+  "generated": "2026-11-28T23:00:14.507Z",
+  "timestamp": "29.11.2026, 00:00:14",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Werkleiter von Tesla im Interview: „Deutschland ist ein guter Produktionsstandort“",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/was-macht-der-tesla-werkleiter-andre-thierig-wenn-autonome-fahrzeuge-keine-zulassung-bekommen-accg-201711989.html",
-          "summary": "Tesla will in Grünheide schon 2029 vollautonome Fahrzeuge bauen. Was macht Werkleiter André Thierig, wenn es bis dahin noch keine Zulassung gibt?",
+          "title": "Aufrüstung: Wo Merz Führung zeigt",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/wo-merz-fuehrung-zeigt-ukrainepolitik-gegen-die-mehrheit-201715699.html",
+          "summary": "In der Sicherheitspolitik regiert der Kanzler gegen eine Mehrheit in der Bevölkerung. Er sollte sich davon nicht beirren lassen, aber mehr für seinen Kurs werben.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/55b32382e246/w7764h4056x0y762o/46ecd7b2-e5b1-4fa8-8037-49f76990fd39-Tesla_apn0018.jpg/ohne-lenkrad-und-bremspedal-in.webp"
+          "image": "https://media0.faz.net/image/w1200h627/cf8620f9cdc9/w3000h1567x0y216o/202611/30e93646-f1bd-4ebf-8fd1-87371d05c6f1/bundeskanzler-friedrich-merz.webp"
         },
         {
           "title": "„Magdeburger Weg“: Wie der Streit über die AfD auf dem BSW-Parteitag eskalierte",
@@ -35,6 +35,14 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Sachsen-Anhalt: BSW sucht Nähe zur AfD und erfüllt Kreml-Traum",
+          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-sucht-naehe-zur-afd-und-erfuellt-kreml-traum-a-ada1b4b1-0f46-4fa1-9d0b-6773cf6d93b2#ref=rss",
+          "summary": "In Sachsen-Anhalt will das BSW mit der AfD zusammenarbeiten und behauptet gleichzeitig, sich abgrenzen zu wollen. Damit spielt die Partei vor allem Moskau in die Hände.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/89929074-4959-4761-9256-95828e455bbd_w1200_r1.778_fpx33.34_fpy50.jpg"
+        },
+        {
           "title": "Jean-Luc Mélenchon: Er gilt als Deutschlandhasser. Nun tritt Frankreichs linker Präsidentschaftsanwärter in Berlin auf – und lässt sich feiern",
           "url": "https://www.spiegel.de/ausland/jean-luc-melenchon-er-gilt-als-deutschlandhasser-nun-tritt-frankreichs-linker-praesidentschaftsanwaerter-in-berlin-auf-und-laesst-sich-feiern-a-b7b91ac4-567d-4169-99c1-6fbd69c68be6#ref=rss",
           "summary": "Der linksradikale Herausforderer von Marine Le Pen, Jean-Luc Mélenchon, hat schon häufiger gegen Deutsche gewettert. Bei seiner Buchvorstellung in Berlin wird er mit Parolen empfangen. Spitzen kann er trotzdem nicht lassen.",
@@ -43,20 +51,12 @@
           "image": "https://cdn.prod.www.spiegel.de/images/9935c15c-cf7a-402b-a97d-19e1b9f447aa_w1200_r1.778_fpx63.27_fpy54.99.jpg"
         },
         {
-          "title": "AfD: BSW lehnt Antrag auf schärfere Abgrenzung von AfD ab",
-          "url": "https://www.spiegel.de/politik/deutschland/afd-bsw-lehnt-antrag-auf-schaerfere-abgrenzung-von-afd-ab-a-7498235e-a24f-464f-92ef-8e1194d23ce7#ref=rss",
-          "summary": "Das BSW macht auch künftig gemeinsame Sache mit der AfD. Beim Bundesparteitag lehnte es eine Mehrheit ab, sich schärfer von der Partei zu distanzieren. Mehrere Delegierte, darunter Gründungsmitglied Klaus Ernst, erklärten ihren Parteiaustritt.",
+          "title": "Regierungsbildung in Israel: Benjamin Netanyahu will sich mit Gadi Eisenkot als Ministerpräsident abwechseln",
+          "url": "https://www.spiegel.de/ausland/regierungsbildung-in-israel-benjamin-netanyahu-will-sich-mit-gadi-eisenkot-als-ministerpraesident-abwechseln-a-7c2eef40-4759-479b-808a-2a66d3bb2eed#ref=rss",
+          "summary": "Oppositionsführer Gadi Eisenkot wirft Benjamin Netanyahu vor, die Regierungsbildung in Israel zu behindern. Nun hat sich der Ministerpräsident bereit erklärt, ihm den Chefposten zu überlassen – fürs Erste.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a0c13b2b-0cc0-44f1-9165-149f29590a9d_w1200_r1.778_fpx54.99_fpy50.jpg"
-        },
-        {
-          "title": "Neuwahl der SPD-Führung: Jusos wollen eine Frau an der SPD-Parteispitze",
-          "url": "https://www.spiegel.de/politik/neuwahl-der-spd-fuehrung-jusos-wollen-eine-frau-an-der-spd-parteispitze-a-9d29f033-6cef-4c60-95fb-d0581908b561#ref=rss",
-          "summary": "Die Jungpartei der SPD hat sich beim Bundeskongress in Bochum für eine weibliche Parteiführung ausgesprochen. Der bislang einzige Kandidat für den Vorsitz, Hubertus Heil, sorgt für wenig Begeisterung.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/427e2714-f3ca-4f89-8fb3-3e162d1fc286_w1200_r1.778_fpx49_fpy27.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/f567a9bf-29d1-4471-a408-86116e27996e_w1200_r1.778_fpx25_fpy46.jpg"
         }
       ]
     },
@@ -64,34 +64,42 @@
       "source": "Tagesschau",
       "headlines": [
         {
+          "title": "New York feiert 100. Thanksgiving-Parade nach",
+          "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+          "summary": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/b2006241-9d71-4c8b-a8f7-26240c4e5eb7/AAABoiPGNRY/AAABnSSvrFg/16x9-big/thanksgiving-parade-ny-100.jpg?width=1280"
+        },
+        {
+          "title": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
+          "summary": "Pfiffe, Buhrufe und Parteiaustritte teils via Saalmikrofon: Beim BSW-Bundesparteitag prallte Wagenknechts Idee vom \"Magdeburger Weg\" auf den Wunsch nach klarer Abgrenzung zur AfD. Durchgesetzt hat sich Wagenknecht - mit Folgen. Von A. Budweg.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/a406d49f-1aca-4f7f-b369-7a8a3a34052b/AAABoiOEeY8/AAABnSSvrFg/16x9-big/sahra-wagenknecht-216.jpg?width=1280"
+        },
+        {
           "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
           "url": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html",
           "summary": "Das BSW sucht die Nähe zur AfD - doch dort reagiert man wenig euphorisch. Niemand wisse, wofür das BSW stehe, sagt AfD-Politiker Brandner. Die Partei sei \"mausetot\". Die Linkspartei kommt zu einem ähnlichen Schluss.",
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/01cb0c35-c555-429e-ade1-781eea172886/AAABoiNlLB4/AAABnSSvrFg/16x9-big/bsw-338.jpg?width=1280"
-        },
-        {
-          "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-          "summary": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1. 200 abgefangene ukrainische Drohnen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/cd30ad73-f0a4-4cc3-969c-ee63344f69f8/AAABoiMD6s0/AAABnSSvrFg/16x9-big/ukraine-angriff-128.jpg?width=1280"
-        },
-        {
-          "title": "Warum die Preise wieder stärker steigen könnten",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
-          "summary": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher zu? Von Steffen Clement.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/14591859-4796-4616-bc32-eb16d038e30f/AAABoekDiJs/AAABnSSvrFg/16x9-big/inflation-310.jpg?width=1280"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Schweiz stimmt über Waffenexporte ab – Rheinmetall bangt um Milliarden",
+          "url": "https://www.telepolis.de/article/Schweiz-stimmt-ueber-Waffenexporte-ab-Rheinmetall-bangt-um-Milliarden-11541722.html",
+          "summary": "Berlin ist der größte Kunde, Rheinmetall der größte Lieferant. Der Ukraine hilft eine Lockerung trotzdem nicht – vorerst.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/9/4/rheinmetall-logo-e174118bc1d0a961.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+        },
         {
           "title": "Ökonom Schularick: VW an China verkaufen, „solange wir noch was für die kriegen“",
           "url": "https://www.telepolis.de/article/Oekonom-Schularick-VW-an-China-verkaufen-solange-wir-noch-was-fuer-die-kriegen-11541662.html",
@@ -107,14 +115,6 @@
           "source": "Telepolis",
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/3/5/shutterstock_2070351383-613edbd7f84fefeb.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "Rente mit 63: Mehr als jeder Vierte könnte seinen Anspruch verlieren",
-          "url": "https://www.telepolis.de/article/Rente-mit-63-vor-dem-Aus-Was-das-fuer-Juengere-und-die-Aktienrente-bedeutet-11464823.html",
-          "summary": "Minister Schweitzer (SPD) will Arbeitslosengeld und Krankengeld aus den 45 Beitragsjahren streichen. Ab Jahrgang 1964 drohen spürbare Einbußen.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/7/0/9/7/5/shutterstock_2214390101-f354cf64b3187b78.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         }
       ]
     },
@@ -122,25 +122,25 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "8:1 gegen Schalke 04: In Paderborn singen sie „Zieht den Bayern die Leserhosen aus“",
-          "url": "https://www.sueddeutsche.de/sport/paderborn-schalke-bundesliga-li.3587717",
-          "summary": "Schalke erlebt beim Aufsteiger ein königsblaues Inferno und eine der schlimmsten Pleiten der Vereinsgeschichte – Trainer Muslic findet deutliche Worte. Paderborn fühlt sich bereit für höhere Aufgaben.",
+          "title": "Bundesliga: Union Berlin trennt sich von Trainer Lustrinelli",
+          "url": "https://www.sueddeutsche.de/sport/union-trainer-trennung-lustrinelli-heldt-li.3587754",
+          "summary": "Nach der Niederlage in Mainz ist für den Schweizer Schluss. Die Köpenicker stellen sich auch in der sportlichen Leitung neu auf, Geschäftsführer Horst Heldt muss im Sommer gehen.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Newsblog zu Nahost: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
-          "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-news-israel-netanjahu-eisenkot-angebot-abwechseln-regierungsfuehrung-li.3586371",
-          "summary": "Das „Ausmaß der existenziellen Bedrohung“ mache seine Beteiligung notwendig, erklärte Netanjahu. Im Westjordanland gibt es Verletzte bei erneuten Siedlerangriffen. Im Golf von Oman hat das US-Militär ein Handelsschiff angegriffen.",
+          "title": "RTL-Weihnachtsshow: Advent, Advent, das LED-Feuer brennt",
+          "url": "https://www.sueddeutsche.de/medien/punkt-12-rtl-weihnachten-katja-burkard-fernsehen-li.3587275",
+          "summary": "Drei Stunden brachiale Weihnachtsstimmung: RTL eröffnet den Advent erstmals mit einer Spezialausgabe des Mittagsmagazins „Punkt 12“. Es wird gebacken, gesungen – und vor allem ziemlich schamlos geworben.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "AfD-Kurs des BSW: Mit Vernunft hat das nichts zu tun",
-          "url": "https://www.sueddeutsche.de/meinung/bsw-afd-sahra-wagenknecht-kommentar-parteitag-brandmauer-li.3587667",
-          "summary": "Das BSW kann sich nicht dazu durchringen, sich von der AfD abzugrenzen. Parteigründerin Sahra Wagenknecht schickt ihre Partei damit auf einen Kurs, der fatale Folgen haben kann.",
+          "title": "Krieg in der Ukraine: Selenskij weitet Zensur aus: Keine Berichte über Schäden an kritischer Infrastruktur",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kritik-selenskij-zensur-kiew-klitschko-verletzte-li.3585810",
+          "summary": "In Kiew sind bei neuen russischen Angriffen eine Frau getötet und vier Menschen verletzt worden. Der ukrainische Angriff auf ein russisches Kriegsschiff in Libyen erfolgte laut Selenskij ohne Absprache mit Verbündeten.",
           "source": "SZ",
           "paywall": false,
           "image": null
