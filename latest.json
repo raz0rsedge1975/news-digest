@@ -1,10 +1,18 @@
 {
-  "generated": "2026-11-29T03:00:16.129Z",
-  "timestamp": "29.11.2026, 04:00:16",
+  "generated": "2026-11-29T07:00:17.451Z",
+  "timestamp": "29.11.2026, 08:00:17",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Liveblog Nahost: Iran nutzte offenbar Starlink bei Angriffen auf US-Truppen",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-usa-wehren-offenbar-drohnen-an-militaerbasis-ab-iran-unter-verdacht-faz-200583539.html",
+          "summary": "Elon Musk wurde laut „Washington Post“ über unerlaubte Nutzung informiert +++ USA wehren Drohnen an Militärbasis ab – Iran unter Verdacht +++ Ärzte-ohne-Grenzen-Mitarbeiter in Gaza getötet +++ alle Entwicklungen im Liveblog",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/ff7a7c165ae0/w5314h2776x0y383o/202610/d3c232d0-f866-4c36-94c3-74ead8685d9b/eine-antenne-des-satelliten.webp"
+        },
         {
           "title": "Aufrüstung: Wo Merz Führung zeigt",
           "url": "https://www.faz.net/aktuell/politik/ukraine/wo-merz-fuehrung-zeigt-ukrainepolitik-gegen-die-mehrheit-201715699.html",
@@ -20,14 +28,6 @@
           "source": "FAZ",
           "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/4d4c5e7ae349/w5200h2717x0y223o/4da14aee-7f77-451e-98d3-22a825c425c0-201717355Gomm3_24.jpg/sahra-wagenknecht-am-samstag.webp"
-        },
-        {
-          "title": "Deutschland Liveblog: BSW lehnt schärfere Abgrenzung gegen AfD ab",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-bsw-lehnt-schaerfere-abgrenzung-gegen-afd-ab-faz-110093143.html",
-          "summary": "Mehrere Delegierte und prominente Mitglieder erklären Parteiaustritt +++ Wagenknecht will „Zeitfenster für Zusammenarbeit“ mit der AfD nutzen +++ Scharfe Kritik der Union am Gesetzentwurf zur Rente +++ alle Entwicklungen im Liveblog",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/665c56f7b653/w5200h2717x0y198o/0efad156-ebac-489f-ae7f-caeb32cd34f6-201717355Gomm3_36.jpg/abstimmung-leitantrag.webp"
         }
       ]
     },
@@ -35,12 +35,20 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Sachsen-Anhalt: BSW sucht Nähe zur AfD und erfüllt Kreml-Traum",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-sucht-naehe-zur-afd-und-erfuellt-kreml-traum-a-ada1b4b1-0f46-4fa1-9d0b-6773cf6d93b2#ref=rss",
-          "summary": "In Sachsen-Anhalt will das BSW mit der AfD zusammenarbeiten und behauptet gleichzeitig, sich abgrenzen zu wollen. Damit spielt die Partei vor allem Moskau in die Hände.",
+          "title": "Spanien vor der Wahl: Wie viel Franco steckt in Santiago Abascal?",
+          "url": "https://www.spiegel.de/ausland/spanien-vor-der-wahl-wie-gefaehrlich-ist-vox-chef-santiago-abascal-a-43d1646c-c1df-4092-818a-7a5fbc2af4a6#ref=rss",
+          "summary": "Spanien wählt. Liegen die Umfragen richtig, hat der Chef der rechtsradikalen Partei Vox eine Chance auf eine Regierungsbeteiligung, zwölf Jahre nach ihrer Gründung. Wer ist dieser Santiago Abascal?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/89929074-4959-4761-9256-95828e455bbd_w1200_r1.778_fpx33.34_fpy50.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/696a0e0b-f747-4495-a848-966ff9168472_w1200_r1.778_fpx53_fpy94.jpg"
+        },
+        {
+          "title": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
+          "url": "https://www.spiegel.de/ausland/iran-militaer-soll-starlink-fuer-angriffe-auf-us-truppen-genutzt-haben-a-f885d5ea-15cf-43d6-9829-062d94477d19#ref=rss",
+          "summary": "Elon Musks Satellitendienst wurde laut »Washington Post« vom iranischen Militär für Attacken auf US-Ziele eingesetzt. Demnach soll der Techmogul äußerst ungehalten auf diese Neuigkeit reagiert haben.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/e8546f16-ae15-497c-bbb0-74afa4da2d43_w1200_r1.778_fpx49_fpy58.jpg"
         },
         {
           "title": "Jean-Luc Mélenchon: Er gilt als Deutschlandhasser. Nun tritt Frankreichs linker Präsidentschaftsanwärter in Berlin auf – und lässt sich feiern",
@@ -49,14 +57,6 @@
           "source": "Spiegel",
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/9935c15c-cf7a-402b-a97d-19e1b9f447aa_w1200_r1.778_fpx63.27_fpy54.99.jpg"
-        },
-        {
-          "title": "Regierungsbildung in Israel: Benjamin Netanyahu will sich mit Gadi Eisenkot als Ministerpräsident abwechseln",
-          "url": "https://www.spiegel.de/ausland/regierungsbildung-in-israel-benjamin-netanyahu-will-sich-mit-gadi-eisenkot-als-ministerpraesident-abwechseln-a-7c2eef40-4759-479b-808a-2a66d3bb2eed#ref=rss",
-          "summary": "Oppositionsführer Gadi Eisenkot wirft Benjamin Netanyahu vor, die Regierungsbildung in Israel zu behindern. Nun hat sich der Ministerpräsident bereit erklärt, ihm den Chefposten zu überlassen – fürs Erste.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/f567a9bf-29d1-4471-a408-86116e27996e_w1200_r1.778_fpx25_fpy46.jpg"
         }
       ]
     },
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-          "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-          "summary": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker treffen.",
+          "title": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+          "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+          "summary": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/7157fc29-5e0c-4186-94a6-0076a2abc558/AAABoiTwD8c/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-102.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/5fc6a3e3-33aa-4a3b-968b-b1ac96ef83fa/AAABoiXurIk/AAABnSSvrFg/16x9-big/taiwan-326.jpg?width=1280"
         },
         {
-          "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
-          "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
-          "summary": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5. 0 hat den Großraum Los Angeles erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.",
+          "title": "Was die Wahl in Spanien entscheiden könnte",
+          "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+          "summary": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/4f8d1df0-80ac-488a-80ab-58060a0c0d78/AAABoiT4QQ0/AAABnSSvrFg/16x9-big/erdbeben-326.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/f597938c-148d-4a34-9c0e-6ed5b6123039/AAABoiXnTBk/AAABnSSvrFg/16x9-big/wahlplakate-spanien-102.jpg?width=1280"
         },
         {
-          "title": "New York feiert 100. Thanksgiving-Parade nach",
-          "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
-          "summary": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+          "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+          "summary": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Becker und M.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/b2006241-9d71-4c8b-a8f7-26240c4e5eb7/AAABoiPGNRY/AAABnSSvrFg/16x9-big/thanksgiving-parade-ny-100.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/acdbeea1-e042-45c1-b0e3-0a580af1f17c/AAABoiWR-NQ/AAABnSSvrFg/16x9-big/colonida-dignidad-102.jpg?width=1280"
         }
       ]
     },
@@ -122,6 +122,14 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Großbritannien: Premier Burnham hat ein Öl-Problem",
+          "url": "https://www.sueddeutsche.de/politik/rosebank-grossbritannien-schottland-andy-burnham-oel-feld-li.3587070",
+          "summary": "Vor der Küste Schottlands liegt ein unerschlossenes Ölfeld. Die Frage, ob die Briten es nutzen sollen oder nicht, wird für den Regierungschef zum ersten Härtetest – auch innerhalb seiner Partei.",
+          "source": "SZ",
+          "paywall": false,
+          "image": null
+        },
+        {
           "title": "USA: Los Angeles verzeichnet Erdbeben der Stärke 5.0",
           "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-sturm-stromausfall-ostkueste-erdbeben-li.3578585",
           "summary": "Vor der Küste Südkaliforniens bebt die Erde. Das Epizentrum liegt unweit des internationalen Flughafens von Los Angeles. Schwere Schäden werden nicht gemeldet.",
@@ -133,14 +141,6 @@
           "title": "Bundesliga: Union Berlin trennt sich von Trainer Lustrinelli",
           "url": "https://www.sueddeutsche.de/sport/union-trainer-trennung-lustrinelli-heldt-li.3587754",
           "summary": "Nach der Niederlage in Mainz ist für den Schweizer Schluss. Die Köpenicker stellen sich auch in der sportlichen Leitung neu auf, Geschäftsführer Horst Heldt muss im Sommer gehen.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "RTL-Weihnachtsshow: Advent, Advent, das LED-Feuer brennt",
-          "url": "https://www.sueddeutsche.de/medien/punkt-12-rtl-weihnachten-katja-burkard-fernsehen-li.3587275",
-          "summary": "Drei Stunden brachiale Weihnachtsstimmung: RTL eröffnet den Advent erstmals mit einer Spezialausgabe des Mittagsmagazins „Punkt 12“. Es wird gebacken, gesungen – und vor allem ziemlich schamlos geworben.",
           "source": "SZ",
           "paywall": false,
           "image": null
