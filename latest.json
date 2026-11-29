@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T23:00:14.507Z",
-  "timestamp": "29.11.2026, 00:00:14",
+  "generated": "2026-11-29T03:00:16.129Z",
+  "timestamp": "29.11.2026, 04:00:16",
   "news": [
     {
       "source": "FAZ",
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
+          "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+          "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+          "summary": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker treffen.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/7157fc29-5e0c-4186-94a6-0076a2abc558/AAABoiTwD8c/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-102.jpg?width=1280"
+        },
+        {
+          "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
+          "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+          "summary": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5. 0 hat den Großraum Los Angeles erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/4f8d1df0-80ac-488a-80ab-58060a0c0d78/AAABoiT4QQ0/AAABnSSvrFg/16x9-big/erdbeben-326.jpg?width=1280"
+        },
+        {
           "title": "New York feiert 100. Thanksgiving-Parade nach",
           "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
           "summary": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/b2006241-9d71-4c8b-a8f7-26240c4e5eb7/AAABoiPGNRY/AAABnSSvrFg/16x9-big/thanksgiving-parade-ny-100.jpg?width=1280"
-        },
-        {
-          "title": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
-          "summary": "Pfiffe, Buhrufe und Parteiaustritte teils via Saalmikrofon: Beim BSW-Bundesparteitag prallte Wagenknechts Idee vom \"Magdeburger Weg\" auf den Wunsch nach klarer Abgrenzung zur AfD. Durchgesetzt hat sich Wagenknecht - mit Folgen. Von A. Budweg.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/a406d49f-1aca-4f7f-b369-7a8a3a34052b/AAABoiOEeY8/AAABnSSvrFg/16x9-big/sahra-wagenknecht-216.jpg?width=1280"
-        },
-        {
-          "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
-          "url": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html",
-          "summary": "Das BSW sucht die Nähe zur AfD - doch dort reagiert man wenig euphorisch. Niemand wisse, wofür das BSW stehe, sagt AfD-Politiker Brandner. Die Partei sei \"mausetot\". Die Linkspartei kommt zu einem ähnlichen Schluss.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/01cb0c35-c555-429e-ade1-781eea172886/AAABoiNlLB4/AAABnSSvrFg/16x9-big/bsw-338.jpg?width=1280"
         }
       ]
     },
@@ -122,6 +122,14 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "USA: Los Angeles verzeichnet Erdbeben der Stärke 5.0",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-sturm-stromausfall-ostkueste-erdbeben-li.3578585",
+          "summary": "Vor der Küste Südkaliforniens bebt die Erde. Das Epizentrum liegt unweit des internationalen Flughafens von Los Angeles. Schwere Schäden werden nicht gemeldet.",
+          "source": "SZ",
+          "paywall": false,
+          "image": null
+        },
+        {
           "title": "Bundesliga: Union Berlin trennt sich von Trainer Lustrinelli",
           "url": "https://www.sueddeutsche.de/sport/union-trainer-trennung-lustrinelli-heldt-li.3587754",
           "summary": "Nach der Niederlage in Mainz ist für den Schweizer Schluss. Die Köpenicker stellen sich auch in der sportlichen Leitung neu auf, Geschäftsführer Horst Heldt muss im Sommer gehen.",
@@ -133,14 +141,6 @@
           "title": "RTL-Weihnachtsshow: Advent, Advent, das LED-Feuer brennt",
           "url": "https://www.sueddeutsche.de/medien/punkt-12-rtl-weihnachten-katja-burkard-fernsehen-li.3587275",
           "summary": "Drei Stunden brachiale Weihnachtsstimmung: RTL eröffnet den Advent erstmals mit einer Spezialausgabe des Mittagsmagazins „Punkt 12“. Es wird gebacken, gesungen – und vor allem ziemlich schamlos geworben.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "Krieg in der Ukraine: Selenskij weitet Zensur aus: Keine Berichte über Schäden an kritischer Infrastruktur",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kritik-selenskij-zensur-kiew-klitschko-verletzte-li.3585810",
-          "summary": "In Kiew sind bei neuen russischen Angriffen eine Frau getötet und vier Menschen verletzt worden. Der ukrainische Angriff auf ein russisches Kriegsschiff in Libyen erfolgte laut Selenskij ohne Absprache mit Verbündeten.",
           "source": "SZ",
           "paywall": false,
           "image": null
