@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T23:00:18.129Z",
-  "timestamp": "30.11.2026, 00:00:18",
+  "generated": "2026-11-30T03:00:13.179Z",
+  "timestamp": "30.11.2026, 04:00:13",
   "news": [
     {
       "source": "FAZ",
@@ -35,12 +35,12 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Spanien-Wahl im Liveticker: Sánchez gesteht Wahlniederlage ein – rechtes Lager triumphiert",
+          "title": "Spanien-Wahl: Alberto Núñez Feijóo gewinnt, Pedro Sánchez abgewählt – die vier Lehren",
           "url": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss",
-          "summary": "In Spanien steht ein politischer Richtungswechsel bevor: Noch-Regierungschef Pedro Sánchez hat seinem Rivalen Feijóo zum Wahlsieg gratuliert – und spricht von einem »traurigen Tag für unser Land«. Die Entwicklungen in der Liveanalyse.",
+          "summary": "In Spanien triumphiert das rechte Lager, es profitierte vom Feindbild Sánchez. Künftig regiert wohl der Konservative Alberto Núñez Feijóo, er muss die Rechtsradikalen von Vox in Schach halten. Die vier Erkenntnisse zum Wahltag.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/3074a964-e180-485b-963e-4e92c6333b45_w1200_r1.778_fpx69.98_fpy50.99.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/2f824bcf-3434-4359-8fb6-a60337251c58_w1200_r1.778_fpx55_fpy41.jpg"
         },
         {
           "title": "AfD: FDP gibt Brandmauer bei Abstimmungen auf",
@@ -64,12 +64,12 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Spaniens Ministerpräsident Sánchez räumt Wahlniederlage ein",
+          "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
           "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
-          "summary": "Spaniens Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bei der vorgezogenen Parlamentswahl eingeräumt. Obwohl noch nicht alle Stimmen ausgezählt sind, liegt die konservative Volkspartei klar vorne.",
+          "summary": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/134ba352-d81b-4e60-aa69-0adc90474600/AAABoil8yd4/AAABnSSvrFg/16x9-big/pedro-sanchez-162.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/8b2c7d10-fa57-4022-b2f6-4b9e5a47796d/AAABoim3Xzs/AAABnSSvrFg/16x9-big/feijoo-112.jpg?width=1280"
         },
         {
           "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
@@ -122,6 +122,14 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Spanien: Konservative und Rechte gewinnen Parlamentswahl in Spanien",
+          "url": "https://www.sueddeutsche.de/politik/spanien-parlamentswahl-alberto-nunez-feijoo-pedro-sanchez-vox-li.3585470",
+          "summary": "Spanien rückt nach rechts. Der Chef der konservativen Volkspartei PP, Alberto Núñez Feijóo, wird den seit 2018 regierenden Sozialisten Pedro Sánchez als Premier ablösen. Der Preis dafür ist ein Bündnis mit den Rechtspopulisten der Partei Vox.",
+          "source": "SZ",
+          "paywall": false,
+          "image": null
+        },
+        {
           "title": "Spanien: Rechtsbündnis gewinnt Parlamentswahl",
           "url": "https://www.sueddeutsche.de/politik/wahl-spanien-pedro-sanchez-li.3588093",
           "summary": "87 Prozent der Stimmen sind ausgezählt. Ministerpräsident Pedro Sánchez und seine sozialistische Partei verlieren demnach die Mehrheit.",
@@ -133,14 +141,6 @@
           "title": "Schach-WM: Ein fataler Damentausch entscheidet die fünfte Partie",
           "url": "https://www.sueddeutsche.de/sport/schach-wm-partie-5-gukesh-dommaraju-javokhir-sindarov-niederlage-li.3588127",
           "summary": "Der erste Sieg bei der Schach-WM: Herausforderer Javokhir Sindarov schlägt nach zuvor vier Unentschieden Weltmeister Gukesh Dommaraju, dem ein schwerer Patzer unterläuft.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "Newsblog zu den Landtagswahlen: SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg",
-          "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-spd-protest-bundestag-fraktion-li.3540501",
-          "summary": "Die Abgeordneten wollen zum 8. Dezember mit Bussen nach Sachsen-Anhalt reisen. An dem Tag will sich AfD-Mann Ulrich Siegmund zum Ministerpräsidenten wählen lassen.",
           "source": "SZ",
           "paywall": false,
           "image": null
