@@ -1,33 +1,33 @@
 {
-  "generated": "2026-11-30T15:00:14.037Z",
-  "timestamp": "30.11.2026, 16:00:14",
+  "generated": "2026-11-30T19:00:16.005Z",
+  "timestamp": "30.11.2026, 20:00:16",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Streit um Erneuerbare: Koalition einigt sich auf EEG-Reform",
-          "url": "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html",
-          "summary": "Der Streit zwischen Union und SPD ist beendet. Die Einspeisevergütung für kleinere Anlagen wird nicht abgeschafft – die Koalition einigt sich auf das Erneuerbare-Energien-Gesetz EEG und das sogenannte Netzpaket. Das erfuhr die F. aus beiden Fraktionen.",
+          "title": "„Study Friends“ in Bremen: Zwanzig Stunden Schule im Monat, dafür keine Miete",
+          "url": "https://www.faz.net/aktuell/feuilleton/debatten/study-friends-in-bremen-mietfrei-wohnen-dafuer-im-unterricht-helfen-201719899.html",
+          "summary": "Ist es eine Bankrotterklärung im Angesicht des Lehrermangels oder ein smartes Tauschgeschäft für bessere Bildung? In einigen Stadtteilen Bremens helfen Studenten im Unterricht und entkommen damit der Wohnungsnot.",
           "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/9b4ef3389a1f/w2633h1375x0y190o/202610/43601.0.2637750131/verkaufen-weiterhin-ihren.webp"
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/e08576212eb4/w5746h3002x0y446o/0f3acd00-e2a9-4dd1-95b9-e06624d4779d-261118_PIL_Study-Friend_29.jpg/juuxuepn2znd.webp"
         },
         {
-          "title": "Libyen-Affäre: Berufungsgericht verurteilt Sarkozy zu fünf Jahren Haft",
-          "url": "https://www.faz.net/aktuell/politik/ausland/frankreich-berufungsgericht-verurteilt-nicolas-sarkozy-zu-fuenf-jahren-haft-201730240.html",
-          "summary": "Auch das Berufungsverfahren des früheren französischen Präsidenten endet mit einer Haftstrafe. Ins Gefängnis muss er aber vorerst nicht.",
+          "title": "Gefährdungslage: Polizei nimmt gesuchten Mann in Trier fest",
+          "url": "https://www.faz.net/aktuell/politik/inland/polizei-nimmt-gesuchten-mann-in-trier-fest-accg-201730702.html",
+          "summary": "Stundenlang war der Weihnachtsmarkt in Trier geschlossen. Dann wurde ein Mann festgenommen. -Informationen gehen die Behörden von einem religiösen Hintergrund aus.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/d1316129d31a/w7384h3858x0y532o/202611/00514809-1883-4128-8c9e-80ddc5da2337/nicolas-sarkozy-und-seine-frau.webp"
+          "image": "https://media0.faz.net/image/w1200h627/e569ab574652/w5587h2919x0y648o/202611/2d0570dd-ca7a-4dd9-8da7-f5df4b418c7b/polizisten-am-montag-in-trier.webp"
         },
         {
-          "title": "Urteil gegen Sarkozy: Sittenverfall in Frankreich",
-          "url": "https://www.faz.net/aktuell/politik/ausland/sarkozy-hat-vertrauen-verspielt-201730926.html",
-          "summary": "Der Mann, der als ehemaliger französischer Präsident als Garant der Verfassung galt, hat das Vertrauen der Wähler verraten. Damit entehrt Sarkozy das höchste Staatsamt.",
+          "title": "RHeinmetall und F-35: Deutschlands Beitrag zum amerikanischen Kampfjet",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/rheinmetall-baut-das-herzstueck-der-f-35-in-deutschland-201729564.html",
+          "summary": "Rheinmetall baut das „Herzstück“ für das amerikanische Kampfflugzeug F-35. Das Milliardenprojekt ist für Deutschland wichtig, um Partnerschaft mit den USA zu demonstrieren.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/e10054ad3ec7/w3975h2076x0y287o/202611/6d1f0abf-f073-4b3d-b0b7-b0eb88f80a6c/sarkozy-kommt-am-montag-im.webp"
+          "image": "https://www.faz.net/faz-share-logo.jpg"
         }
       ]
     },
@@ -35,28 +35,28 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "SpaceX: Astronomen warnen vor Folgen von Elon Musks KI-Megakonstellation",
+          "url": "https://www.spiegel.de/wissenschaft/weltall/spacex-astronomen-warnen-vor-folgen-von-elon-musks-ki-megakonstellation-a-e7774d43-6def-44aa-9309-4a7f8c29f535#ref=rss",
+          "summary": "Bis zu eine Million KI-Satelliten will Musk ins All schicken – und darf das nach der Genehmigung einer US-Behörde wohl auch. Was Astronomen, Raumfahrtexperten und Umweltschützer dazu sagen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/23642706-089c-4448-9b91-5777e0606905_w1200_r1.778_fpx33.26_fpy49.98.jpg"
+        },
+        {
+          "title": "News des Tages: Friedrich Merz beim Papst, Wahl in Spanien, Start-up Isar Aerospace",
+          "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-beim-papst-wahl-in-spanien-start-up-isar-aerospace-a-6742d4c0-5c68-4c28-b9f3-ee36af3da08b#ref=rss",
+          "summary": "Friedrich Merz holt sich göttlichen Beistand im Vatikan. In Spanien regieren künftig wahrscheinlich Rechtsradikale mit. Und: Markus Söder freut sich auf eine Riesenrakete aus Bayern. Das ist die Lage am Montagabend.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/535436ab-8012-4d12-a827-669204cdf2fd_w1200_r1.778_fpx69.99_fpy54.99.jpg"
+        },
+        {
           "title": "Rente: Alexander Schweitzers Vorstoß verschärft Konflikt in der Koalition",
           "url": "https://www.spiegel.de/politik/deutschland/rente-alexander-schweitzers-vorstoss-verschaerft-konflikt-in-der-koalition-a-409c13f5-8ecd-4e8f-96c2-34aa611bb9ff#ref=rss",
           "summary": "Der Vorstoß von Arbeitsminister Alexander Schweitzer zur Rente vergiftet das Klima in der Koalition. Die Union fürchtet, über den Tisch gezogen zu werden. Gleich mehrere Vorhaben der Regierung sind jetzt bedroht.",
           "source": "Spiegel",
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/90319d79-249f-4d4f-9bd1-6438a0a8c56a_w1200_r1.778_fpx41.24_fpy49.86.jpg"
-        },
-        {
-          "title": "Arzttermine: Was die neuen Regeln für Facharztbesuche von Kassenpatienten bedeuten",
-          "url": "https://www.spiegel.de/wirtschaft/arzttermine-was-die-neuen-regeln-fuer-facharztbesuche-von-kassenpatienten-bedeuten-a-ebb174c4-6fbe-4585-86e2-f0dea7a367ed#ref=rss",
-          "summary": "Vom neuen Jahr an wird es für gesetzlich Versicherte noch schwerer, an Facharzttermine zu kommen. Ist das noch Sparprogramm oder schon Erpressung?",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a3077c7f-dd7d-41c4-a231-150fdc929a9f_w1200_r1.778_fpx48.66_fpy48.99.jpg"
-        },
-        {
-          "title": "Corona-Impfung: Bund haftet laut BGH-Urteil bei möglichen Impffehlern",
-          "url": "https://www.spiegel.de/panorama/corona-impfung-bund-haftet-laut-bgh-urteil-bei-moeglichen-impffehlern-a-cd1485a1-4a0c-47e7-879b-9a0ec885468d#ref=rss",
-          "summary": "Bundesländer oder Bund? Gegen wen richten sich die Schadensersatzklagen bei Schäden nach einer Coronaimpfung? Der BGH sorgte nun für Klarheit.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/8542197a-6824-47bf-8400-fc9cb6dc604d_w1200_r1.778_fpx66.67_fpy50.jpg"
         }
       ]
     },
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Schweden: Kristersson wird wieder Ministerpräsident",
-          "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
-          "summary": "Seine Partei wurde nur zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
+          "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+          "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+          "summary": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/de13b30a-0e4b-4ae0-b319-ceff2d7fa190/AAABoiz3fW0/AAABnSSvrFg/16x9-big/schweden-kristersson-102.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/b0691a50-7dcd-4774-8248-3e071ed8893e/AAABoi2hl08/AAABnSSvrFg/16x9-big/nawrocki-142.jpg?width=1280"
         },
         {
-          "title": "Mit Motivation zu guten Leistungen",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html",
-          "summary": "Angela Schneider begeistert als Bio- und Chemie-Lehrerin am Heinrich-Heine-Gymnasium ihre Schüler für Naturwissenschaften. Sie wurde von ihnen nun für den deutschen Lehrkräftepreis nominiert. Von Teresa Peters.",
+          "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+          "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+          "summary": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna Giordano.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/80cddf46-4d29-4085-a8ea-31bf437c0819/AAABoiz0MxY/AAABnSSvrFg/16x9-big/lehrkraeftepreis-148.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/891f9ad2-0b41-44a9-a1a8-8bc17c5f30e5/AAABoi2TBd8/AAABnSSvrFg/16x9-big/merz-meloni-124.jpg?width=1280"
         },
         {
-          "title": "Preise und Steuern steigen - der Frust auch",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
-          "summary": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
+          "title": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+          "summary": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/9aba8fb8-65e9-42db-83b6-22fba4ba10e4/AAABoekEAaI/AAABnSSvrFg/16x9-big/inflation-312.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/1d1f22dd-02c5-4870-89ee-1e76283bf7f5/AAABoi2Iic0/AAABnSSvrFg/16x9-big/zerstoerung-kraftwerk-ukraine-102.jpg?width=1280"
         }
       ]
     },
@@ -122,25 +122,25 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Krieg in der Ukraine: Merz: Wir wollen keine ukrainischen Angriffe in der Ostsee",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-merz-ostsee-meloni-mittelmeer-li.3585810",
-          "summary": "Man habe das der Ukraine deutlich mitgeteilt, sagt der Bundeskanzler. Deutschland wolle keine Gefährdung der Seewege. Italiens Premier Meloni ergänzt, das gelte auch für das Mittelmeer.",
+          "title": "Rüstung: US-Kampfjets kommen auch vom Niederrhein",
+          "url": "https://www.sueddeutsche.de/wirtschaft/f-35-weeze-rheinmetall-pistorius-papperger-li.3586892",
+          "summary": "Rheinmetall baut beim Flughafen Weeze Rumpfteile für einen Tarnkappenjet. Firmenchef Papperger empfängt dort Verteidigungsminister Pistorius. Aber das Verhältnis zwischen Politik und Konzern war zuletzt nicht einfach.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Wahl in Spanien: Le Pen sieht eine „patriotische Welle“ über Europa hinwegrollen",
-          "url": "https://www.sueddeutsche.de/politik/spanien-wahl-2026-le-pen-pedro-sanchez-europaeische-union-weber-li.3588261",
-          "summary": "Die Niederlage von Pedro Sánchez bedeutet einen Rechtsruck für die ganze Europäische Union. Deren Fundament könnte bald ins Wanken geraten. Auch deutsche Europapolitiker melden sich zu Wort.",
+          "title": "Faber-Castell: Der Herr der Stifte",
+          "url": "https://www.sueddeutsche.de/wirtschaft/faber-castell-taro-nordheider-stifthersteller-familienunternehmen-li.3587077",
+          "summary": "Der neue Chef von Faber-Castell hat einen klaren und schwierigen Auftrag: das 265 Jahre alte Unternehmen größer machen und dabei die sensiblen Eigentümer nicht verschrecken.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Ruhestand mit 63: Was soll die ganze Aufregung über Minister Schweitzers Renten-Entwurf?",
-          "url": "https://www.sueddeutsche.de/meinung/rente-alexander-schweitzer-spd-union-kommentar-li.3587978",
-          "summary": "Die Union sollte sich nicht so haben, sie gab auch schon Unabgestimmtes an die Öffentlichkeit. Und überhaupt: Das Papier aus dem Arbeitsministerium taugt als Verhandlungsgrundlage.",
+          "title": "Heizen: Fernwärmeversorger erhöhen die Grundpreise",
+          "url": "https://www.sueddeutsche.de/wirtschaft/fernwaerme-2026-grundpreis-heizen-katherina-reiche-li.3586610",
+          "summary": "Die Unternehmen finanzieren damit auch ihre Investitionen ins Wärmenetz. Für Kunden könnte es schwerer werden, sich gegen überhöhte Fixkosten zu wehren.",
           "source": "SZ",
           "paywall": false,
           "image": null
