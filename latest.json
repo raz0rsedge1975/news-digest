@@ -1,39 +1,47 @@
 {
-  "generated": "2026-11-30T19:00:16.005Z",
-  "timestamp": "30.11.2026, 20:00:16",
+  "generated": "2026-11-30T23:00:14.620Z",
+  "timestamp": "1.12.2026, 00:00:14",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "„Study Friends“ in Bremen: Zwanzig Stunden Schule im Monat, dafür keine Miete",
-          "url": "https://www.faz.net/aktuell/feuilleton/debatten/study-friends-in-bremen-mietfrei-wohnen-dafuer-im-unterricht-helfen-201719899.html",
-          "summary": "Ist es eine Bankrotterklärung im Angesicht des Lehrermangels oder ein smartes Tauschgeschäft für bessere Bildung? In einigen Stadtteilen Bremens helfen Studenten im Unterricht und entkommen damit der Wohnungsnot.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/e08576212eb4/w5746h3002x0y446o/0f3acd00-e2a9-4dd1-95b9-e06624d4779d-261118_PIL_Study-Friend_29.jpg/juuxuepn2znd.webp"
-        },
-        {
-          "title": "Gefährdungslage: Polizei nimmt gesuchten Mann in Trier fest",
-          "url": "https://www.faz.net/aktuell/politik/inland/polizei-nimmt-gesuchten-mann-in-trier-fest-accg-201730702.html",
-          "summary": "Stundenlang war der Weihnachtsmarkt in Trier geschlossen. Dann wurde ein Mann festgenommen. -Informationen gehen die Behörden von einem religiösen Hintergrund aus.",
+          "title": "Umgang mit der AfD: Der Eiertanz um die Brandmauer",
+          "url": "https://www.faz.net/aktuell/politik/inland/der-eiertanz-um-die-brandmauer-zur-afd-201730532.html",
+          "summary": "BSW und FDP brechen mit einer unproduktiven Ausgrenzung der AfD. Die CDU verharrt hingegen in einer Glaubwürdigkeitsfalle. Zur Freude der AfD.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/e569ab574652/w5587h2919x0y648o/202611/2d0570dd-ca7a-4dd9-8da7-f5df4b418c7b/polizisten-am-montag-in-trier.webp"
+          "image": "https://media0.faz.net/image/w1200h627/9706d989aa7c/w4747h2480x158y136o/202609/43601.0.2577810643/wolfgang-kubicki.webp"
         },
         {
-          "title": "RHeinmetall und F-35: Deutschlands Beitrag zum amerikanischen Kampfjet",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/rheinmetall-baut-das-herzstueck-der-f-35-in-deutschland-201729564.html",
-          "summary": "Rheinmetall baut das „Herzstück“ für das amerikanische Kampfflugzeug F-35. Das Milliardenprojekt ist für Deutschland wichtig, um Partnerschaft mit den USA zu demonstrieren.",
+          "title": "Kompromiss gefunden?: In der Brandmauer-Frage geht ein Riss durch die FDP",
+          "url": "https://www.faz.net/aktuell/politik/inland/verhaeltnis-zur-afd-die-fdp-streitet-ueber-die-brandmauer-201729865.html",
+          "summary": "In der FDP wollen manche offener mit Vorschlägen der AfD umgehen. Andere sind strikt dagegen. Die Debatte kommt für die Partei zur Unzeit.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://www.faz.net/faz-share-logo.jpg"
+          "image": "https://media0.faz.net/image/w1200h627/82e05d04879d/w6144h3210x0y765o/202605/43601.0.2166861551/fdp-bundesparteitag-ende-mai.webp"
+        },
+        {
+          "title": "handel: Washington warnt vor Geschäften in China",
+          "url": "https://www.faz.net/aktuell/wirtschaft/washington-warnt-vor-geschaeften-in-china-201732220.html",
+          "summary": "Beschlagnahmen, Zwangslizenzen und Ausreiseverbote: Die US-Regierung warnt ungewöhnlich deutlich vor den Folgen neuer chinesischer Dekrete für US-Unternehmen.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/1c8c2edc7b11/w3600h1881x0y260o/202611/abec8978-cfa0-4f7e-a611-830ec56cbf36/praesident-donald-trump-und.webp"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "Schwarz-Rot: XXL-Gesetzespaket - ein Energie-Durchbruch, chaotisch kommuniziert",
+          "url": "https://www.spiegel.de/wirtschaft/soziales/schwarz-rot-xxl-gesetzespaket-ein-energie-durchbruch-chaotisch-kommuniziert-a-3819963e-36bc-4ab4-9093-c99af470559d#ref=rss",
+          "summary": "Die Koalition hat sich nach Monaten auf ein großes Energiepaket geeinigt. Wirtschaftsministerin Reiche muss einige Niederlagen hinnehmen. Der nächste Streit steht bereits bevor. Da geht es ums Tanken.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/e65768b7-8d65-4c05-b036-75ed4a13c7d8_w1200_r1.778_fpx37.35_fpy50.jpg"
+        },
         {
           "title": "SpaceX: Astronomen warnen vor Folgen von Elon Musks KI-Megakonstellation",
           "url": "https://www.spiegel.de/wissenschaft/weltall/spacex-astronomen-warnen-vor-folgen-von-elon-musks-ki-megakonstellation-a-e7774d43-6def-44aa-9309-4a7f8c29f535#ref=rss",
@@ -43,26 +51,26 @@
           "image": "https://cdn.prod.www.spiegel.de/images/23642706-089c-4448-9b91-5777e0606905_w1200_r1.778_fpx33.26_fpy49.98.jpg"
         },
         {
-          "title": "News des Tages: Friedrich Merz beim Papst, Wahl in Spanien, Start-up Isar Aerospace",
-          "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-beim-papst-wahl-in-spanien-start-up-isar-aerospace-a-6742d4c0-5c68-4c28-b9f3-ee36af3da08b#ref=rss",
-          "summary": "Friedrich Merz holt sich göttlichen Beistand im Vatikan. In Spanien regieren künftig wahrscheinlich Rechtsradikale mit. Und: Markus Söder freut sich auf eine Riesenrakete aus Bayern. Das ist die Lage am Montagabend.",
+          "title": "Trier: Kommilitonen machten Polizei auf Video von 22-jährigem Jordanier aufmerksam",
+          "url": "https://www.spiegel.de/panorama/justiz/trier-student-aus-jordanien-kommilitonen-machten-polizei-auf-video-von-ihm-aufmerksam-a-5b38289b-19c5-49a2-8164-5ca010432fa5#ref=rss",
+          "summary": "Ein Austauschstudent aus Jordanien hat offenbar einen Selbstmordanschlag geplant. In Trier gab es deswegen einen Großeinsatz der Polizei. SPIEGEL-Informationen zufolge entdeckten Kommilitonen ein verdächtiges Video von ihm.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/535436ab-8012-4d12-a827-669204cdf2fd_w1200_r1.778_fpx69.99_fpy54.99.jpg"
-        },
-        {
-          "title": "Rente: Alexander Schweitzers Vorstoß verschärft Konflikt in der Koalition",
-          "url": "https://www.spiegel.de/politik/deutschland/rente-alexander-schweitzers-vorstoss-verschaerft-konflikt-in-der-koalition-a-409c13f5-8ecd-4e8f-96c2-34aa611bb9ff#ref=rss",
-          "summary": "Der Vorstoß von Arbeitsminister Alexander Schweitzer zur Rente vergiftet das Klima in der Koalition. Die Union fürchtet, über den Tisch gezogen zu werden. Gleich mehrere Vorhaben der Regierung sind jetzt bedroht.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/90319d79-249f-4d4f-9bd1-6438a0a8c56a_w1200_r1.778_fpx41.24_fpy49.86.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/5caeceb5-d083-4923-944e-1366e3c1a0d9_w1200_r1.778_fpx43_fpy35.jpg"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+          "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+          "summary": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/e4301669-0b70-4115-b1bd-aab53ce65d96/AAABoi0GSBM/AAABnSSvrFg/16x9-big/sanchez-274.jpg?width=1280"
+        },
         {
           "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
           "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
@@ -78,20 +86,20 @@
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/891f9ad2-0b41-44a9-a1a8-8bc17c5f30e5/AAABoi2TBd8/AAABnSSvrFg/16x9-big/merz-meloni-124.jpg?width=1280"
-        },
-        {
-          "title": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
-          "summary": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/1d1f22dd-02c5-4870-89ee-1e76283bf7f5/AAABoi2Iic0/AAABnSSvrFg/16x9-big/zerstoerung-kraftwerk-ukraine-102.jpg?width=1280"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "„Das mag legitim sein“: Merz und Meloni lehnen Kiews Angriffe auf See ab",
+          "url": "https://www.telepolis.de/article/Das-mag-legitim-sein-Merz-und-Meloni-lehnen-Kiews-Angriffe-auf-See-ab-11543611.html",
+          "summary": "Rom nennt den Angriff in Bengasi eine Verletzung der Souveränität, Selenskyj entschuldigt sich. Warum Berlin eine Eskalation in der Ostsee fürchtet.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/9/5/6/shutterstock_2730896321-91a49781cb81a0bc.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+        },
         {
           "title": "Frankreich: Aus der rechten Mitte entspringt ein neuer Kandidat",
           "url": "https://www.telepolis.de/article/Frankreich-Aus-der-rechten-Mitte-entspringt-ein-neuer-Kandidat-11543069.html",
@@ -107,14 +115,6 @@
           "source": "Telepolis",
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/4/1/0/Poettinger-0cf93a29816b77dd.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "Kapitalrente: 30 Euro vom Lohn – was 25-Jährige dafür bekommen",
-          "url": "https://www.telepolis.de/article/Kapitalrente-30-Euro-vom-Lohn-was-25-Jaehrige-dafuer-bekommen-11542266.html",
-          "summary": "Ab 2028 geht ein neuer Rentenbeitrag vom Lohn ab. Was davon im Alter ankommt, regelt der Entwurf noch nicht. Wir haben nachgerechnet.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/2/6/6/rentenreform-kapitalrente-ungewissheit-13fec304a643f819.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;wat=1&amp;wat_gravity=northeast&amp;wat_scale=12&amp;wat_url=https%3A%2F%2Fwww.heise.de%2Ficons%2Fai-label-dark-de.png&amp;width=1200"
         }
       ]
     },
@@ -130,17 +130,17 @@
           "image": null
         },
         {
-          "title": "Faber-Castell: Der Herr der Stifte",
-          "url": "https://www.sueddeutsche.de/wirtschaft/faber-castell-taro-nordheider-stifthersteller-familienunternehmen-li.3587077",
-          "summary": "Der neue Chef von Faber-Castell hat einen klaren und schwierigen Auftrag: das 265 Jahre alte Unternehmen größer machen und dabei die sensiblen Eigentümer nicht verschrecken.",
+          "title": "USA: Iran soll Musks Satelliten für Angriffe auf US-Soldaten genutzt haben",
+          "url": "https://www.sueddeutsche.de/politik/iran-starlink-musk-space-x-ukraine-li.3588312",
+          "summary": "Laut Recherchen der „Washington Post“ hat das Regime in Teheran US-Soldaten mithilfe des Satellitensystems Starlink angegriffen. Elon Musks Unternehmen SpaceX weist die Berichte scharf zurück.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Heizen: Fernwärmeversorger erhöhen die Grundpreise",
-          "url": "https://www.sueddeutsche.de/wirtschaft/fernwaerme-2026-grundpreis-heizen-katherina-reiche-li.3586610",
-          "summary": "Die Unternehmen finanzieren damit auch ihre Investitionen ins Wärmenetz. Für Kunden könnte es schwerer werden, sich gegen überhöhte Fixkosten zu wehren.",
+          "title": "Faber-Castell: Der Herr der Stifte",
+          "url": "https://www.sueddeutsche.de/wirtschaft/faber-castell-taro-nordheider-stifthersteller-familienunternehmen-li.3587077",
+          "summary": "Der neue Chef von Faber-Castell hat einen klaren und schwierigen Auftrag: das 265 Jahre alte Unternehmen größer machen und dabei die sensiblen Eigentümer nicht verschrecken.",
           "source": "SZ",
           "paywall": false,
           "image": null
