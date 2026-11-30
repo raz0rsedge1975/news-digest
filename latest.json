@@ -1,10 +1,18 @@
 {
-  "generated": "2026-11-30T03:00:13.179Z",
-  "timestamp": "30.11.2026, 04:00:13",
+  "generated": "2026-11-30T07:00:14.782Z",
+  "timestamp": "30.11.2026, 08:00:14",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Regierungswechsel: Ohne die Rechtspopulisten geht in Spanien gar nichts",
+          "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-ohne-die-rechtspopulisten-koennen-die-konservativen-nicht-regieren-accg-201728895.html",
+          "summary": "Regierungswechsel in Spanien: Das rechte Lager überholt das linke von Ministerpräsident Pedro Sánchez ab. Welche Bedingungen stellen die Rechtspopulisten von Vox?",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/439908092cbc/w4987h2605x483y654o/202611/19159b5f-b49c-4f86-b262-143cae92652a/wahlsieger-alberto-n-ez-feij-o.webp"
+        },
         {
           "title": "Wahl in Spanien: Die Linke verliert ihre letzte Bastion in Europa",
           "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-pedro-sanchez-scheitert-die-rechten-uebernehmen-201728773.html",
@@ -14,20 +22,12 @@
           "image": "https://media0.faz.net/image/w1200h627/5ae6058988e7/w5886h3075x0y197o/202611/9fbf3636-8222-4813-bc5b-1677f059909f/anhaenger-mit-einem-portraet.webp"
         },
         {
-          "title": "Wahl in Spanien: Rechtes Lager aus PP und Vox siegt",
-          "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html",
-          "summary": "Bei der Parlamentswahl in Spanien geben historisch viele Menschen ihre Stimmen ab. Die Spanier stimmen für einen Regierungswechsel.",
+          "title": "Liveblog Nahost: Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-billigt-entsendung-einer-friedenstruppe-nach-gaza-faz-200583539.html",
+          "summary": "Das Mandat sei dabei auf eine einzige Mission begrenzt, teilte ⁠das Außenministerium mit +++ US-Militär: Auslegen iranischer Seeminen verhindert +++ SpaceX weist Starlink-Nutzung von Irans Militär zurück +++ alle Entwicklungen im Liveblog",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/54f904bdea76/w6000h3135x0y433o/202611/cd375e76-97bf-4df3-b129-ce39e9b81c44/anhaenger-der-rechtsextremen.webp"
-        },
-        {
-          "title": "Klimaschutz: Kommt jetzt die Renaissance von Öl und Gas?",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/cop31-gescheitert-rwe-haelt-an-erneuerbaren-fest-setzt-in-den-usa-auf-gas-201715256.html",
-          "summary": "Nach dem Scheitern der Klimakonferenz beteuern große Energiekonzerne, an ihren Ausbauplänen für Erneuerbare und Netze festzuhalten. Doch das Signal, dass Fossile allmählich teurer werden, hat einen weiteren Knacks bekommen.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/14adca45e1ea/w4103h2143x0y271o/202608/43601.0.2408558961/vor-helgoland-schon-in-betrieb.webp"
+          "image": "https://media0.faz.net/image/w1200h627/1f8bcb6f5a32/w2800h1463x0y202o/202610/43601.0.2765477952/palm-beach-us-praesident.webp"
         }
       ]
     },
@@ -35,28 +35,28 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Spanien-Wahl: Alberto Núñez Feijóo gewinnt, Pedro Sánchez abgewählt – die vier Lehren",
-          "url": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss",
-          "summary": "In Spanien triumphiert das rechte Lager, es profitierte vom Feindbild Sánchez. Künftig regiert wohl der Konservative Alberto Núñez Feijóo, er muss die Rechtsradikalen von Vox in Schach halten. Die vier Erkenntnisse zum Wahltag.",
+          "title": "Wahlen in Spanien: Wie weit rückt das Land unter Alberto Núñez Feijóo nach rechts",
+          "url": "https://www.spiegel.de/ausland/spanien-wie-weit-rueckt-das-land-unter-alberto-nunez-feijoo-nach-rechts-a-45484aed-1cb1-4e46-b0b3-16dd5c4e00db#ref=rss",
+          "summary": "Spanien hat entschieden: Alberto Núñez Feijóo soll neuer Ministerpräsident werden. Der Konservative und seine rechtsradikalen Partner werden das Land nach rechts rücken. Die Frage ist, wie weit.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/2f824bcf-3434-4359-8fb6-a60337251c58_w1200_r1.778_fpx55_fpy41.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/967e1b9a-f006-492d-a817-f6f1561a4104_w1200_r1.778_fpx63_fpy36.jpg"
         },
         {
-          "title": "AfD: FDP gibt Brandmauer bei Abstimmungen auf",
-          "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab#ref=rss",
-          "summary": "Die FDP darf ihre Vorhaben künftig auch mit Stimmen der AfD durchsetzen. Direkte Zusammenarbeit soll es aber weiterhin nicht geben.",
+          "title": "News: Wahlniederlage für Pedro Sánchez, das BSW will mit der AfD zusammenarbeiten, Prozessbeginn gegen philippinischen Ex-Präsidenten Duterte",
+          "url": "https://www.spiegel.de/politik/deutschland/news-wahlniederlage-fuer-pedro-sanchez-das-bsw-will-mit-der-afd-zusammenarbeiten-prozessbeginn-gegen-philippinischen-ex-praesidenten-duterte-a-a1e76bc2-1458-4c7d-9e5d-da30994bd6d4#ref=rss",
+          "summary": "Pedro Sánchez verliert die Wahl in Spanien. Das BSW will in Sachsen-Anhalt mit der AfD zusammenarbeiten. Prozess gegen den philippinischen Ex-Präsidenten. Das ist die Lage am Montagmorgen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/67b5eec4-cace-4233-9156-170fd151b046_w1200_r1.778_fpx31_fpy29.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/dd17189a-707c-4b57-af32-bf59855d3d25_w1200_r1.778_fpx28.09_fpy49.93.png"
         },
         {
-          "title": "Wahl in Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg",
-          "url": "https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056#ref=rss",
-          "summary": "Die mögliche Wahl eines AfD-Politikers zum Ministerpräsidenten wird wohl von Protesten mehrerer Bundestagsfraktionen begleitet. SPD, Grüne und Linke fahren einem Bericht zufolge am 8. Dezember nach Magdeburg.",
+          "title": "SPD: Hubertus Heil zeigt bei Caren Miosga sein Herz für die Jusos",
+          "url": "https://www.spiegel.de/kultur/tv/spd-hubertus-heil-zeigt-bei-caren-miosga-sein-herz-fuer-die-jusos-a-899b5530-b883-4dd9-b057-312b59475428#ref=rss",
+          "summary": "Hubertus Heil möchte SPD-Vorsitzender werden. Bei »Caren Miosga« antwortet er auf die Kritik der Jusos demütig und mit der passenden Klamottenwahl. Aber ob er deshalb als Kandidat des Neuanfangs durchgeht?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/65d64779-1edf-43d1-b067-8b17c7e1d452_w1200_r1.778_fpx44_fpy35.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/6d8a07de-bfb0-4c10-8da2-e35d658e6665_w1200_r1.778_fpx70_fpy49.jpg"
         }
       ]
     },
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
-          "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
-          "summary": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+          "title": "Marktbericht: DAX dürfte Erholungskurs fortsetzen",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+          "summary": "In der vergangenen Woche haben sich die Aktienmärkte nach dem KI-Crash wieder erholt. Trotzdem bleiben viele Marktbeobachter skeptisch. Vor den heutigen Inflationsdaten herrscht aber Optimismus.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/8b2c7d10-fa57-4022-b2f6-4b9e5a47796d/AAABoim3Xzs/AAABnSSvrFg/16x9-big/feijoo-112.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/637010d4-8a67-4354-8847-b316454ab453/AAABocSOaSA/AAABnSSvrFg/16x9-big/boerse-572.jpg?width=1280"
         },
         {
-          "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-          "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-          "summary": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+          "title": "Spaniens Konservative scheuen rechten Rand nicht",
+          "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
+          "summary": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/4fbc8467-3437-4ddb-92f6-a95e8131ec91/AAABoijs1V4/AAABnSSvrFg/16x9-big/spanien-feijoo-104.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/779e5fc1-b17b-495c-835a-00ae1beb0aa5/AAABoirECIA/AAABnSSvrFg/16x9-big/spanien-wahlparty-100.jpg?width=1280"
         },
         {
-          "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
-          "summary": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
+          "title": "Prozess am Internationalen Strafgerichtshof gegen Duterte startet",
+          "url": "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html",
+          "summary": "Für seinen blutigen \"Krieg gegen die Drogen\" wurde der ehemalige Präsident der Philippinen, Duterte, bekannt. Vor dem Internationalen Strafgerichtshof muss er sich nun für Tausende willkürliche Tötungen verantworten. Von Ulrich Mendgen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/beeec01a-3724-4c6d-9b79-9a3680abfcac/AAABoiiLEf0/AAABnSSvrFg/16x9-big/frei-200.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/ba20135c-82f5-4b36-a469-99db0029d27f/AAABoisZMYw/AAABnSSvrFg/16x9-big/duterte-protest-100.jpg?width=1280"
         }
       ]
     },
@@ -122,7 +122,15 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Spanien: Konservative und Rechte gewinnen Parlamentswahl in Spanien",
+          "title": "Hubertus Heil bei „Caren Miosga“: Die Bratwurst in stürmischen Zeiten",
+          "url": "https://www.sueddeutsche.de/medien/hubertus-heil-caren-miosga-spd-tv-kritik-parteivorsitz-li.3587882",
+          "summary": "Hat die SPD die Arbeiter verloren, weil sie Fleischesser ausgrenzt?  Nein, findet Hubertus Heil, der sich um den Parteivorsitz bewirbt, und versichert bei Caren Miosga: Am Grillstand der SPD wird sich so schnell nichts ändern.",
+          "source": "SZ",
+          "paywall": false,
+          "image": null
+        },
+        {
+          "title": "Regierungswechsel: Konservative und Rechte gewinnen Parlamentswahl in Spanien",
           "url": "https://www.sueddeutsche.de/politik/spanien-parlamentswahl-alberto-nunez-feijoo-pedro-sanchez-vox-li.3585470",
           "summary": "Spanien rückt nach rechts. Der Chef der konservativen Volkspartei PP, Alberto Núñez Feijóo, wird den seit 2018 regierenden Sozialisten Pedro Sánchez als Premier ablösen. Der Preis dafür ist ein Bündnis mit den Rechtspopulisten der Partei Vox.",
           "source": "SZ",
@@ -133,14 +141,6 @@
           "title": "Spanien: Rechtsbündnis gewinnt Parlamentswahl",
           "url": "https://www.sueddeutsche.de/politik/wahl-spanien-pedro-sanchez-li.3588093",
           "summary": "87 Prozent der Stimmen sind ausgezählt. Ministerpräsident Pedro Sánchez und seine sozialistische Partei verlieren demnach die Mehrheit.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "Schach-WM: Ein fataler Damentausch entscheidet die fünfte Partie",
-          "url": "https://www.sueddeutsche.de/sport/schach-wm-partie-5-gukesh-dommaraju-javokhir-sindarov-niederlage-li.3588127",
-          "summary": "Der erste Sieg bei der Schach-WM: Herausforderer Javokhir Sindarov schlägt nach zuvor vier Unentschieden Weltmeister Gukesh Dommaraju, dem ein schwerer Patzer unterläuft.",
           "source": "SZ",
           "paywall": false,
           "image": null
