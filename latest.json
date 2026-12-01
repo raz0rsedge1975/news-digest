@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T23:00:14.620Z",
-  "timestamp": "1.12.2026, 00:00:14",
+  "generated": "2026-12-01T03:00:13.679Z",
+  "timestamp": "1.12.2026, 04:00:13",
   "news": [
     {
       "source": "FAZ",
@@ -51,18 +51,26 @@
           "image": "https://cdn.prod.www.spiegel.de/images/23642706-089c-4448-9b91-5777e0606905_w1200_r1.778_fpx33.26_fpy49.98.jpg"
         },
         {
-          "title": "Trier: Kommilitonen machten Polizei auf Video von 22-jährigem Jordanier aufmerksam",
-          "url": "https://www.spiegel.de/panorama/justiz/trier-student-aus-jordanien-kommilitonen-machten-polizei-auf-video-von-ihm-aufmerksam-a-5b38289b-19c5-49a2-8164-5ca010432fa5#ref=rss",
-          "summary": "Ein Austauschstudent aus Jordanien hat offenbar einen Selbstmordanschlag geplant. In Trier gab es deswegen einen Großeinsatz der Polizei. SPIEGEL-Informationen zufolge entdeckten Kommilitonen ein verdächtiges Video von ihm.",
+          "title": "Trump-Regierung warnt US-Firmen vor neuen Gefahren in China",
+          "url": "https://www.spiegel.de/ausland/trump-regierung-warnt-us-firmen-vor-neuen-gefahren-in-china-a-db937eb9-4444-49fb-bd40-85df31685c67#ref=rss",
+          "summary": "Vor zwei Wochen hatte Donald Trump noch die guten Beziehungen zu Chinas Staatschef Xi Jinping betont. Jetzt berichtet die US-Regierung über Maßnahmen Pekings, die Aktivitäten amerikanischer Firmen vor Ort deutlich riskanter machen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/5caeceb5-d083-4923-944e-1366e3c1a0d9_w1200_r1.778_fpx43_fpy35.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/bf21a8e0-202b-456d-9933-46d230bed748_w1200_r1.778_fpx40_fpy37.jpg"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Schweigen nach Rentengesprächen im Kanzleramt",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
+          "summary": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/7f39a980-ee67-4f4e-bd12-29fd9bb1099d/AAABoi8EmDo/AAABnSSvrFg/16x9-big/kanzleramt-334.jpg?width=1280"
+        },
         {
           "title": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
           "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
@@ -78,14 +86,6 @@
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/b0691a50-7dcd-4774-8248-3e071ed8893e/AAABoi2hl08/AAABnSSvrFg/16x9-big/nawrocki-142.jpg?width=1280"
-        },
-        {
-          "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-          "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-          "summary": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna Giordano.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/891f9ad2-0b41-44a9-a1a8-8bc17c5f30e5/AAABoi2TBd8/AAABnSSvrFg/16x9-big/merz-meloni-124.jpg?width=1280"
         }
       ]
     },
@@ -124,7 +124,7 @@
         {
           "title": "Rüstung: US-Kampfjets kommen auch vom Niederrhein",
           "url": "https://www.sueddeutsche.de/wirtschaft/f-35-weeze-rheinmetall-pistorius-papperger-li.3586892",
-          "summary": "Rheinmetall baut beim Flughafen Weeze Rumpfteile für einen Tarnkappenjet. Firmenchef Papperger empfängt dort Verteidigungsminister Pistorius. Aber das Verhältnis zwischen Politik und Konzern war zuletzt nicht einfach.",
+          "summary": "Rheinmetall baut beim Flughafen Weeze Rumpfteile für einen Tarnkappenjet. Firmenchef Papperger empfängt dort Verteidigungsminister Pistorius. Aber das Verhältnis zwischen Politik und Konzern ist nicht einfach.",
           "source": "SZ",
           "paywall": false,
           "image": null
