@@ -1,33 +1,33 @@
 {
-  "generated": "2026-12-01T15:00:49.429Z",
-  "timestamp": "1.12.2026, 16:00:49",
+  "generated": "2026-12-01T19:00:26.617Z",
+  "timestamp": "1.12.2026, 20:00:26",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Nvidia-Skandal: Nvidia-Chef: „Ich habe nicht geglaubt, dass Alice Huang eine Spionin ist“",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-sagt-vor-dem-kongress-aus-keine-spionage-keine-gesetzesverstoesse-201734475.html",
-          "summary": "Jensen Huang ist in Washington gelandet und sagt vor dem amerikanischen Kongress aus. Er gibt Fehler zu, beteuert aber, der Chipkonzern habe nicht gegen Gesetze verstoßen.",
+          "title": "Sachsen-Anhalt: In Magdeburg werden sie von Tag zu Tag nervöser",
+          "url": "https://www.faz.net/aktuell/politik/inland/in-sachsen-anhalt-waechst-vor-der-ministerpraesidenten-wahl-die-nervositaet-201733540.html",
+          "summary": "In Sachsen-Anhalt läuft ein Pokerspiel um den künftigen Ministerpräsidenten. Die Lage ist kompliziert. Und nun kommt noch ein neues Szenario dazu.",
           "source": "FAZ",
           "paywall": false,
-          "image": null
+          "image": "https://media0.faz.net/image/w1200h627/24a0fabfa934/w5568h2909x0y691o/202611/69c12682-18c3-4ad3-8555-aa64fa5f67ce/ulrich-siegmund-afd-sitzt-am.webp"
         },
         {
-          "title": "Nvidia: Die Familien-AG von Jensen Huang",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-wird-zum-familienbetrieb-plant-jensen-huang-seine-nachfolge-accg-201717897.html",
-          "summary": "Der alte und neue Nvidia-Chef hat seine beiden Kinder und seinen Schwiegersohn eng ins Unternehmen eingebunden. Das wirft gerade jetzt die Frage auf, ob er sie als mögliche Nachfolger sieht.",
+          "title": "Eva von Angern: Sie sieht sich als Wächterin",
+          "url": "https://www.faz.net/aktuell/politik/inland/eva-von-angern-gibt-sich-in-sachsen-anhalt-pragmatisch-201718868.html",
+          "summary": "Eva von Angern ist Juristin, entstammt einem Adelsgeschlecht – und kämpft in Sachsen-Anhalt für linke Positionen. Sie bleibt dabei pragmatisch.",
           "source": "FAZ",
           "paywall": false,
-          "image": null
+          "image": "https://media0.faz.net/image/w1200h627/31d420e4244a/w5568h2909x0y401o/202611/a2d7af2e-e5ce-4cfe-83ba-6cb849911404/will-alternative-sein-eva-von.webp"
         },
         {
-          "title": "Schmuggel-Skandal: Wie kamen Nvidias Superchips ins Shanghaier Rechenzentrum?",
-          "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-superchips-in-shanghai-schmuggelroute-fuehrte-ueber-malaysia-accg-201729486.html",
-          "summary": "Erstmals in der Nvidia-Affäre werden die besten Chips des US-Herstellers in China entdeckt – an allen Sanktionsregeln der amerikanischen Regierung vorbei. Die Schmuggelspur führt nach Südostasien.",
+          "title": "Rentenreform: Worauf sich die Koalition bei der Rente geeinigt hat – und worauf nicht",
+          "url": "https://www.faz.net/aktuell/politik/inland/einigung-in-der-rentenreform-worueber-es-noch-streit-gibt-201733720.html",
+          "summary": "Die Rentenreform rückt näher. Doch auch wenn es in einer entscheidenden Frage einen Kompromiss gibt, wird jetzt erstmal gerechnet. Und weiter verhandelt.",
           "source": "FAZ",
           "paywall": false,
-          "image": null
+          "image": "https://media0.faz.net/image/w1200h627/f97bcecf0b04/w7440h3887x0y380o/202611/c6f2e218-e8d9-4d0c-9c6c-e2f718be314f/doch-nicht-so-weit-entfernt.webp"
         }
       ]
     },
@@ -35,28 +35,28 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Ford: Autobauer beendet Autoproduktion in Köln – 2300 Jobs betroffen",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss",
-          "summary": "Ford stellt in seinem defizitären Stammwerk in Köln die Autoproduktion ein, 2300 Menschen verlieren ihre Jobs. Die Entscheidung reicht weit über das Unternehmen hinaus.",
+          "title": "SPD-Grundsatzprogramm: Warum Elon Musk zum neuen Feindbild wird",
+          "url": "https://www.spiegel.de/politik/deutschland/spd-grundsatzprogramm-warum-elon-musk-zum-neuen-feindbild-wird-a-14be30c6-a427-4120-86ec-70becd7cbb2d#ref=rss",
+          "summary": "111 zum Teil widersprüchliche Thesen und ein Feldzug gegen die Techmilliardäre: Die SPD will mit einem neuen Grundsatzprogramm wieder erkennbar werden. Kann das gelingen?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/677f746f-03fb-4238-aeb0-c3b7f395dde7_w1200_r1.778_fpx34_fpy45.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/cf41293b-1dd0-4f61-91ae-9ee00dbfa6e8_w1200_r1.778_fpx42_fpy55.jpg"
         },
         {
-          "title": "Rente: Koalition einigt sich auf Kompromiss",
-          "url": "https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss",
-          "summary": "Der Streit über die Rente hatte die Regierung zuletzt schwer belastet. Nun haben sich Union und SPD nach SPIEGEL-Informationen geeinigt. Die abschlagsfreie Rente nach 45 Beitragsjahren bleibt erhalten – dafür steigt das Eintrittsalter.",
+          "title": "News des Tages: Ford schließt Werk in Köln, Rentenreform, Wikipedia",
+          "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss",
+          "summary": "Ford will in Deutschland keine Autos mehr bauen. Die Koalition gibt ein Lebenszeichen von sich. Und: die Wikipedia-Hits des Jahres. Das ist die Lage am Dienstagabend.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/8933d080-79ca-4d88-a47c-9453ff8f771f_w1200_r1.778_fpx29.98_fpy44.98.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/e18af39e-d248-4b73-b638-531a4afe1cc8_w1200_r1.778_fpx64.03_fpy50.jpg"
         },
         {
-          "title": "Nahverkehr: Ticket-Apps gestört – Probleme beim Vorzeigen auf dem Handy",
-          "url": "https://www.spiegel.de/mobilitaet/nahverkehr-ticket-apps-gestoert-probleme-beim-vorzeigen-auf-dem-handy-a-c426548c-0ee8-4ef7-a742-796ada8e2496#ref=rss",
-          "summary": "Wer in Bus und Bahn sein Ticket auf dem Handy vorzeigen möchte, kann derzeit Probleme bekommen. Mehrere Dienste sind gestört. Was Fahrgäste nun machen können.",
+          "title": "Israel: Gadi Eisenkot steht vor Machtwechsel, Benjamin Netanyahu unter Druck",
+          "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss",
+          "summary": "Vor wenigen Wochen hielt kaum jemand einen Machtwechsel in Israel für möglich. Jetzt steht Herausforderer Gadi Eisenkot kurz vor dem Ziel – und Netanyahus letzte Manöver verfangen bisher nicht.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d6a7246b-6ee1-4950-9d9d-44b997424e0d_w1200_r1.778_fpx46_fpy58.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/b3fc6f5a-c91c-484c-8f33-79fffa0565cc_w1200_r1.778_fpx54_fpy76.jpg"
         }
       ]
     },
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung",
-          "url": "https://www.tagesschau.de/ausland/afrika/kenia-hiv-medikament-100.html",
-          "summary": "Ein Mittel aus den USA soll verhindern, dass sich HI-Viren nicht mehr vermehren können. Die Nachfrage nach Lenacapavir ist auch in Kenia groß, und es wird dauern, bis Millionen Menschen versorgt werden können. Von K. Bensch.",
+          "title": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
+          "summary": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. 300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina Spreier und Jens Gleisberg.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/f6051288-bcbb-44ca-bc2b-7b3405b9aa68/AAABojIa-po/AAABnSSvrFg/16x9-big/hiv-lenacapavir-kenia-100.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/1f4f3752-0954-41eb-85e4-eb4819664efc/AAABojEL5-4/AAABnSSvrFg/16x9-big/ford-186.jpg?width=1280"
         },
         {
-          "title": "Welt-AIDS-Tag: Tabu trotz guter Therapie-Möglichkeiten",
-          "url": "https://www.tagesschau.de/inland/aids-deutschland-100.html",
-          "summary": "000 Menschen leben in Deutschland mit einer HIV-Infektion, schätzt das Robert Koch-Institut. Der Ausbruch der Immunschwäche-Erkrankung lässt sich inzwischen verhindern. Und doch ist HIV für viele noch ein Tabuthema. Denzel und L.",
+          "title": "Britischer Schauspieler und Oscar-Preisträger Michael Caine gestorben",
+          "url": "https://www.tagesschau.de/kultur/michael-caine-oscarpreistraeger-tot-100.html",
+          "summary": "Er spielte in \"Hannah und ihre Schwestern\", \"Gottes Werk & Teufels Beitrag\" und in der \"Dark Knight\"-Trilogie - zweimal gewann er den Oscar. Nun ist der britische Schauspieler Michael Caine im Alter von 93 Jahren gestorben.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/35896b99-04c9-4e6f-bb72-c7d198bac318/AAABojHCHzI/AAABnSSvrFg/16x9-big/hiv-schleife-101.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/21f9401d-c2d2-47f1-a204-7bc3b636a16f/AAABojLgMMg/AAABnSSvrFg/16x9-big/caine-102.jpg?width=1280"
         },
         {
-          "title": "Regierungskreise: Koalition wohl einig bei Frührente",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
-          "summary": "Die schwarz-rote Regierungskoalition scheint sich bei der abschlagsfreien Frührente einig zu sein. Deren Bezugsdauer soll bis 2047 schrittweise halbiert werden. Arbeitslosen- und Krankzeiten werden weiterhin angerechnet.",
+          "title": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
+          "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
+          "summary": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/ec49eb48-4bdc-49be-8524-43c946ae3270/AAABojIGAZs/AAABnSSvrFg/16x9-big/schweitzer-196.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/8b5a6150-60be-4eb1-9541-603a3b793509/AAABojHoKKk/AAABnSSvrFg/16x9-big/kirche-westjordanland-truemmer-100.jpg?width=1280"
         }
       ]
     },
@@ -98,7 +98,7 @@
           "summary": "Ford gibt die Autoproduktion in Köln auf, 2300 Stellen fallen weg. Der Konzern zeigt auf China und Brüssel, die Belegschaft aufs eigene Management.",
           "source": "Telepolis",
           "paywall": false,
-          "image": null
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/5/2/7/shutterstock_1360123502-44cc30ac1a0da8e2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         },
         {
           "title": "BGH-Urteil: Bund haftet bei Corona-Impfschäden aus Arztpraxen",
@@ -106,7 +106,7 @@
           "summary": "Hausärzte hafteten nicht selbst, Länder auch nicht – bleibt der Bund. Doch Aufklärungsfehler und Kausalität muss der Kläger weiterhin selbst beweisen.",
           "source": "Telepolis",
           "paywall": false,
-          "image": null
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/3/7/0/shutterstock_2623461921-8f8bab444e3d3684.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         },
         {
           "title": "Ende der Brandmauer in Dresden: Das Ende der BSW-Illusion",
@@ -114,13 +114,21 @@
           "summary": "Auf ihrem Parteitag wollte das BSW den Kurs neu-justieren. Doch wo einst Frieden versprochen wurde, regiert nun Furcht vor Bedeutungslosigkeit. Ein Kommentar.",
           "source": "Telepolis",
           "paywall": false,
-          "image": null
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/2/5/8/Zwischenablage-1-61816fff73822c8f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         }
       ]
     },
     {
       "source": "SZ",
       "headlines": [
+        {
+          "title": "Newsblog zu Nahost: Israel verlegt ersten Angeklagten in Todesstrafen-Trakt",
+          "url": "https://www.sueddeutsche.de/politik/nahost-news-liveblog-israel-todesstrafe-terroristen-li.3586371",
+          "summary": "Israel hat erstmals einen Gefängnistrakt für Häftlinge genutzt, gegen die die Staatsanwaltschaft die Todesstrafe beantragen will. Erster Insasse ist ein wegen Mordes angeklagter Palästinenser.",
+          "source": "SZ",
+          "paywall": false,
+          "image": null
+        },
         {
           "title": "Volvo Plug-in-Hybride im Test: Bis zu 200 Kilometer E-Reichweite",
           "url": "https://www.sueddeutsche.de/auto/autotest-volvo-plug-in-hybrid-volvo-xc60-volvo-xc90-li.3569251",
@@ -130,17 +138,9 @@
           "image": null
         },
         {
-          "title": "Rente: Offensichtlich regieren die Babyboomer dieses Land",
-          "url": "https://www.sueddeutsche.de/meinung/rente-spd-union-rentenreform-babyboomer-kommentar-li.3589108",
-          "summary": "Schon die Ergebnisse der Rentenkommission waren ein Kompromiss zwischen Jung und Alt. Nichts hätte zugunsten der Älteren korrigiert werden müssen. Aber SPD und Union fürchten deren Macht – und unterschätzen damit ihre Wähler.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "IWF-Bericht: Wie Europa wieder wettbewerbsfähig werden kann",
-          "url": "https://www.sueddeutsche.de/wirtschaft/iwf-europa-china-usa-wettbewerb-li.3588853",
-          "summary": "Zu ängstlich, zu kleinteilig, zu sehr gegängelt: Europa fällt im Wettbewerb mit den USA und China immer weiter zurück. Was der Internationale Währungsfonds rät.",
+          "title": "Sachsen-Anhalt: Innenminister wollen mögliche AfD-Regierung von Informationen abschneiden",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-regierung-afd-verfassungsschutz-li.3588837",
+          "summary": "Kommt Ulrich Siegmund nächste Woche in Magdeburg an die Macht, bekäme seine rechtsextreme Partei auch Zugriff auf den Verfassungsschutz. Doch die anderen Bundesländer versuchen nun, Geheimnisse zu schützen.",
           "source": "SZ",
           "paywall": false,
           "image": null
