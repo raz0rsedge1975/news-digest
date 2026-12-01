@@ -1,33 +1,33 @@
 {
-  "generated": "2026-12-01T11:00:34.395Z",
-  "timestamp": "1.12.2026, 12:00:34",
+  "generated": "2026-12-01T15:00:49.429Z",
+  "timestamp": "1.12.2026, 16:00:49",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Deutschland Liveblog: Koalition einigt sich auf Rentenkompromiss",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-koalition-einigt-sich-auf-rentenkompromiss-faz-110093143.html",
-          "summary": "Regierungskreise: Es wird noch „Feinarbeit“ geben +++ Berliner SPD-Politiker werben mit offenem Brief für Rot-Grün-Rot +++ Grüne kündigen Gegenkandidaten zu Siegmund an +++ alle Entwicklungen im Liveblog",
+          "title": "Nvidia-Skandal: Nvidia-Chef: „Ich habe nicht geglaubt, dass Alice Huang eine Spionin ist“",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-sagt-vor-dem-kongress-aus-keine-spionage-keine-gesetzesverstoesse-201734475.html",
+          "summary": "Jensen Huang ist in Washington gelandet und sagt vor dem amerikanischen Kongress aus. Er gibt Fehler zu, beteuert aber, der Chipkonzern habe nicht gegen Gesetze verstoßen.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/a48ffe00ae74/w5125h2677x0y556o/202611/5aba4832-a9b2-4223-97b0-53e7b7c63ff8/arbeitsminister-schweitzer-spd.webp"
+          "image": null
         },
         {
-          "title": "Ford-Aus in Köln: „Es kostet zu viel, Autos in Deutschland zu bauen“",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ford-beendet-die-autoproduktion-in-koeln-accg-201732989.html",
-          "summary": "Ford beendet die Autoproduktion in Köln. Drei Jahre nach einer aufwendigen Modernisierung der Fabrik schließt der Hersteller die E-Auto-Fertigung. Mehr als 2000 Mitarbeiter verlieren ihre Arbeitsplätze.",
+          "title": "Nvidia: Die Familien-AG von Jensen Huang",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-wird-zum-familienbetrieb-plant-jensen-huang-seine-nachfolge-accg-201717897.html",
+          "summary": "Der alte und neue Nvidia-Chef hat seine beiden Kinder und seinen Schwiegersohn eng ins Unternehmen eingebunden. Das wirft gerade jetzt die Frage auf, ob er sie als mögliche Nachfolger sieht.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/13637d260add/w4706h2458x0y406o/202605/43601.0.2095106145/elektroautos-vom-typ-explorer.webp"
+          "image": null
         },
         {
-          "title": "Sabotage im Baltikum: Warum Estland seine Grenzen zu Russland schließt",
-          "url": "https://www.faz.net/aktuell/politik/ausland/warum-estland-seine-grenzuebergaenge-zu-russland-schliesst-accg-201690186.html",
-          "summary": "Von diesem Dienstag an sind Estlands Grenzübergänge zu Russland geschlossen. Die Regierung in Tallinn macht Moskau für Sabotageakte verantwortlich.",
+          "title": "Schmuggel-Skandal: Wie kamen Nvidias Superchips ins Shanghaier Rechenzentrum?",
+          "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-superchips-in-shanghai-schmuggelroute-fuehrte-ueber-malaysia-accg-201729486.html",
+          "summary": "Erstmals in der Nvidia-Affäre werden die besten Chips des US-Herstellers in China entdeckt – an allen Sanktionsregeln der amerikanischen Regierung vorbei. Die Schmuggelspur führt nach Südostasien.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://www.faz.net/faz-share-logo.jpg"
+          "image": null
         }
       ]
     },
@@ -35,28 +35,28 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Ford: Autobauer beendet Autoproduktion in Köln – 2300 Jobs betroffen",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss",
+          "summary": "Ford stellt in seinem defizitären Stammwerk in Köln die Autoproduktion ein, 2300 Menschen verlieren ihre Jobs. Die Entscheidung reicht weit über das Unternehmen hinaus.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/677f746f-03fb-4238-aeb0-c3b7f395dde7_w1200_r1.778_fpx34_fpy45.jpg"
+        },
+        {
           "title": "Rente: Koalition einigt sich auf Kompromiss",
           "url": "https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss",
-          "summary": "Der Streit über die Rente hatte die Regierung zuletzt schwer belastet. Nun haben sich Union und SPD nach SPIEGEL-Informationen auf Änderungen an der Reform verständigt. Die abschlagsfreie Rente mit 63 soll wohl eingeschränkt werden.",
+          "summary": "Der Streit über die Rente hatte die Regierung zuletzt schwer belastet. Nun haben sich Union und SPD nach SPIEGEL-Informationen geeinigt. Die abschlagsfreie Rente nach 45 Beitragsjahren bleibt erhalten – dafür steigt das Eintrittsalter.",
           "source": "Spiegel",
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/8933d080-79ca-4d88-a47c-9453ff8f771f_w1200_r1.778_fpx29.98_fpy44.98.jpg"
         },
         {
-          "title": "Tochter von Nordkoreas Kim Jong Un: Prinzessin der Diktatur",
-          "url": "https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss",
-          "summary": "Nordkoreas Diktator ist zu Besuch in Peking eingetroffen. Doch viel interessierter blickt die Welt auf Kim Ju Ae: Die mögliche Kronprinzessin begleitet ihn zu Raketentests und könnte eines Tages das Atomwaffenarsenal erben.",
+          "title": "Nahverkehr: Ticket-Apps gestört – Probleme beim Vorzeigen auf dem Handy",
+          "url": "https://www.spiegel.de/mobilitaet/nahverkehr-ticket-apps-gestoert-probleme-beim-vorzeigen-auf-dem-handy-a-c426548c-0ee8-4ef7-a742-796ada8e2496#ref=rss",
+          "summary": "Wer in Bus und Bahn sein Ticket auf dem Handy vorzeigen möchte, kann derzeit Probleme bekommen. Mehrere Dienste sind gestört. Was Fahrgäste nun machen können.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/14593ebb-4d40-45b5-8e9b-d22683a78010_w1200_r1.778_fpx63_fpy58.jpg"
-        },
-        {
-          "title": "Ford beendet Autoproduktion in Köln",
-          "url": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss",
-          "summary": "Einst war Ford der größte Arbeitgeber in Köln. Die Zeiten sind längst vorbei. Nun hat der US-Konzern angekündigt, die Fahrzeugfertigung dort komplett einzustellen. Mitte 2028 soll Schluss sein.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/74826c3f-148a-4cf0-a675-e41de7064775_w1200_r1.778_fpx44.28_fpy52.99.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/d6a7246b-6ee1-4950-9d9d-44b997424e0d_w1200_r1.778_fpx46_fpy58.jpg"
         }
       ]
     },
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
-          "summary": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
+          "title": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung",
+          "url": "https://www.tagesschau.de/ausland/afrika/kenia-hiv-medikament-100.html",
+          "summary": "Ein Mittel aus den USA soll verhindern, dass sich HI-Viren nicht mehr vermehren können. Die Nachfrage nach Lenacapavir ist auch in Kenia groß, und es wird dauern, bis Millionen Menschen versorgt werden können. Von K. Bensch.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/be1ec867-823e-48f4-8cd4-8ad268de92b4/AAABojEooP4/AAABnSSvrFg/16x9-big/arzt-280.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/f6051288-bcbb-44ca-bc2b-7b3405b9aa68/AAABojIa-po/AAABnSSvrFg/16x9-big/hiv-lenacapavir-kenia-100.jpg?width=1280"
         },
         {
-          "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
-          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
-          "summary": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
+          "title": "Welt-AIDS-Tag: Tabu trotz guter Therapie-Möglichkeiten",
+          "url": "https://www.tagesschau.de/inland/aids-deutschland-100.html",
+          "summary": "000 Menschen leben in Deutschland mit einer HIV-Infektion, schätzt das Robert Koch-Institut. Der Ausbruch der Immunschwäche-Erkrankung lässt sich inzwischen verhindern. Und doch ist HIV für viele noch ein Tabuthema. Denzel und L.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/566cc412-8755-4cba-b3b6-41c0044a4ba3/AAABoYzxgjY/AAABnSSvrFg/16x9-big/euro-314.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/35896b99-04c9-4e6f-bb72-c7d198bac318/AAABojHCHzI/AAABnSSvrFg/16x9-big/hiv-schleife-101.jpg?width=1280"
         },
         {
-          "title": "Marktbericht: Geldpolitik steht im Fokus der Anleger",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-          "summary": "Die Anleger hoffen auf eine Jahresendrally, aktuell legt der DAX solide zu. Doch die Aussicht auf Zinserhöhungen der US-Notenbank Fed und der EZB im Dezember könnte die Kauflust dämpfen.",
+          "title": "Regierungskreise: Koalition wohl einig bei Frührente",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+          "summary": "Die schwarz-rote Regierungskoalition scheint sich bei der abschlagsfreien Frührente einig zu sein. Deren Bezugsdauer soll bis 2047 schrittweise halbiert werden. Arbeitslosen- und Krankzeiten werden weiterhin angerechnet.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/b19e9d58-9935-4067-a655-d494e13c64cc/AAABn1pWFaE/AAABnSSvrFg/16x9-big/boerse-522.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/ec49eb48-4bdc-49be-8524-43c946ae3270/AAABojIGAZs/AAABnSSvrFg/16x9-big/schweitzer-196.jpg?width=1280"
         }
       ]
     },
@@ -93,28 +93,28 @@
       "source": "Telepolis",
       "headlines": [
         {
-          "title": "Minijob ab 2028: Rentenpflicht kostet bis zu 28 Euro im Monat",
-          "url": "https://www.telepolis.de/article/Minijob-ab-2028-Rentenpflicht-kostet-bis-zu-28-Euro-im-Monat-11543868.html",
-          "summary": "Die Koalition streitet noch, der Entwurf ist fertig: Minijobber sollen ab 2028 einzahlen. Was das kostet und was es bringt.",
+          "title": "Ford Köln: Nach rund 100 Jahren endet der Autobau in Deutschland",
+          "url": "https://www.telepolis.de/article/Ford-Koeln-Nach-rund-100-Jahren-endet-der-Autobau-in-Deutschland-11544735.html",
+          "summary": "Ford gibt die Autoproduktion in Köln auf, 2300 Stellen fallen weg. Der Konzern zeigt auf China und Brüssel, die Belegschaft aufs eigene Management.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/8/4/shutterstock_2820635709-0fab35a01fbe3c63.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": null
         },
         {
-          "title": "Riesige Lavatunnel auf dem Mond entdeckt?",
-          "url": "https://www.telepolis.de/article/Riesige-Lavatunnel-auf-dem-Mond-entdeckt-11542986.html",
-          "summary": "Tunnel unter der Mondoberfläche könnten der Menschheit dienen, den Erdtrabanten zu besiedeln. Doch der Weg vom Schwerefeldsignal zur Mondstation ist noch weit.",
+          "title": "BGH-Urteil: Bund haftet bei Corona-Impfschäden aus Arztpraxen",
+          "url": "https://www.telepolis.de/article/BGH-Urteil-Bund-haftet-bei-Corona-Impfschaeden-aus-Arztpraxen-11544420.html",
+          "summary": "Hausärzte hafteten nicht selbst, Länder auch nicht – bleibt der Bund. Doch Aufklärungsfehler und Kausalität muss der Kläger weiterhin selbst beweisen.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/6/3/9/Collapsed_lava_tube_near_Gruithuisen-65068de34250ffe9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": null
         },
         {
-          "title": "„Im Umkreis des Paradieses“: Unter Querdenkern in Paraguay",
-          "url": "https://www.telepolis.de/article/Im-Umkreis-des-Paradieses-Unter-Querdenkern-in-Paraguay-11543880.html",
-          "summary": "Europäische Aussteiger ziehen nach Paraguay, um dem Weltuntergang zu entkommen. Yulia Lokshina beobachtet mit Witz, was sie dort aufbauen. Eine Filmkritik.",
+          "title": "Ende der Brandmauer in Dresden: Das Ende der BSW-Illusion",
+          "url": "https://www.telepolis.de/article/Ende-der-Brandmauer-in-Dresden-Das-Ende-der-BSW-Illusion-11544197.html",
+          "summary": "Auf ihrem Parteitag wollte das BSW den Kurs neu-justieren. Doch wo einst Frieden versprochen wurde, regiert nun Furcht vor Bedeutungslosigkeit. Ein Kommentar.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/9/0/master_Suchsland-f4e60fc2cd3e9c4f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": null
         }
       ]
     },
@@ -122,25 +122,25 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Nordkorea und China: Kim besucht Xi – warum das in den USA und Russland Unruhe auslösen könnte",
-          "url": "https://www.sueddeutsche.de/politik/kim-xi-treffen-china-nordkorea-usa-russland-li.3588719",
-          "summary": "Der nordkoreanische Machthaber reist nach Peking, um Chinas Staatschef zu treffen. Was die ungleichen Partner verbindet.",
+          "title": "Volvo Plug-in-Hybride im Test: Bis zu 200 Kilometer E-Reichweite",
+          "url": "https://www.sueddeutsche.de/auto/autotest-volvo-plug-in-hybrid-volvo-xc60-volvo-xc90-li.3569251",
+          "summary": "Volvo spendiert dem XC60 und dem XC90 größere Akkus. Aber lohnen sich die Stecker-Hybride ohne Schnellladeanschluss überhaupt?",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Autoindustrie: Ford macht Autoproduktion in Köln dicht",
-          "url": "https://www.sueddeutsche.de/wirtschaft/ford-koeln-autoproduktion-werk-schliessung-li.3588978",
-          "summary": "Im Juni 2028 soll das letzte Ford-Auto in Deutschland vom Band laufen. 2300 Beschäftigte werden ihren Job verlieren. Es ist ein Rückzug mit Ansage.",
+          "title": "Rente: Offensichtlich regieren die Babyboomer dieses Land",
+          "url": "https://www.sueddeutsche.de/meinung/rente-spd-union-rentenreform-babyboomer-kommentar-li.3589108",
+          "summary": "Schon die Ergebnisse der Rentenkommission waren ein Kompromiss zwischen Jung und Alt. Nichts hätte zugunsten der Älteren korrigiert werden müssen. Aber SPD und Union fürchten deren Macht – und unterschätzen damit ihre Wähler.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Newsblog zu Nahost: UN wirft Israel in Libanon Kriegsverbrechen vor",
-          "url": "https://www.sueddeutsche.de/politik/nahost-news-liveblog-libanon-israel-kriegsverbrechen-un-menschenrechtsbuero-li.3586371",
-          "summary": "Unter anderem führt das Menschenrechtsbüro Drohnenangriffe auf Rettungskräfte, zerstörte Dörfer und Zwangsumsiedlungen auf. Zur Rechenschaft gezogen würde dafür praktisch nie jemand.",
+          "title": "IWF-Bericht: Wie Europa wieder wettbewerbsfähig werden kann",
+          "url": "https://www.sueddeutsche.de/wirtschaft/iwf-europa-china-usa-wettbewerb-li.3588853",
+          "summary": "Zu ängstlich, zu kleinteilig, zu sehr gegängelt: Europa fällt im Wettbewerb mit den USA und China immer weiter zurück. Was der Internationale Währungsfonds rät.",
           "source": "SZ",
           "paywall": false,
           "image": null
