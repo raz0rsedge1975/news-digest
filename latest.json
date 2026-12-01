@@ -1,33 +1,33 @@
 {
-  "generated": "2026-12-01T07:00:14.559Z",
-  "timestamp": "1.12.2026, 08:00:14",
+  "generated": "2026-12-01T11:00:34.395Z",
+  "timestamp": "1.12.2026, 12:00:34",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "KI-Verträge bei Netflix: „Wir schauen in den Vorhof zur Hölle“",
-          "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/netflix-zwingt-deutsche-synchronsprecher-zum-ki-training-widerstand-waechst-accg-201730772.html",
-          "summary": "Deutsche Synchronsprecher werden ersetzt und sollen sich mit KI selbst abschaffen. Wer bei Netflix dem KI-„Training“ nicht zustimmt, fliegt raus. Der Widerstand formiert sich.",
+          "title": "Deutschland Liveblog: Koalition einigt sich auf Rentenkompromiss",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-koalition-einigt-sich-auf-rentenkompromiss-faz-110093143.html",
+          "summary": "Regierungskreise: Es wird noch „Feinarbeit“ geben +++ Berliner SPD-Politiker werben mit offenem Brief für Rot-Grün-Rot +++ Grüne kündigen Gegenkandidaten zu Siegmund an +++ alle Entwicklungen im Liveblog",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/e482589c7b92/w3250h1698x643y304o/202602/43601.0.1808779971/echte-stimmen-echte-menschen.webp"
+          "image": "https://media0.faz.net/image/w1200h627/a48ffe00ae74/w5125h2677x0y556o/202611/5aba4832-a9b2-4223-97b0-53e7b7c63ff8/arbeitsminister-schweitzer-spd.webp"
         },
         {
-          "title": "BrainDrain: Wie junge Deutsche mit KI in San Francisco Karriere machen",
-          "url": "https://www.faz.net/premium/digitalwirtschaft/zukunft-der-arbeit/lukas-esch-22-leitet-in-san-francisco-ein-team-was-deutschland-dazu-beigetragen-hat-accg-201708662.html",
-          "summary": "Lukas Esch ist 22 Jahre alt und trägt in San Francisco eine Verantwortung, auf die er in Deutschland Jahre gewartet hätte. Wie seine Freunde ist er bewusst ins Silicon Valley gegangen. Am Anfang stand ein deutsches Stipendium.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/0c02690e0cfc/w3782h1976x0y565o/202611/fb4e9d5a-45e3-4b2e-9587-2a7666e8c92a/twin-peaks-in-san-francisco.webp"
-        },
-        {
-          "title": "Um fast 9 Prozent: Immobilienpreise in Hamburg-Mitte fallen deutlich",
-          "url": "https://www.faz.net/aktuell/wirtschaft/immobilienpreise-in-hamburg-mitte-fallen-deutlich-accg-201732647.html",
-          "summary": "Die Preise für Eigentumswohnungen und Häuser fallen im November in Hamburg deutlich. Was das für Eigentümer und Käufer bedeutet.",
+          "title": "Ford-Aus in Köln: „Es kostet zu viel, Autos in Deutschland zu bauen“",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ford-beendet-die-autoproduktion-in-koeln-accg-201732989.html",
+          "summary": "Ford beendet die Autoproduktion in Köln. Drei Jahre nach einer aufwendigen Modernisierung der Fabrik schließt der Hersteller die E-Auto-Fertigung. Mehr als 2000 Mitarbeiter verlieren ihre Arbeitsplätze.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/b12f8e3db3fa/w6144h3210x0y123o/202612/4a9e5821-1a77-441a-9d3d-23d419804d76/in-nur-zwei-von-sieben.webp"
+          "image": "https://media0.faz.net/image/w1200h627/13637d260add/w4706h2458x0y406o/202605/43601.0.2095106145/elektroautos-vom-typ-explorer.webp"
+        },
+        {
+          "title": "Sabotage im Baltikum: Warum Estland seine Grenzen zu Russland schließt",
+          "url": "https://www.faz.net/aktuell/politik/ausland/warum-estland-seine-grenzuebergaenge-zu-russland-schliesst-accg-201690186.html",
+          "summary": "Von diesem Dienstag an sind Estlands Grenzübergänge zu Russland geschlossen. Die Regierung in Tallinn macht Moskau für Sabotageakte verantwortlich.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://www.faz.net/faz-share-logo.jpg"
         }
       ]
     },
@@ -35,28 +35,28 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Berlin: SPD-Mitglieder werben mit offenem Brief für Rot-Grün-Rot",
-          "url": "https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss",
-          "summary": "Mit einem offenen Brief trommeln Berliner Sozialdemokraten für ein Bündnis mit Linken und Grünen. Sie wenden sich damit auch gegen die Kritiker aus den eigenen Reihen.",
+          "title": "Rente: Koalition einigt sich auf Kompromiss",
+          "url": "https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss",
+          "summary": "Der Streit über die Rente hatte die Regierung zuletzt schwer belastet. Nun haben sich Union und SPD nach SPIEGEL-Informationen auf Änderungen an der Reform verständigt. Die abschlagsfreie Rente mit 63 soll wohl eingeschränkt werden.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/cfe277d7-2e21-4da4-bce6-27518c4e499e_w1200_r1.778_fpx49_fpy43.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/8933d080-79ca-4d88-a47c-9453ff8f771f_w1200_r1.778_fpx29.98_fpy44.98.jpg"
         },
         {
-          "title": "News: Demokraten im US-Senat wählen Anführer. SPD Berlin wirbt für Rot-Grün-Rot. Collien Fernandes zieht Bilanz",
-          "url": "https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss",
-          "summary": "Die demokratischen US-Senatoren wählen ihren Anführer. Berliner SPD-Mitglieder werben für die rot-grün-rote Koalition. Und die Schauspielerin Collien Fernandes zieht Bilanz. Das ist die Lage am Dienstagmorgen.",
+          "title": "Tochter von Nordkoreas Kim Jong Un: Prinzessin der Diktatur",
+          "url": "https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss",
+          "summary": "Nordkoreas Diktator ist zu Besuch in Peking eingetroffen. Doch viel interessierter blickt die Welt auf Kim Ju Ae: Die mögliche Kronprinzessin begleitet ihn zu Raketentests und könnte eines Tages das Atomwaffenarsenal erben.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b0bde19c-8186-4b99-bfc3-475c100d625d_w1200_r1.778_fpx68.66_fpy48.97.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/14593ebb-4d40-45b5-8e9b-d22683a78010_w1200_r1.778_fpx63_fpy58.jpg"
         },
         {
-          "title": "Frankreich-Wahlkampf: Warum Macron Trumps Einmischung zugunsten Le Pens ablehnt",
-          "url": "https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss",
-          "summary": "Donald Trump hatte sich wiederholt positiv über Marine Le Pen geäußert. Die Rechtspopulistin liegt in Umfragen vorn. Emmanuel Macron fordert den US-Präsidenten nun auf, sich aus dem französischen Wahlkampf herauszuhalten.",
+          "title": "Ford beendet Autoproduktion in Köln",
+          "url": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss",
+          "summary": "Einst war Ford der größte Arbeitgeber in Köln. Die Zeiten sind längst vorbei. Nun hat der US-Konzern angekündigt, die Fahrzeugfertigung dort komplett einzustellen. Mitte 2028 soll Schluss sein.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a4c1a299-68f8-4f30-ba73-e05f3460c54c_w1200_r1.778_fpx36.66_fpy44.99.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/74826c3f-148a-4cf0-a675-e41de7064775_w1200_r1.778_fpx44.28_fpy52.99.jpg"
         }
       ]
     },
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
-          "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
-          "summary": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
+          "title": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
+          "summary": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/585a38d9-9674-4c74-b1bf-ed782fb5915e/AAABojBQ8uI/AAABnSSvrFg/16x9-big/roter-platz-moskau-114.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/be1ec867-823e-48f4-8cd4-8ad268de92b4/AAABojEooP4/AAABnSSvrFg/16x9-big/arzt-280.jpg?width=1280"
         },
         {
-          "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
-          "url": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
-          "summary": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
+          "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
+          "summary": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/8b68fb1f-3705-42c0-b3a0-0937a9d043b3/AAABojAaJ40/AAABnSSvrFg/16x9-big/aids-174.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/566cc412-8755-4cba-b3b6-41c0044a4ba3/AAABoYzxgjY/AAABnSSvrFg/16x9-big/euro-314.jpg?width=1280"
         },
         {
-          "title": "Marktbericht: DAX dürfte sich langsam vorwärts mühen",
+          "title": "Marktbericht: Geldpolitik steht im Fokus der Anleger",
           "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-          "summary": "Nach der eher schwachen Novemberbilanz hoffen die Anleger jetzt auf eine Jahresendrally im Dezember. An der Wall Street geht die Tech-Erholung weiter, auch der DAX dürfte zum Start leicht zulegen.",
+          "summary": "Die Anleger hoffen auf eine Jahresendrally, aktuell legt der DAX solide zu. Doch die Aussicht auf Zinserhöhungen der US-Notenbank Fed und der EZB im Dezember könnte die Kauflust dämpfen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/12a1b5ae-bb98-41bb-99a8-8613dbc1fdfa/AAABn8algs0/AAABnSSvrFg/16x9-big/boerse-532.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/b19e9d58-9935-4067-a655-d494e13c64cc/AAABn1pWFaE/AAABnSSvrFg/16x9-big/boerse-522.jpg?width=1280"
         }
       ]
     },
@@ -93,28 +93,28 @@
       "source": "Telepolis",
       "headlines": [
         {
-          "title": "„Das mag legitim sein“: Merz und Meloni lehnen Kiews Angriffe auf See ab",
-          "url": "https://www.telepolis.de/article/Das-mag-legitim-sein-Merz-und-Meloni-lehnen-Kiews-Angriffe-auf-See-ab-11543611.html",
-          "summary": "Rom nennt den Angriff in Bengasi eine Verletzung der Souveränität, Selenskyj entschuldigt sich. Warum Berlin eine Eskalation in der Ostsee fürchtet.",
+          "title": "Minijob ab 2028: Rentenpflicht kostet bis zu 28 Euro im Monat",
+          "url": "https://www.telepolis.de/article/Minijob-ab-2028-Rentenpflicht-kostet-bis-zu-28-Euro-im-Monat-11543868.html",
+          "summary": "Die Koalition streitet noch, der Entwurf ist fertig: Minijobber sollen ab 2028 einzahlen. Was das kostet und was es bringt.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/9/5/6/shutterstock_2730896321-91a49781cb81a0bc.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/8/4/shutterstock_2820635709-0fab35a01fbe3c63.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         },
         {
-          "title": "Frankreich: Aus der rechten Mitte entspringt ein neuer Kandidat",
-          "url": "https://www.telepolis.de/article/Frankreich-Aus-der-rechten-Mitte-entspringt-ein-neuer-Kandidat-11543069.html",
-          "summary": "David Lisnard, Bürgermeister von Cannes, will ins Élysée. Er bewundert Javier Milei und klettert in Umfragen an Édouard Philippe vorbei.",
+          "title": "Riesige Lavatunnel auf dem Mond entdeckt?",
+          "url": "https://www.telepolis.de/article/Riesige-Lavatunnel-auf-dem-Mond-entdeckt-11542986.html",
+          "summary": "Tunnel unter der Mondoberfläche könnten der Menschheit dienen, den Erdtrabanten zu besiedeln. Doch der Weg vom Schwerefeldsignal zur Mondstation ist noch weit.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/6/8/1/Master_Lisnard-45740dbad9250fb4.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/6/3/9/Collapsed_lava_tube_near_Gruithuisen-65068de34250ffe9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         },
         {
-          "title": "„Sich politisch organisieren, wird Existenzrisiko“",
-          "url": "https://www.telepolis.de/article/Sich-politisch-organisieren-wird-Existenzrisiko-11542535.html",
-          "summary": "Die Berufsverbote sind zurück. Ein Interview mit der betroffenen Lehrkraft Lisa Poettinger über Gesinnungsjustiz, Geheimdienst und Gegenwehr.",
+          "title": "„Im Umkreis des Paradieses“: Unter Querdenkern in Paraguay",
+          "url": "https://www.telepolis.de/article/Im-Umkreis-des-Paradieses-Unter-Querdenkern-in-Paraguay-11543880.html",
+          "summary": "Europäische Aussteiger ziehen nach Paraguay, um dem Weltuntergang zu entkommen. Yulia Lokshina beobachtet mit Witz, was sie dort aufbauen. Eine Filmkritik.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/4/1/0/Poettinger-0cf93a29816b77dd.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/9/0/master_Suchsland-f4e60fc2cd3e9c4f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         }
       ]
     },
@@ -130,17 +130,17 @@
           "image": null
         },
         {
-          "title": "Reporterpreis 2026: Das sind die Gewinner",
-          "url": "https://www.sueddeutsche.de/medien/berlin-reporter-reporterinnen-preise-auszeichnungen-li.3588715",
-          "summary": "In Berlin wurden die besten Reportagen des Jahres ausgezeichnet. Darunter sind auch Preisträger der SZ.",
+          "title": "Autoindustrie: Ford macht Autoproduktion in Köln dicht",
+          "url": "https://www.sueddeutsche.de/wirtschaft/ford-koeln-autoproduktion-werk-schliessung-li.3588978",
+          "summary": "Im Juni 2028 soll das letzte Ford-Auto in Deutschland vom Band laufen. 2300 Beschäftigte werden ihren Job verlieren. Es ist ein Rückzug mit Ansage.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Journalismus: Eingriff in die Persönlichkeitsrechte",
-          "url": "https://www.sueddeutsche.de/medien/kloeckner-pilawa-burda-klage-li.3588545",
-          "summary": "Die Zeitschrift „Freizeit Aktuell“ zeigt eine Fotomontage von Julia Klöckner und Jörg Pilawa, die wirkt wie ein Hochzeitsbild. Das Oberlandesgericht Frankfurt untersagt sie auch in zweiter Instanz.",
+          "title": "Newsblog zu Nahost: UN wirft Israel in Libanon Kriegsverbrechen vor",
+          "url": "https://www.sueddeutsche.de/politik/nahost-news-liveblog-libanon-israel-kriegsverbrechen-un-menschenrechtsbuero-li.3586371",
+          "summary": "Unter anderem führt das Menschenrechtsbüro Drohnenangriffe auf Rettungskräfte, zerstörte Dörfer und Zwangsumsiedlungen auf. Zur Rechenschaft gezogen würde dafür praktisch nie jemand.",
           "source": "SZ",
           "paywall": false,
           "image": null
