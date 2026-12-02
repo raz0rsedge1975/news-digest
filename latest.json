@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T23:00:16.484Z",
-  "timestamp": "2.12.2026, 00:00:16",
+  "generated": "2026-12-02T03:00:21.295Z",
+  "timestamp": "2.12.2026, 04:00:21",
   "news": [
     {
       "source": "FAZ",
@@ -35,12 +35,12 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Wie Jensen Huang die Nvidia-Aktie immer weiter nach oben getrieben hat",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/wie-jensen-huang-die-nvidia-aktie-immer-weiter-nach-oben-getrieben-hat-a-714f9089-fee9-4366-8977-c2f77516bbb3#ref=rss",
-          "summary": "Einst entwickelte Nvidia Grafikchips für Computerspiele, heute steht es im Zentrum der Weltpolitik. Entlang des Aktienkurses lassen sich der Aufstieg des Konzerns und die Verbindungen seines Chefs zu Donald Trump nachvollziehen.",
+          "title": "Warren Buffett ist tot",
+          "url": "https://www.spiegel.de/wirtschaft/warren-buffett-ist-tot-a-8cc93965-a13d-48c9-a18f-a773fd3b943a#ref=rss",
+          "summary": "Er galt als »Orakel von Omaha«: US-Investor Warren Buffett machte aus einer maroden Textilfirma eines der wertvollsten Unternehmen der Welt. Nun ist er im Alter von 96 Jahren gestorben.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/2e0e25b2-28ac-4cfe-b1f6-d11455100444_w1200_r1.778_fpx33.75_fpy45.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/a4e4c840-0690-442d-97e5-22689793af23_w1200_r1.778_fpx51_fpy47.jpg"
         },
         {
           "title": "Rente: Was der Kompromiss zur abschlagsfreien Rente bedeutet",
@@ -51,12 +51,12 @@
           "image": "https://cdn.prod.www.spiegel.de/images/78c308d5-f67b-4714-a1d4-a629d534d5f8_w1200_r1.778_fpx34_fpy44.98.jpg"
         },
         {
-          "title": "China: Xi Jinping empfängt Kim Jong Un zu Staatsbesuch in Peking",
-          "url": "https://www.spiegel.de/ausland/china-xi-jinping-empfaengt-kim-jong-un-zu-staatsbesuch-in-peking-a-87e98288-e4c5-40af-9993-c50a38fe1983#ref=rss",
-          "summary": "Kim Jong Un wird in Peking empfangen wie vor ihm Trump und Putin. Der einst geächtete nordkoreanische Diktator ist gefragt wie nie. Und Chinas Staatschef könnte daraus seinen größten Trumpf machen.",
+          "title": "SPD-Grundsatzprogramm: Warum Elon Musk zum neuen Feindbild wird",
+          "url": "https://www.spiegel.de/politik/deutschland/spd-grundsatzprogramm-warum-elon-musk-zum-neuen-feindbild-wird-a-14be30c6-a427-4120-86ec-70becd7cbb2d#ref=rss",
+          "summary": "111 zum Teil widersprüchliche Thesen und ein Feldzug gegen die Techmilliardäre: Die SPD will mit einem neuen Grundsatzprogramm wieder erkennbar werden. Kann das gelingen?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/f1dba5d9-5c9c-4a71-a5be-685a2d364eb4_w1200_r1.778_fpx52_fpy50.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/cf41293b-1dd0-4f61-91ae-9ee00dbfa6e8_w1200_r1.778_fpx42_fpy55.jpg"
         }
       ]
     },
@@ -64,63 +64,42 @@
       "source": "Tagesschau",
       "headlines": [
         {
+          "title": "USA: Heftiges Unwetter zieht über Süden Kaliforniens",
+          "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-100.html",
+          "summary": "Ein gewaltiger Sturm hat den Süden Kaliforniens mit sintflutartigen Regenfällen überzogen. Laut örtlichem Wetterdienst sind in mehreren Teilen des US-Bundesstaates bereits bis zu 200 Liter Regen pro Quadratmeter gefallen.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/1ab3dd84-0403-4ed4-8aa0-9597e6802ea7/AAABojRL-cE/AAABnSSvrFg/16x9-big/kalifornien-unwetter-126.jpg?width=1280"
+        },
+        {
+          "title": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
+          "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+          "summary": "Der US-Investor und frühere Firmenchef Warren Buffett ist nach Angaben seiner Beteiligungsgesellschaft Berkshire Hathaway tot. Einer entsprechenden Mitteilung vom Dienstag zufolge starb Buffett im Alter von 96 Jahren.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/e6e63371-fc30-457e-aef4-54841bacde49/AAABojQSfd0/AAABnSSvrFg/16x9-big/buffett-138.jpg?width=1280"
+        },
+        {
           "title": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
           "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
           "summary": "Brüssel hat ein unbeliebtes Gesetz rückgängig gemacht: Händler, die Waren in der EU versenden, brauchen nicht mehr in jedem Land einen Bevollmächtigten, der die Entsorgung der Verpackungen überwacht. Das gilt nur noch für Großhändler. Von S. Fritz.",
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/9a5e79bc-fc32-4ab6-8e69-abbb0a0c47ae/AAABojNPVGs/AAABnSSvrFg/16x9-big/pakete-154.jpg?width=1280"
-        },
-        {
-          "title": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-          "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-          "summary": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/63e4ead8-e6b7-4f5d-8ce5-50ca6f4dd158/AAABmPYELKQ/AAABnSSvrFg/16x9-big/karte-mauretanien-nouakchott-100.jpg?width=1280"
-        },
-        {
-          "title": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
-          "summary": "Dass Ford die Produktion am Standort Köln einstellen will, sorgt in der Politik für Bestürzung. NRW-Wirtschaftsministerin Neubaur appellierte an die Verantwortung des Unternehmens - und sicherte den Beschäftigten Hilfe zu.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://www1.wdr.de/ford-koeln-pressekonferenz-102~_v-gseagaleriexl.jpg"
-        }
-      ]
-    },
-    {
-      "source": "Telepolis",
-      "headlines": [
-        {
-          "title": "Gasspeicher-Füllstand bei 51,4 Prozent: RWE-Chef warnt vor Preissprüngen",
-          "url": "https://www.telepolis.de/article/Gasspeicher-Fuellstand-bei-51-4-Prozent-RWE-Chef-warnt-vor-Preisspruengen-11545137.html",
-          "summary": "Vor einem Jahr waren es noch rund 68 Prozent. Das Gas reicht laut Bundesnetzagentur – doch ein kalter Winter könnte teuer werden.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/7/2/9/shutterstock_555960265-08f5fd613095a4cc.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "Ford Köln: Nach rund 100 Jahren endet der Autobau in Deutschland",
-          "url": "https://www.telepolis.de/article/Ford-Koeln-Nach-rund-100-Jahren-endet-der-Autobau-in-Deutschland-11544735.html",
-          "summary": "Ford gibt die Autoproduktion in Köln auf, 2300 Stellen fallen weg. Der Konzern zeigt auf China und Brüssel, die Belegschaft aufs eigene Management.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/5/2/7/shutterstock_1360123502-44cc30ac1a0da8e2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "BGH-Urteil: Bund haftet bei Corona-Impfschäden aus Arztpraxen",
-          "url": "https://www.telepolis.de/article/BGH-Urteil-Bund-haftet-bei-Corona-Impfschaeden-aus-Arztpraxen-11544420.html",
-          "summary": "Hausärzte hafteten nicht selbst, Länder auch nicht – bleibt der Bund. Doch Aufklärungsfehler und Kausalität muss der Kläger weiterhin selbst beweisen.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/3/7/0/shutterstock_2623461921-8f8bab444e3d3684.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         }
       ]
     },
     {
       "source": "SZ",
       "headlines": [
+        {
+          "title": "Nachruf: Warren Buffett, US-amerikanischer Starinvestor, stirbt mit 96 Jahren",
+          "url": "https://www.sueddeutsche.de/wirtschaft/usa-investor-finanzen-trump-omaha-orakel-li.3212619",
+          "summary": "Seit 1965 baute er Berkshire Hathaway zu einem der größten Unternehmen der Welt auf. Dem Gegenmodell zu Trump glaubte man, dass man auch auf anständige Weise reich werden kann: progressiv, professionell, pragmatisch und ohne Protz.",
+          "source": "SZ",
+          "paywall": false,
+          "image": null
+        },
         {
           "title": "FC Bayern im DFB-Pokal: Die Schwächephase ist vorerst beendet",
           "url": "https://www.sueddeutsche.de/sport/bayern-hertha-dfb-pokal-urbig-pavlovic-li.3589360",
@@ -133,14 +112,6 @@
           "title": "DFB-Pokal: Kiel wirft schwache Kölner raus, Darmstadt besiegt unglückliche Gladbacher",
           "url": "https://www.sueddeutsche.de/sport/kiel-stuttgart-pokal-koeln-gladbach-ergebnisse-li.3589366",
           "summary": "Nach der TSG Hoffenheim bezwingt Zweitligist Holstein auch den 1. FC Köln – und zwar mit 5:2. Stuttgart schlägt Dynamo Dresden, in Mönchengladbach jubelt ein weiterer Außenseiter.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "Bayern in der Einzelkritik: Urbig wankt vom Platz",
-          "url": "https://www.sueddeutsche.de/sport/bayern-hertha-pokal-einzelkritik-urbig-olise-li.3589361",
-          "summary": "Der FC Bayern muss den nächsten Torwart ersetzen. Aleksandar Pavlovic wird auf seiner Stammposition zum Torjäger und Michael Olise zeigt Herthas Verteidigern, wie schwindelig einem werden kann. Die Bayern in der Einzelkritik.",
           "source": "SZ",
           "paywall": false,
           "image": null
