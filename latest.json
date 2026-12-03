@@ -1,62 +1,62 @@
 {
-  "generated": "2026-12-03T15:01:59.070Z",
-  "timestamp": "3.12.2026, 16:01:59",
+  "generated": "2026-12-03T19:01:20.234Z",
+  "timestamp": "3.12.2026, 20:01:20",
   "news": [
     {
-      "source": "Spiegel",
+      "source": "FAZ",
       "headlines": [
         {
-          "title": "Handball-Bundesliga der Frauen: Machtmissbrauch und Demütigungen beim BSV Zwickau",
-          "url": "https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss",
-          "summary": "Die deutschen Handballerinnen sollen bei der EM eine Medaille holen. Beim Bundesligisten Zwickau zeigt sich, wie prekär die Bedingungen dafür sind. Es geht um Demütigungen durch den Trainer und Bezahlung unter dem Mindestlohn.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/1aebf719-72fe-409f-9c78-6b0e2b4138e0_w1200_r1.778_fpx44_fpy42.jpg"
+          "title": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
+          "summary": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang - und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": null
         },
         {
-          "title": "Ulrich Siegmund: Wie die rechtsextreme AfD in Sachsen-Anhalt die Macht übernehmen will - und was dann droht",
-          "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-die-rechtsextreme-afd-in-sachsen-anhalt-die-macht-uebernehmen-will-und-was-dann-droht-a-869b1cd6-b837-485e-9f7f-38af20a368e5#ref=rss",
-          "summary": "Ulrich Siegmund will erster AfD-Ministerpräsident werden, Alice Weidel später Kanzlerin. Dabei setzen die Rechtsextremen auf Sahra Wagenknechts BSW und die CDU. Die SPIEGEL-Titelstory.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/2feec3a9-b3f0-4015-b87c-3dc639e14407_w1200_r1.778_fpx48_fpy28.jpg"
+          "title": "Nvidia-Affäre: Die Sicherheit verhökert",
+          "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-chips-in-china-wie-washington-die-westliche-sicherheit-verspielte-201736280.html",
+          "summary": "Nvidias Spitzenchips entscheiden die Zukunft der Welt. Trotzdem sind sie massenhaft nach China gelangt – weil Washington lange zugesehen hat.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": null
         },
         {
-          "title": "Nvidia: Jensen Huang im Livestream zu China-Chips und Alice Huang",
-          "url": "https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss",
-          "summary": "Hightech-Chips gelangten nach China, die ehemalige chinesische Geliebte hatte Zugang zu seinem Computer und Handy: In der Nvidia-Affäre sagt Unternehmenschef Jensen Huang erneut im US-Kongress aus. Diesmal öffentlich.",
-          "source": "Spiegel",
+          "title": "Kiss-Cam-Skandal: Kristin Cabot: „Jensen Huang hätte das Richtige tun sollen“",
+          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bekannt-durch-kiss-cam-skandal-kristin-cabot-kritisiert-jensen-huang-201741859.html",
+          "summary": "Kristin Cabot kündigte nach einer vermeintlichen Affäre mit ihrem CEO ihren Job. Zum Fall des Nvidia-Chefs Jensen Huang findet sie klare Worte.",
+          "source": "FAZ",
           "paywall": false,
           "image": null
         }
       ]
     },
     {
-      "source": "Tagesschau",
+      "source": "Spiegel",
       "headlines": [
         {
-          "title": "Nun wollen drei für Ministerpräsidentenwahl in Sachsen-Anhalt kandidieren",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
-          "summary": "SPD und Grüne haben sich nach Informationen des ARD-Hauptstadtstudios auf einen weiteren Kandidaten für die Wahl des Ministerpräsidenten in Sachsen-Anhalt geeinigt. Der Name soll am Freitagnachmittag genannt werden.",
-          "source": "Tagesschau",
+          "title": "Israel: Siedlergewalt im Westjordanland und der Angriff auf SPIEGEL-Korrespondentin Muriel Kalisch",
+          "url": "https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch-a-67869296-2558-4c93-a700-0587a9a3f34d#ref=rss",
+          "summary": "Tote Palästinenser und Brandanschläge auf Kirchen: In den besetzten palästinensischen Gebieten eskaliert die Gewalt jüdischer Siedler. SPIEGEL-Korrespondentin Muriel Kalisch wurde selbst Opfer einer Attacke.",
+          "source": "Spiegel",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/34a5a278-2f8e-4f39-943c-a205b807c50c/AAABoHwuNbM/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-324.jpg?width=1280"
+          "image": null
         },
         {
-          "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
-          "summary": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken auf ein Zwei-Jahres-Tief.",
-          "source": "Tagesschau",
+          "title": "Jensen Huang: Nvidia-Chef meldete Affäre mit Chinesin trotz Auflagen nicht",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss",
+          "summary": "Der US-Senat nimmt Jensen Huang ins Verhör: Hat der Nvidia-Chef die nationale Sicherheit durch seine Affäre gefährdet? Huang meldete trotz Sicherheitsfreigabe nicht den Kontakt zu der mutmaßlichen chinesischen Spionin.",
+          "source": "Spiegel",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/83605876-6a7f-4210-9d59-51afa1125c1a/AAABojunBy8/AAABnSSvrFg/16x9-big/cisa-100.jpg?width=1280"
+          "image": null
         },
         {
-          "title": "Erstmals mehr reine E-Autos als Hybride verkauft",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
-          "summary": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden erstmals mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/b2035dfc-093f-4d93-a839-5fc90bdaf459/AAABocT3EzY/AAABnSSvrFg/16x9-big/e-auto-258.jpg?width=1280"
+          "title": "News des Tages: Bundespolizeichef in Russland, Nachweis von Masernschutz für Schulkinder, Superreiche",
+          "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss",
+          "summary": "Die Bundesregierung ringt um ein härteres Vorgehen gegen Russlands Schattentanker. Schulkinder müssen Masernschutz nachweisen. Und: In Deutschland leben immer mehr Milliardäre. Das ist die Lage am Donnerstagabend.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/9a11d16d-b944-46ee-8e68-73b22fda8254_w1200_r1.778_fpx60_fpy50.jpg"
         }
       ]
     },
@@ -64,25 +64,25 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Ukraine: Russland terrorisiert Kiew",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-kiew-drohnenangriffe-russland-luftabwehr-saporischschija-charkiw-li.3590222",
-          "summary": "Russland setzt jetgetriebene, autonom gesteuerte Drohnen und Marschflugkörper ein, gegen die Kiew kaum Abwehrraketen hat. Die schreckliche Bilanz von zwei Tagen Dauerfeuer.",
+          "title": "USA: „Glauben Sie, dass Elvis noch lebt?“: US-Senatoren befragen Nvidia-Chef",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754",
+          "summary": "Jensen Huang verteidigt sich im US-Kongress gegen Vorwürfe des massenhaften Chip-Schmuggels nach China – und räumt ein, von einem Fall zu wissen, in dem Computer mit Nvidia-Chips nach China umgeleitet worden seien.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Unheilbar krank: Wenn das Leben nicht mehr bis Weihnachten reicht",
-          "url": "https://www.sueddeutsche.de/muenchen/hospiz-muenchen-sterben-palliativmedizin-christophorus-hospiz-verein-sz-gute-werke-spenden-li.3570682",
-          "summary": "Es begann mit Bauchschmerzen, dann kam die Diagnose Krebs. Ella verbringt ihre letzten Tage in einem Münchner Hospiz. Wie blickt jemand auf das Leben, der weiß, dass es bald zu Ende geht?",
+          "title": "Newsblog zu den Landtagswahlen: Berichte: Sachsen-Anhalts Sozialministerin Petra Grimm-Benne soll gegen Siegmund antreten",
+          "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-li.3590083",
+          "summary": "Grüne und SPD wollen so verhindern, dass sich der AfD-Spitzenkandidat in wenigen Tagen zum Ministerpräsidenten wählen lässt. Für Freitag ist eine Pressekonferenz geplant.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Ukraine: Pistorius warnt Putin auf Russisch, Wadephul bestellt Botschafter ein",
-          "url": "https://www.sueddeutsche.de/politik/kiew-russland-ukraine-boris-pistorius-wladimir-putin-botschaft-li.3590191",
-          "summary": "Berlin ist empört über einen russischen Angriff, bei dem die deutsche Botschaft in Kiew getroffen wurde. Derweil strebt die Bundesregierung ein schärferes Vorgehen gegen Moskaus Schattenflotte an.",
+          "title": "Österreich: In Hausschuhen durch die Krise",
+          "url": "https://www.sueddeutsche.de/kultur/oaschbude-schlapfenradius-wort-des-jahres-oesterreich-li.3590228",
+          "summary": "Der „Schlapfenradius“ ist Österreichs Wort des Jahres, die „Oaschbude“ das Jugendwort. Gemütlich und grantig, das ist die Essenz der beiden Begriffe – besser kann man dieses Land nicht beschreiben.",
           "source": "SZ",
           "paywall": false,
           "image": null
