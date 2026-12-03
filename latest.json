@@ -1,146 +1,30 @@
 {
-  "generated": "2026-12-03T07:00:15.692Z",
-  "timestamp": "3.12.2026, 08:00:15",
+  "generated": "2026-12-03T11:01:48.495Z",
+  "timestamp": "3.12.2026, 12:01:48",
   "news": [
-    {
-      "source": "FAZ",
-      "headlines": [
-        {
-          "title": "F.A.Z. Exklusiv: Wähler der AfD werden mehr – und zugleich extremer",
-          "url": "https://www.faz.net/aktuell/politik/inland/studie-afd-waehlerschaft-wird-groesser-und-extremer-accg-201737261.html",
-          "summary": "Eine neue Studie der Konrad-Adenauer-Stiftung zeigt, wie wichtig eine extrem restriktive Migrationspolitik für Anhänger der AfD ist. Gefühle spielen aber auch eine Rolle.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/9c8e32be995c/w6729h3515x0y486o/202609/43601.0.2556937712/logo-der-afd-an-einem.webp"
-        },
-        {
-          "title": "AfD-Verbotsverfahren: Wann lässt sich ein Parteiverbot rechtfertigen?",
-          "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/afd-verbot-karl-loewenstein-ueber-das-potential-wehrhafter-demokratie-accg-201708911.html",
-          "summary": "Karl Loewensteins Schrift „Militante Demokratie und Grundrechte“ aus dem Jahr 1937 ist wieder im Gespräch – seine Thesen könnten die Debatte um ein AfD-Verbot befeuern. Doch die Unterschiede zur Gegenwart sind erheblich.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/cd28189895fd/w5515h2881x0y257o/v/2026/12/02/RLJExtOY/parteiabzeichen-waeren-nach.webp"
-        },
-        {
-          "title": "Rentenpunkte sichern: Wie Sie alles aus Ihrer Rente herausholen",
-          "url": "https://www.faz.net/aktuell/finanzen/rente-optimieren-erziehungszeiten-studium-und-mehr-richtig-nutzen-accg-201710498.html",
-          "summary": "Erziehungszeiten, Elternzeiten, Anrechnungszeiten, Studium: Wer dem Staat nichts schenken will, muss selbst handeln. Wir zeigen Ihnen, wie Sie dabei vorgehen.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/b419333cc380/w6576h3435x0y523o/202604/43601.0.2025996422/eigeninitiative-gefordert-wer.webp"
-        }
-      ]
-    },
-    {
-      "source": "Spiegel",
-      "headlines": [
-        {
-          "title": "Russland und die Schattenflotte: Bundespolizei-Chef flog für Geheim-Gespräche nach Moskau",
-          "url": "https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-bundespolizei-chef-flog-fuer-geheim-gespraeche-nach-moskau-a-1b96a937-3f7b-4843-baf8-1410c7bfab4a#ref=rss",
-          "summary": "Die Bundesregierung möchte schärfer gegen russische Öltanker in der Ostsee vorgehen. Bislang hat die Bundespolizei kein einziges Schiff gestoppt. Das liegt vor allem an einem Mann mit guten Drähten nach Moskau.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/9a11d16d-b944-46ee-8e68-73b22fda8254_w1200_r1.778_fpx60_fpy50.jpg"
-        },
-        {
-          "title": "Russland: Wie Wladimir Putin auf das Kriegsdesaster in der Ukraine blickt",
-          "url": "https://www.spiegel.de/politik/deutschland/russland-wie-wladimir-putin-auf-das-kriegsdesaster-in-der-ukraine-blickt-a-68a8ab92-a04b-49dc-a9a1-43048c98f222#ref=rss",
-          "summary": "Der russische Präsident regiert abgeschottet. Sein Umfeld verschont ihn vor unangenehmen Wahrheiten. Kann ein Friedensdeal mit einem Autokraten gelingen, der sich von Verrätern und Feinden umzingelt fühlt?",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/4f034225-3fc8-4b66-9d8f-f8d52136622d_w1200_r1.778_fpx51.36_fpy45.jpg"
-        },
-        {
-          "title": "News: Verfassungsschutz wappnet sich gegen AfD, Nvidia-Chef Jensen Huang vor Senatsausschuss, Kinostart »You Can See Everything«",
-          "url": "https://www.spiegel.de/politik/deutschland/news-verfassungsschutz-wappnet-sich-gegen-afd-nvidia-chef-jensen-huang-vor-senatsausschuss-kinostart-you-can-see-everything-a-b27e06b4-28f5-4fd1-b95e-08fe329300b5#ref=rss",
-          "summary": "In Sachsen-Anhalt bereiteten sich die Behörden auf eine AfD-Regierung vor. In Washington muss sich Jensen Huang vor einem Senatsausschuss erklären. Und im Kino prallen ab heute zwei Realitätsgestalter aufeinander. Das ist die Lage am Donnerstagmorgen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/f363ab02-d9fd-4fe8-90d2-1fa886da0ebc_w1200_r1.778_fpx33.34_fpy50.jpg"
-        }
-      ]
-    },
-    {
-      "source": "Tagesschau",
-      "headlines": [
-        {
-          "title": "Marktbericht: Anleger warten auf Impulse vom US-Arbeitsmarkt",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-          "summary": "Der DAX dürfte seinen Erholungskurs am Donnerstag fortsetzen und leicht zulegen. Die Anleger werden aber auf den Ölpreis schielen. Im Nahen Osten könnte die Lage wieder eskalieren.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/42152e4c-2b1d-4f6e-a48d-9c1adf615e01/AAABnYVt-C0/AAABnSSvrFg/16x9-big/boerse-504.jpg?width=1280"
-        },
-        {
-          "title": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
-          "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
-          "summary": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/0ec2ecf5-b537-4cee-860f-6bc55a942ebe/AAABojqZDlc/AAABnSSvrFg/16x9-big/al-scharaa-124.jpg?width=1280"
-        },
-        {
-          "title": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-          "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
-          "summary": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/c8896b43-45b9-46d9-8cfe-f10a2f01ae68/AAABojqAvTA/AAABnSSvrFg/16x9-big/digitaler-fahrzeugschein-104.jpg?width=1280"
-        }
-      ]
-    },
-    {
-      "source": "Telepolis",
-      "headlines": [
-        {
-          "title": "Spaniens Wahl verändert Europas außenpolitische Balance",
-          "url": "https://www.telepolis.de/article/Spaniens-Wahl-veraendert-Europas-aussenpolitische-Balance-11546205.html",
-          "summary": "Madrid steht vor einem Kurswechsel, Washington und Tel Aviv jubeln. Doch wie weit treibt Vox die Konservativen? Ein Gastbeitrag.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/6/4/shutterstock_2659044543-00569f1b5c8c3ca0.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "Schlesinger-Prozess: Die RBB-Boni waren Thema im Rundfunkrat",
-          "url": "https://www.telepolis.de/article/Schlesinger-Prozess-Die-RBB-Boni-waren-Thema-im-Rundfunkrat-11546787.html",
-          "summary": "Die frühere Rundfunkratschefin erinnert sich an Boni und Zulagen. Ob der zuständige Verwaltungsrat die Vereinbarungen billigte, bleibt offen.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/5/5/5/Master_Schlesinger-47a4abf3c72cf755.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "Isar Aerospace kündigt Schwerlastrakete an: Europas Antwort auf SpaceX?",
-          "url": "https://www.telepolis.de/article/Isar-Aerospace-kuendigt-Schwerlastrakete-an-Europas-Antwort-auf-SpaceX-11546085.html",
-          "summary": "Das bayerische Start-up will bis 2031 eine wiederverwendbare Rakete mit 50 Tonnen Nutzlast starten. Offen bleiben Finanzierung und Triebwerksdetails.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/0/4/isaraerospaceNewSuperheavy-32e2de3227978703.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        }
-      ]
-    },
     {
       "source": "SZ",
       "headlines": [
         {
-          "title": "Organisierte Kriminalität: „Gen-Z-Mafia“ in Deutschland: Jung, brutal und skrupellos",
-          "url": "https://www.sueddeutsche.de/panorama/genz-mafia-organisierte-kriminalitaet-bka-berlin-tuerkei-schutzgeld-gewalt-als-dienstleistung-daltons-li.3588325",
-          "summary": "Ein vertraulicher BKA-Bericht kommt zu dem Schluss, dass sich die türkeistämmige Organisierte Kriminalität immer weiter ausbreitet. Vor allem eine Gruppe sticht heraus: Sie schießt schnell, verschwindet wieder – und vermarktet sich auf Social Media.",
+          "title": "Aus im DFB-Pokal: Zweifel an der Dortmunder Widerstandskraft kommen zur Unzeit",
+          "url": "https://www.sueddeutsche.de/sport/dfb-pokal-bvb-frankfurt-li.3590167",
+          "summary": "Trainer Kovac übt Kritik, Schlotterbeck fordert Aufarbeitung: Das 2:5 in Frankfurt wirft die Borussia in ihrer Entwicklung zurück – vor dem Derby auf Schalke wirkt der BVB anfällig wie lange nicht.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "USA: Militärhinrichtung in Texas kann nun doch vollzogen werden",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754",
-          "summary": "Ein Berufungsbericht hob die Entscheidung auf, die Erschießung eines Attentäters vorerst auszusetzen. Es wäre die erste Militärhinrichtung in den USA seit 65 Jahren.",
+          "title": "Krieg in der Ukraine: Bundesregierung bestellt russischen Botschafter ein",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-botschaft-botschafter-russland-li.3585810",
+          "summary": "Zuvor beschädigte eine russische Drohne die deutsche Botschaft in Kiew.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "DFB-Pokal: Ebnoutalib schießt den BVB aus dem Pokal",
-          "url": "https://www.sueddeutsche.de/sport/dfb-pokal-achtelfinale-dortmund-bvb-eintracht-frankfurt-li.3590036",
-          "summary": "Der Nationalstürmer erzielt beim 5:2-Sieg von Eintracht Frankfurt drei Treffer. Bundesliga-Tabellenführer Borussia Dortmund hat nun zwei Spiele in Serie verloren.",
+          "title": "Newsblog zu Nahost: Koalition in Israel wackelt – Bennett stellt neue Bedingungen",
+          "url": "https://www.sueddeutsche.de/politik/nahost-news-liveblog-gaza-israel-koalition-verhandlungen-bennett-bedingungen-li.3586371",
+          "summary": "Erst schien Gadi Eisenkot alle Partner für eine Koalition gewonnen zu haben. Nun stellt das Mitte-rechts-Bündnis Bejachad neue Bedingungen.",
           "source": "SZ",
           "paywall": false,
           "image": null
