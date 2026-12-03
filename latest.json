@@ -1,30 +1,88 @@
 {
-  "generated": "2026-12-03T11:01:48.495Z",
-  "timestamp": "3.12.2026, 12:01:48",
+  "generated": "2026-12-03T15:01:59.070Z",
+  "timestamp": "3.12.2026, 16:01:59",
   "news": [
+    {
+      "source": "Spiegel",
+      "headlines": [
+        {
+          "title": "Handball-Bundesliga der Frauen: Machtmissbrauch und Demütigungen beim BSV Zwickau",
+          "url": "https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss",
+          "summary": "Die deutschen Handballerinnen sollen bei der EM eine Medaille holen. Beim Bundesligisten Zwickau zeigt sich, wie prekär die Bedingungen dafür sind. Es geht um Demütigungen durch den Trainer und Bezahlung unter dem Mindestlohn.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/1aebf719-72fe-409f-9c78-6b0e2b4138e0_w1200_r1.778_fpx44_fpy42.jpg"
+        },
+        {
+          "title": "Ulrich Siegmund: Wie die rechtsextreme AfD in Sachsen-Anhalt die Macht übernehmen will - und was dann droht",
+          "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-die-rechtsextreme-afd-in-sachsen-anhalt-die-macht-uebernehmen-will-und-was-dann-droht-a-869b1cd6-b837-485e-9f7f-38af20a368e5#ref=rss",
+          "summary": "Ulrich Siegmund will erster AfD-Ministerpräsident werden, Alice Weidel später Kanzlerin. Dabei setzen die Rechtsextremen auf Sahra Wagenknechts BSW und die CDU. Die SPIEGEL-Titelstory.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/2feec3a9-b3f0-4015-b87c-3dc639e14407_w1200_r1.778_fpx48_fpy28.jpg"
+        },
+        {
+          "title": "Nvidia: Jensen Huang im Livestream zu China-Chips und Alice Huang",
+          "url": "https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss",
+          "summary": "Hightech-Chips gelangten nach China, die ehemalige chinesische Geliebte hatte Zugang zu seinem Computer und Handy: In der Nvidia-Affäre sagt Unternehmenschef Jensen Huang erneut im US-Kongress aus. Diesmal öffentlich.",
+          "source": "Spiegel",
+          "paywall": false,
+          "image": null
+        }
+      ]
+    },
+    {
+      "source": "Tagesschau",
+      "headlines": [
+        {
+          "title": "Nun wollen drei für Ministerpräsidentenwahl in Sachsen-Anhalt kandidieren",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+          "summary": "SPD und Grüne haben sich nach Informationen des ARD-Hauptstadtstudios auf einen weiteren Kandidaten für die Wahl des Ministerpräsidenten in Sachsen-Anhalt geeinigt. Der Name soll am Freitagnachmittag genannt werden.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/34a5a278-2f8e-4f39-943c-a205b807c50c/AAABoHwuNbM/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-324.jpg?width=1280"
+        },
+        {
+          "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
+          "summary": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken auf ein Zwei-Jahres-Tief.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/83605876-6a7f-4210-9d59-51afa1125c1a/AAABojunBy8/AAABnSSvrFg/16x9-big/cisa-100.jpg?width=1280"
+        },
+        {
+          "title": "Erstmals mehr reine E-Autos als Hybride verkauft",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
+          "summary": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden erstmals mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/b2035dfc-093f-4d93-a839-5fc90bdaf459/AAABocT3EzY/AAABnSSvrFg/16x9-big/e-auto-258.jpg?width=1280"
+        }
+      ]
+    },
     {
       "source": "SZ",
       "headlines": [
         {
-          "title": "Aus im DFB-Pokal: Zweifel an der Dortmunder Widerstandskraft kommen zur Unzeit",
-          "url": "https://www.sueddeutsche.de/sport/dfb-pokal-bvb-frankfurt-li.3590167",
-          "summary": "Trainer Kovac übt Kritik, Schlotterbeck fordert Aufarbeitung: Das 2:5 in Frankfurt wirft die Borussia in ihrer Entwicklung zurück – vor dem Derby auf Schalke wirkt der BVB anfällig wie lange nicht.",
+          "title": "Ukraine: Russland terrorisiert Kiew",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-kiew-drohnenangriffe-russland-luftabwehr-saporischschija-charkiw-li.3590222",
+          "summary": "Russland setzt jetgetriebene, autonom gesteuerte Drohnen und Marschflugkörper ein, gegen die Kiew kaum Abwehrraketen hat. Die schreckliche Bilanz von zwei Tagen Dauerfeuer.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Krieg in der Ukraine: Bundesregierung bestellt russischen Botschafter ein",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-botschaft-botschafter-russland-li.3585810",
-          "summary": "Zuvor beschädigte eine russische Drohne die deutsche Botschaft in Kiew.",
+          "title": "Unheilbar krank: Wenn das Leben nicht mehr bis Weihnachten reicht",
+          "url": "https://www.sueddeutsche.de/muenchen/hospiz-muenchen-sterben-palliativmedizin-christophorus-hospiz-verein-sz-gute-werke-spenden-li.3570682",
+          "summary": "Es begann mit Bauchschmerzen, dann kam die Diagnose Krebs. Ella verbringt ihre letzten Tage in einem Münchner Hospiz. Wie blickt jemand auf das Leben, der weiß, dass es bald zu Ende geht?",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Newsblog zu Nahost: Koalition in Israel wackelt – Bennett stellt neue Bedingungen",
-          "url": "https://www.sueddeutsche.de/politik/nahost-news-liveblog-gaza-israel-koalition-verhandlungen-bennett-bedingungen-li.3586371",
-          "summary": "Erst schien Gadi Eisenkot alle Partner für eine Koalition gewonnen zu haben. Nun stellt das Mitte-rechts-Bündnis Bejachad neue Bedingungen.",
+          "title": "Ukraine: Pistorius warnt Putin auf Russisch, Wadephul bestellt Botschafter ein",
+          "url": "https://www.sueddeutsche.de/politik/kiew-russland-ukraine-boris-pistorius-wladimir-putin-botschaft-li.3590191",
+          "summary": "Berlin ist empört über einen russischen Angriff, bei dem die deutsche Botschaft in Kiew getroffen wurde. Derweil strebt die Bundesregierung ein schärferes Vorgehen gegen Moskaus Schattenflotte an.",
           "source": "SZ",
           "paywall": false,
           "image": null
