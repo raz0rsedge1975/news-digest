@@ -1,36 +1,7 @@
 {
-  "generated": "2026-12-03T23:00:13.942Z",
-  "timestamp": "4.12.2026, 00:00:13",
+  "generated": "2026-12-04T03:02:20.799Z",
+  "timestamp": "4.12.2026, 04:02:20",
   "news": [
-    {
-      "source": "FAZ",
-      "headlines": [
-        {
-          "title": "InnenMINISTERKonferenz: Als der SPD-Minister über die AfD spricht, sind die Unionskollegen überrascht",
-          "url": "https://www.faz.net/aktuell/politik/inland/innenminister-sind-uneins-ueber-den-umgang-mit-der-afd-201740817.html",
-          "summary": "Sollten andere Bundesländer weiterhin Polizisten nach Sachsen-Anhalt schicken? Mit dem Vorstoß von Hamburgs Innensenator Andy Grote hatten die  Unionskollegen nicht gerechnet.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/e40d1f9e3713/w6144h3210x0y765o/202612/614d84fb-7db5-4787-a9b4-6261f92ef4af/die-innenministerkonferenz-am.webp"
-        },
-        {
-          "title": "Angebliches Telefonat: Russlands Propaganda kennt gerade nur noch ein Thema",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/gefaelschtes-transkript-russlands-desinformationskampagne-laeuft-auf-hochtouren-201741781.html",
-          "summary": "Russische Kriegsblogger verbreiten das vermeintliche Transkript eines Gesprächs zwischen Burnham und Macron. Alles deutet auf eine gezielte Kampagne hin.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/35b3115f8ce5/w3625h1894x0y162o/202611/e76c3020-2551-464e-845a-7307fb160faf/emmanuel-macron-und-andy.webp"
-        },
-        {
-          "title": "Angriff auf Kiew: Auf Russisch zu protestieren reicht nicht",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/auf-russisch-zu-protestieren-reicht-nicht-201741473.html",
-          "summary": "Auch Deutschland steckt, konfrontiert mit Putins Eskalationskurs, in einem Dilemma. Aber es gibt Auswege.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/99cb25dc5d76/w5436h2840x0y658o/202612/e9dd6488-baf9-4d5a-92ae-c9d7686fdb52/die-ukrainische-hauptstadt.webp"
-        }
-      ]
-    },
     {
       "source": "Spiegel",
       "headlines": [
@@ -39,8 +10,8 @@
           "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss",
           "summary": "Der Nvidia-Chef wird vor dem US-Senat gegrillt – und macht keine gute Figur. Seine demonstrative Ahnungslosigkeit nervt Republikaner wie Demokraten, bis einer fragt: »Glauben Sie auch, Elvis lebt noch?«",
           "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/f1d9c0af-a67e-4e9a-b65b-5d734941e300_w1200_r1.778_fpx53_fpy53.jpg"
+          "paywall": false,
+          "image": null
         },
         {
           "title": "Streit über EEG und Netzpaket: Energie-Chaostage in der Union",
@@ -55,93 +26,6 @@
           "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss",
           "summary": "Kommt die rechtsextreme und russlandnahe AfD in Sachsen-Anhalt an die Macht, dürfte sie Zugriff auf den Verfassungsschutz bekommen. Für den deutschen Sicherheitsapparat gilt das als »Worst Case«.",
           "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/bcc0d9df-2be5-4734-a994-f739eecdcc10_w1200_r1.778_fpx51_fpy36.jpg"
-        }
-      ]
-    },
-    {
-      "source": "Tagesschau",
-      "headlines": [
-        {
-          "title": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-          "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-          "summary": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/10161206-8445-4dde-a6dd-1a0950af5389/AAABoj2j9c0/AAABnSSvrFg/16x9-big/kiew-angriffe-118.jpg?width=1280"
-        },
-        {
-          "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-          "summary": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/c717d1fa-e88a-4f64-90cc-4e484ac85802/AAABoj08I9A/AAABnSSvrFg/16x9-big/huang-144.jpg?width=1280"
-        },
-        {
-          "title": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
-          "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
-          "summary": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/c31c6953-1e5e-4c9c-9c3d-c85156563daf/AAABoj1e6lA/AAABnSSvrFg/16x9-big/teilnehmer-technologie-treffen-paris-100.jpg?width=1280"
-        }
-      ]
-    },
-    {
-      "source": "Telepolis",
-      "headlines": [
-        {
-          "title": "Gasspeicher: EU will 90-Prozent-Ziel beenden – wer sorgt dann vor?",
-          "url": "https://www.telepolis.de/article/Gasspeicher-EU-will-90-Prozent-Ziel-beenden-wer-sorgt-dann-vor-11548533.html",
-          "summary": "Brüssel will Versorger in die Pflicht nehmen. Diese Pflicht gibt es längst. Neu ist, dass viele Betriebe ihren Gas-Schutz verlieren könnten.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/4/3/7/shutterstock_1978980128-dbfb987ed10a725c.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "Chinas Weltraumwaffentest: Was bisher bekannt ist",
-          "url": "https://www.telepolis.de/article/Chinas-Weltraumwaffentest-Was-bisher-bekannt-ist-11547454.html",
-          "summary": "Das Pentagon bestätigt einen chinesischen Test einer Waffe im Erdorbit. Details bleiben dünn, doch der Vorfall zeigt, wie das All zunehmend zum Schauplatz wird.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/8/9/2/shutterstock_2513687781-eda2369e842dce62.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        },
-        {
-          "title": "Strompreis auf höchstem Stand seit 2022: Windflaute trifft auf Kälte",
-          "url": "https://www.telepolis.de/article/Strompreis-auf-hoechstem-Stand-seit-2022-Windflaute-trifft-auf-Kaelte-11547639.html",
-          "summary": "Der Börsenstrompreis springt um 135 Prozent. Netzengpässe und kaum gefüllte Gasspeicher verschärfen die Lage.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/9/8/7/wind-5-b81c122eb1d261d6.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
-        }
-      ]
-    },
-    {
-      "source": "SZ",
-      "headlines": [
-        {
-          "title": "Newsblog zu den Landtagswahlen: Sachsen-Anhalts Sozialministerin Petra Grimm-Benne soll gegen Siegmund antreten – Kritik von der CDU",
-          "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-li.3590083",
-          "summary": "Grüne und SPD wollen so verhindern, dass sich der AfD-Spitzenkandidat in wenigen Tagen zum Ministerpräsidenten wählen lässt. Von der CDU erntet sie Ablehnung.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
-          "summary": "Das Verteidigungsministerium kündigt weitere Unterstützung für die ukrainische Luftverteidigung an – einen Tag, nachdem eine russische Drohne nahe der deutschen Botschaft in Kiew eingeschlagen war.",
-          "source": "SZ",
-          "paywall": false,
-          "image": null
-        },
-        {
-          "title": "Debatte: Gospodin Präsident!",
-          "url": "https://www.sueddeutsche.de/kultur/boris-pistorius-russisch-wladimir-putin-li.3590624",
-          "summary": "Verteidigungsminister Boris Pistorius richtet einen Appell auf Russisch an Kremlchef Putin. Ein Beitrag zur Völkerverständigung? Eher einer für Moskaus Staatspropaganda.",
-          "source": "SZ",
           "paywall": false,
           "image": null
         }
