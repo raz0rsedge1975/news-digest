@@ -1,31 +1,147 @@
 {
-  "generated": "2026-12-04T03:02:20.799Z",
-  "timestamp": "4.12.2026, 04:02:20",
+  "generated": "2026-12-07T19:00:08.183Z",
+  "timestamp": "7.12.2026, 20:00:08",
   "news": [
+    {
+      "source": "FAZ",
+      "headlines": [
+        {
+          "title": "Deutschland Liveblog: SPD und Grüne unterstützen Zieschang",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-spd-und-gruene-unterstuetzen-zieschang-faz-110093143.html",
+          "summary": "Parteien wollen Stimmen gegen AfD-Kandidaten Siegmund bündeln +++ Sozialministerin Grimm-Benne (SPD) zieht Kandidatur zurück +++ Woidke warnt vor AfD-Ministerpräsidenten +++ alle Entwicklungen im Liveblog",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/f6569988d11b/w5315h2777x0y319o/202612/8751fa9d-e0c2-4af7-a8e9-cf31388339ef/innenministerin-tamara.webp"
+        },
+        {
+          "title": "Sachsen-Anhalt: Mit heißer Nadel gestrickt",
+          "url": "https://www.faz.net/aktuell/politik/inland/ministerpraesidentenwahl-in-sachsen-anhalt-kann-ulrich-siegmund-gestoppt-werden-201751365.html",
+          "summary": "Fieberhaft versuchen die Gegner der AfD einen Ministerpräsidenten Ulrich Siegmund zu verhindern. Wie die Wahl am Dienstag ausgeht, ist völlig offen.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/66b27fa33386/w3744h1956x0y270o/202612/ec8f51a4-fc2e-4a24-b17d-c44bf3860628/der-afd-politiker-ulrich.webp"
+        },
+        {
+          "title": "Sachsen-Anhalt: Mit Stahlknecht wäre die CDU vielleicht besser gefahren",
+          "url": "https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-mit-stahlknecht-waere-die-cdu-besser-gefahren-201752081.html",
+          "summary": "Sachsen-Anhalt ist ein Experimentierfeld für den Umgang mit der AfD. Der Name Holger Stahlknecht steht für einen neuen Kurs. Es ist nicht die Linie von Merz.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/625c16fea613/w2430h1269x154y509o/202012/43600.0.61228860/holger-stahlknecht-cdu-nach.webp"
+        }
+      ]
+    },
     {
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Jensen Huang: Der »Ich weiß es nicht mehr so genau«-CEO von Nvidia in der Senatsanhörung",
-          "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss",
-          "summary": "Der Nvidia-Chef wird vor dem US-Senat gegrillt – und macht keine gute Figur. Seine demonstrative Ahnungslosigkeit nervt Republikaner wie Demokraten, bis einer fragt: »Glauben Sie auch, Elvis lebt noch?«",
+          "title": "Shiyan 33: Chinas Test einer Weltraumwaffe alarmiert die USA",
+          "url": "https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss",
+          "summary": "Der Satellit »Shiyan 33« soll auf ein Ziel im All gefeuert haben – womöglich auf eine eigens dazu gestartete Rakete. Baut China bereits an dem Abwehrschirm, von dem Donald Trump nur träumt?",
           "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/71e22b1f-80a3-483b-bb59-14482766f9c6_w1200_r1.778_fpx51_fpy48.jpg"
+        },
+        {
+          "title": "Johann Wadephul: Wie der Außenminister die Chinesen auf einen härteren Kurs beim Handel einstimmt",
+          "url": "https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss",
+          "summary": "Außenminister Johann Wadephul mahnt bei seinem Chinabesuch zu Fairness in den Wirtschaftsbeziehungen. Viel Hoffnung machen ihm seine Gesprächspartner aber nicht. Für eines sind sie ihm immerhin dankbar.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/72bb1bc9-d679-4ee6-b598-24fdaff57aa5_w1200_r1.778_fpx35.8_fpy45.jpg"
+        },
+        {
+          "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: SPD und Grüne unterstützen Tamara Zieschang",
+          "url": "https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss",
+          "summary": "Sachsen-Anhalts Landtag steht vor der Wahl eines Regierungschefs. Ulrich Siegmund von der AfD benötigt drei Stimmen mehr, als seine Fraktion hat. Nun gibt es eine neue Aufstellung der Gegenkandidatinnen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/ec261bae-32d2-4ea7-a8b4-a9359ea4913a_w1200_r1.778_fpx47.32_fpy45.jpg"
+        }
+      ]
+    },
+    {
+      "source": "Tagesschau",
+      "headlines": [
+        {
+          "title": "ARD-Umfrage: Leichte Verschiebung nach rechts",
+          "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
+          "summary": "Die Deutschen nehmen das Parteienspektrum im Land zunehmend polarisiert wahr. Sich selbst verorten sie im Schnitt genau in der Mitte, wie eine repräsentative Umfrage im Auftrag der ARD zeigt. Das war zuletzt noch anders. Von Jörg Schönenborn.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/128fe11c-b91b-45c6-b6c7-f2eb72ed89ff/AAABobEuROM/AAABnSSvrFg/16x9-big/menschenmenge-198.jpg?width=1280"
+        },
+        {
+          "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+          "summary": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12. 500 weitere Jobs wegfallen.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/8935c8eb-e3bc-4f61-bab3-ac12b0060ccd/AAABolGyHN0/AAABnSSvrFg/16x9-big/audi-neckarsulm-104.jpg?width=1280"
+        },
+        {
+          "title": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+          "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+          "summary": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde?",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/78741590-1f38-4983-8d64-4fec19d3699b/AAABok_fZQw/AAABnSSvrFg/16x9-big/hasina-102.jpg?width=1280"
+        }
+      ]
+    },
+    {
+      "source": "Telepolis",
+      "headlines": [
+        {
+          "title": "Zerfall der Sowjetunion: Was Russland und die Ukraine 1991 unterschrieben",
+          "url": "https://www.telepolis.de/article/Zerfall-der-Sowjetunion-Was-Russland-und-die-Ukraine-1991-unterschrieben-11552054.html",
+          "summary": "Am 8. Dezember 1991 versprachen sich Russland und die Ukraine, ihre Grenzen zu achten. Ausgetreten ist Kiew aus dem Abkommen nie.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/2/5/Screenshot_2026-12-07_170304-7542fbfa95b3c2ac.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+        },
+        {
+          "title": "Le Pen wirbt um Meloni. Was heißt das für Deutschland?",
+          "url": "https://www.telepolis.de/article/Le-Pen-wirbt-um-Meloni-Was-heisst-das-fuer-Deutschland-11552000.html",
+          "summary": "Marine Le Pen entwirft in Rom ein Bündnis der Mittelmeerländer. Sie will Frankreichs Gewicht in der EU anders einsetzen. Giorgia Meloni hält sich bedeckt.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/1/9/7/Master_Meloni-697f32abb582f08a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+        },
+        {
+          "title": "„Das BSW ist ein Sahra-Fanclub“",
+          "url": "https://www.telepolis.de/article/Das-BSW-ist-ein-Sahra-Fanclub-11551509.html",
+          "summary": "Beim BSW-Parteitag vergangene Woche wurde heftig gerungen – doch der eingeschlagene Kurs steht. Ralf Krämer zog Konsequenzen – ein Parteiaustrittsgespräch.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/9/4/6/shutterstock_2510705507-209d5ee83444548e.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+        }
+      ]
+    },
+    {
+      "source": "SZ",
+      "headlines": [
+        {
+          "title": "Sachsen-Anhalt: Zwei Frauen gegen Siegmund",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ministerpraesidentenwahl-afd-cdu-li.3591929",
+          "summary": "SPD und Grüne wollen in Sachsen-Anhalt nun die CDU-Kandidatin Tamara Zieschang unterstützen, um einen AfD-Ministerpräsidenten zu verhindern. Ob das gelingt? In Magdeburg richten sich einige „seelisch und moralisch auf eine Nachtschicht ein“.",
+          "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "Streit über EEG und Netzpaket: Energie-Chaostage in der Union",
-          "url": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f#ref=rss",
-          "summary": "Das Energie-Gesetzespaket der schwarz-roten Koalition droht auf den letzten Metern zu scheitern: Die Union stellt den eben erst gefundenen Kompromiss mit der SPD infrage. Einige wollen gleich alles zurückdrehen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/42247f4e-b69b-4ae7-8d12-daca75143128_w1200_r1.778_fpx42_fpy45.jpg"
+          "title": "Sachsen-Anhalt: Nur mit der Methode Ungarn lässt sich ein Ministerpräsident Siegmund verhindern",
+          "url": "https://www.sueddeutsche.de/meinung/kommentar-sachsen-anhalt-ulrich-siegmund-afd-ministerpraesidentenwahl-li.3591949",
+          "summary": "CDU, SPD und Grüne beschließen in letzter Minute, ihrer Verantwortung für die liberale Demokratie gerecht zu werden.  Nun steht auch die Linke an diesem Dienstag vor einer historischen Entscheidung.",
+          "source": "SZ",
+          "paywall": false,
+          "image": null
         },
         {
-          "title": "Sachsen-Anhalt: Was ein AfD-Zugriff auf den Verfassungsschutz bedeuten würde",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss",
-          "summary": "Kommt die rechtsextreme und russlandnahe AfD in Sachsen-Anhalt an die Macht, dürfte sie Zugriff auf den Verfassungsschutz bekommen. Für den deutschen Sicherheitsapparat gilt das als »Worst Case«.",
-          "source": "Spiegel",
+          "title": "Zeitung übernimmt Filmplattform: „New York Times“ kauft Letterboxd",
+          "url": "https://www.sueddeutsche.de/medien/new-york-times-letterboxd-uebernahme-filmbewertungsplattform-social-media-li.3592535",
+          "summary": "Das Netzwerk für Filmfans mit seinen 35 Millionen Nutzern ist dem Zeitungsunternehmen 330 Millionen Dollar wert.",
+          "source": "SZ",
           "paywall": false,
           "image": null
         }
