@@ -1,10 +1,18 @@
 {
-  "generated": "2026-12-08T07:00:08.216Z",
-  "timestamp": "8.12.2026, 08:00:08",
+  "generated": "2026-12-08T11:00:10.062Z",
+  "timestamp": "8.12.2026, 12:00:10",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Deutschland Liveblog: Was bedeutet das Ergebnis des ersten Wahlgangs in Magdeburg?",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-afd-kandidat-ulrich-siegmund-scheitert-im-ersten-wahlgang-in-sachsen-anhalt-faz-110093143.html",
+          "summary": "41 Stimmen für Siegmund +++ eine Stimme fehlt zur absoluten Mehrheit +++ mindestens zwei Stimmen aus anderen Fraktionen +++ Sitzung unterbrochen +++ Demonstranten auf dem Domplatz +++ alle Entwicklungen im Liveblog",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/ab8e1bf8a697/w5394h2818x0y948o/v/2026/12/08/YnSrw8iF/ulrich-siegmund-afd-nach-dem.webp"
+        },
         {
           "title": "Wahl in Magdeburg: Respekt und Freiheit für Sachsen-Anhalt",
           "url": "https://www.faz.net/aktuell/politik/inland/wahl-in-magdeburg-respekt-fuer-sachsen-anhalt-201752203.html",
@@ -14,20 +22,12 @@
           "image": "https://media0.faz.net/image/w1200h627/da080e53159f/w5011h2618x196y477o/202612/2235ce78-1d76-49c9-b9da-d28208db80bf/polizisten-entladen-am-7.webp"
         },
         {
-          "title": "Sachsen-Anhalt: Mit heißer Nadel gestrickt",
-          "url": "https://www.faz.net/aktuell/politik/inland/ministerpraesidentenwahl-in-sachsen-anhalt-kann-ulrich-siegmund-gestoppt-werden-201751365.html",
-          "summary": "Fieberhaft versuchen die Gegner der AfD einen Ministerpräsidenten Ulrich Siegmund zu verhindern. Wie die Wahl am Dienstag ausgeht, ist völlig offen.",
+          "title": "Wahl in Sachsen-Anhalt: Kein Chef eines DAX-Konzerns trifft sich mit Chrupalla",
+          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wahl-in-sachsen-anhalt-kein-dax-konzern-chef-trifft-sich-mit-chrupalla-201734683.html",
+          "summary": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. hat nachgefragt.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/66b27fa33386/w3744h1956x0y270o/202612/ec8f51a4-fc2e-4a24-b17d-c44bf3860628/der-afd-politiker-ulrich.webp"
-        },
-        {
-          "title": "Deutschland Liveblog: CDU-Landeschef plädiert für Expertenregierung in Sachsen-Anhalt",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-spd-und-gruene-unterstuetzen-zieschang-faz-110093143.html",
-          "summary": "SPD und Grüne unterstützen Zieschang +++ Parteien wollen Stimmen gegen AfD-Kandidaten Siegmund bündeln +++ Sozialministerin Grimm-Benne (SPD) zieht Kandidatur zurück +++ alle Entwicklungen im Liveblog",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/a6b9b8b8c0a9/w5952h3109x0y119o/202612/ad6e100d-ac74-4563-a763-327add2ea797/das-gebaeude-der-staatskanzlei.webp"
+          "image": "https://media0.faz.net/image/w1200h627/2f47616ea457/w4366h2281x693y224o/202609/43601.0.2523503831/auf-anfrage-der-f-a-z.webp"
         }
       ]
     },
@@ -35,28 +35,28 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Sachsen-Anhalt: Wird Ulrich Siegmund Regierungschef? Newsblog",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-wird-ulrich-siegmund-regierungschef-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss",
-          "summary": "Im Magdeburger Landtag steht die Wahl eines neuen Ministerpräsidenten an. Ulrich Siegmund möchte der erste Regierungschef der rechtsextremen AfD werden – und zwei Gegenkandidatinnen wollen dies verhindern. Die Entwicklungen in der Liveanalyse.",
+          "title": "Sachsen-Anhalt: AfD-Politiker Siegmund scheitert im ersten Wahlgang",
+          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss",
+          "summary": "Im Magdeburger Landtag hat der Rechtsextreme Ulrich Siegmund im ersten Wahlgang 41 Stimmen bekommen – zu wenig für eine absolute Mehrheit, aber zwei mehr, als die AfD Abgeordnete hat. CDU-Kandidatin Tamara Zieschang erhält 26 Stimmen, Linke-Kandidatin Eva von Angern zehn. Fest steht: Es muss Abweichler gegeben haben. Die Entwicklungen in der Liveanalyse.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/3e47b337-3b7e-4c15-bcc2-ffe2b6761d42_w1200_r1.778_fpx53_fpy79.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/1ecbc6a1-5b98-4a00-9c68-8c2f640dfd2b_w1200_r1.778_fpx55_fpy52.jpg"
         },
         {
-          "title": "News: Ministerpräsidentenwahl in Sachsen-Anhalt, Chinas Übermacht wächst, künftiger Kita-Personalbedarf",
-          "url": "https://www.spiegel.de/politik/deutschland/news-ministerpraesidentenwahl-in-sachsen-anhalt-chinas-uebermacht-waechst-kuenftiger-kita-personalbedarf-a-b46d9dcc-c713-4fe6-8edd-a1638204a9b5#ref=rss",
-          "summary": "In Magdeburg wird die deutsche Demokratie getestet. China wird stärker, als uns lieb sein kann. Und in den Kitas gibt es mehr Platz, aber nicht überall ausreichend Personal. Das ist die Lage am Dienstagmorgen.",
+          "title": "Rente: Thorsten Frei rechtfertigt Verschiebung des Rentenpakets auf 2027",
+          "url": "https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss",
+          "summary": "Anders als von Kanzler Merz angekündigt, kommt die Rentenreform nicht mehr vor Weihnachten. SPD und Union wollen mehr Zeit. Unionsfraktionschef Frei gibt zu: »Wir waren schon mal näher am Ziel.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/09c3c591-5405-40e8-b94d-db4de7365237_w1200_r1.778_fpx62.69_fpy50.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/803b8cfa-4d8e-4a38-bc76-80565506a291_w1200_r1.778_fpx46.66_fpy50.jpg"
         },
         {
-          "title": "US-Senat: Was Chuck Schumers angekündigter Rückzug für 2028 bedeutet",
-          "url": "https://www.spiegel.de/ausland/us-senat-was-chuck-schumers-angekuendigter-rueckzug-fuer-2028-bedeutet-a-81c39a6c-16fa-49c5-bccd-0436365115ac#ref=rss",
-          "summary": "Gerade erst wurde Chuck Schumer mit 76 Jahren zum künftigen Mehrheitsführer im US-Senat gewählt. Jetzt kündigt er seinen Rückzug für 2028 an. Endet die Herrschaft der Alten? Und was bedeutet das alles für das Weiße Haus?",
+          "title": "EEG und Netzpaket: Neuer Kompromiss für Energiepaket",
+          "url": "https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss",
+          "summary": "Es bleiben wenige Stunden, um mehrere wichtige Energiegesetze noch in diesem Jahr zu verabschieden. Nun haben SPD und Union einen Weg gefunden – falls die Unionsfraktion komplett zustimmt.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/21c35717-d40b-4c3d-8343-7c1ef29ed404_w1200_r1.778_fpx39_fpy39.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/400124bb-0001-0004-0000-000001480412_w1200_r1.778_fpx31.34_fpy50.jpg"
         }
       ]
     },
@@ -64,28 +64,28 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Albaniens schwieriger Kampf gegen die Mafia",
-          "url": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
-          "summary": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt.",
+          "title": "Thyssenkrupp erwartet weiter schwierige Bedingungen",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/thyssenkrupp-jahreszahlen-ausblick-100.html",
+          "summary": "Der Industriekonzern Thyssenkrupp rechnet auch im neuen Geschäftsjahr mit schwierigen Marktbedingungen. Das laufende Restrukturierungs-Programm und damit verbundene Einsparungen sollen das Ergebnis stützen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/b9a4b682-1eab-4ff6-9c7e-37ec1c3b1198/AAABolRt9s8/AAABnSSvrFg/16x9-big/kokain-276.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/061f3e29-86b9-4def-8a2f-8c4112381384/AAABolTxOW0/AAABnSSvrFg/16x9-big/stahl-234.jpg?width=1280"
         },
         {
-          "title": "Marktbericht: Tech-Verluste bringen DAX nicht aus dem Tritt",
+          "title": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+          "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+          "summary": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne Allweiss.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/19f04a24-921b-4ded-a512-1f93b839e8d2/AAABolTsOAU/AAABnSSvrFg/16x9-big/andrej-babis-144.jpg?width=1280"
+        },
+        {
+          "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
           "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-          "summary": "In den USA bleibt die KI-Branche unter Druck, aber der DAX stemmt sich gegen die negative Stimmung. Die Aktien von Tesla und Nvidia fallen weit zurück und der Fed-Zinsentscheid sorgt für Spannung.",
+          "summary": "Der DAX startet heute einen Erholungsversuch. Dabei sind die Voraussetzungen nicht ideal: Die deutsche Industrieproduktion schrumpft, und in den USA steht am Mittwoch der Zinsentscheid der Notenbank an.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/7de8811d-fb9e-46a1-ab3b-f0f51448e01d/AAABocSLp9g/AAABnSSvrFg/16x9-big/boerse-562.jpg?width=1280"
-        },
-        {
-          "title": "Liveblog: ++ Erste Protestaktionen in Magdeburg gestartet ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-          "summary": "Vor der Ministerpräsidentenwahl haben in Sachsen-Anhalts Hauptstadt Magdeburg erste Proteste begonnen. Erst gestern Abend haben SPD und Grüne angekündigt, bei der Wahl CDU-Kandidatin Zieschang unterstützen zu wollen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/3f508e1e-3152-4e26-9925-baab984fa2c0/AAABolRgn0Q/AAABnSSvrFg/16x9-big/magdeburg-demo-ministerpraesidentenwahl-100.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/2609e1b0-d1f0-4c7b-b37c-1557eb7b88f2/AAABn8telGg/AAABnSSvrFg/16x9-big/boerse-536.jpg?width=1280"
         }
       ]
     },
@@ -93,28 +93,28 @@
       "source": "Telepolis",
       "headlines": [
         {
-          "title": "Deutschland Kriegspartei? Wie der BND Zielkoordinaten für Russland liefern soll",
-          "url": "https://www.telepolis.de/article/Deutschland-Kriegspartei-Wie-der-BND-Zielkoordinaten-fuer-Russland-liefern-soll-11551747.html",
-          "summary": "Der BND bereitet offenbar vor, der Ukraine Zielkoordinaten für Angriffe auf russischem Boden zu liefern. Ein Bundestagsmandat wäre womöglich nicht nötig.",
+          "title": "Politischer Streik: Anwalt nennt Verbot ein Erbe der NS-Zeit",
+          "url": "https://www.telepolis.de/article/Politischer-Streik-Anwalt-nennt-Verbot-ein-Erbe-der-NS-Zeit-11551246.html",
+          "summary": "Gewerkschaften diskutieren Streik gegen Sozialkürzungen. Anwalt Hopmann: Verbot nicht im Grundgesetz verankert, sondern ein Erbe von NS-Jurist Nipperdey.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/0/6/9/shutterstock_2554088235-4537f3b4c1a4a4df.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/8/1/3/bt-flag-65f3541e0a96ac59.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         },
         {
-          "title": "Zerfall der Sowjetunion: Was Russland und die Ukraine 1991 unterschrieben",
-          "url": "https://www.telepolis.de/article/Zerfall-der-Sowjetunion-Was-Russland-und-die-Ukraine-1991-unterschrieben-11552054.html",
-          "summary": "Am 8. Dezember 1991 versprachen sich Russland und die Ukraine, ihre Grenzen zu achten. Ausgetreten ist Kiew aus dem Abkommen nie.",
+          "title": "Chatkontrolle: 664 Forscher warnen vor dem Scannen privater Nachrichten",
+          "url": "https://www.telepolis.de/article/Chatkontrolle-664-Forscher-warnen-vor-dem-Scannen-privater-Nachrichten-11552734.html",
+          "summary": "Aus der Übergangslösung für Messenger-Kontrollen soll ein Dauerzustand werden. Juristen und Forscher schlagen Alarm. Fällt der Schutz der Verschlüsselung?",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/2/5/Screenshot_2026-12-07_170304-7542fbfa95b3c2ac.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/5/7/3/shutterstock_2382540013-46a58225eb4bb1b6.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         },
         {
-          "title": "Le Pen wirbt um Meloni. Was heißt das für Deutschland?",
-          "url": "https://www.telepolis.de/article/Le-Pen-wirbt-um-Meloni-Was-heisst-das-fuer-Deutschland-11552000.html",
-          "summary": "Marine Le Pen entwirft in Rom ein Bündnis der Mittelmeerländer. Sie will Frankreichs Gewicht in der EU anders einsetzen. Giorgia Meloni hält sich bedeckt.",
+          "title": "Seltene Erden: Flüsse vergiftet, Thailand stoppt Chemikalien-Export",
+          "url": "https://www.telepolis.de/article/Seltene-Erden-Fluesse-vergiftet-Thailand-stoppt-Chemikalien-Export-11551703.html",
+          "summary": "Thailands Regierung verhängt Exportverbot für Bergbauchemikalien nach Myanmar. Arsenverseuchung durch Seltene-Erden-Abbau vergiftet Flüsse. China will helfen.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/1/9/7/Master_Meloni-697f32abb582f08a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/0/4/6/Kevnmh__cropped_-a49add4da2004a53.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
         }
       ]
     },
@@ -122,25 +122,25 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Vereinte Nationen: Bleiben die UN führungslos?",
-          "url": "https://www.sueddeutsche.de/politik/un-generalsekretaer-antonio-guterres-rebeca-grynspan-lana-nusseibeh-vereinte-nationen-li.3592254",
-          "summary": "Generalsekretär Guterres tritt Ende Dezember ab, doch die Nachfolge ist weiterhin ungeklärt. Zwei Vetomächte blockieren die Kandidatin mit der größten Zustimmung.",
+          "title": "Frankreich: Der Prozess gegen Vincent Bolloré beginnt mit einer Ohrfeige",
+          "url": "https://www.sueddeutsche.de/politik/bollore-ohrfeige-frankreich-afrika-prozess-li.3592375",
+          "summary": "Der rechts identitäre Medienmagnat steht wegen seiner alten Geschäfte in Afrika vor Gericht. Er selbst hält sich für einen Verfolgten.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "USA: US-Haushaltskrach: Trump droht mit Truppenabzug aus Europa",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-us-haushaltsstreit-trump-ukraine-us-truppen-europa-li.3588754",
-          "summary": "Wegen eines drohenden Shutdowns im Haushaltsstreit mit den Demokraten will der US-Präsident auch die militärische Unterstützung für die Ukraine streichen. Im Pentagon soll ein Papier kursieren, das bereits Details festlegt.",
+          "title": "Kunst: Diese Schau versetzt in Schwingung",
+          "url": "https://www.sueddeutsche.de/kultur/tanz-ausstellung-mannheim-kunsthalle-ballett-li.3574484",
+          "summary": "Viele Künstler haben sich vom Tanz inspirieren lassen, von Edgar Degas über Auguste Rodin bis in die Gegenwart. Die Ausstellung „Tanz! “ versammelt wichtige Werke in der Mannheimer Kunsthalle.",
           "source": "SZ",
           "paywall": false,
           "image": null
         },
         {
-          "title": "TV-Kritik „Hart aber fair“: Macht Porno-Ronny bald Bildungspolitik?",
-          "url": "https://www.sueddeutsche.de/medien/tv-kritik-hart-aber-fair-porno-ronny-bildungspolitik-li.3592428",
-          "summary": "Bei „Hart aber fair“ schaut Louis Klamroth in die Glaskugel. Wird in Sachsen-Anhalt ab morgen im Geschichtsunterricht nicht mehr über die NS-Zeit, sondern über die MINT-Errungenschaften im Kaiserreich gesprochen?",
+          "title": "Newsblog zu Sachsen-Anhalt: Siegmund scheitert knapp im ersten Wahlgang",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-siegmund-afd-cdu-spd-li.3591920",
+          "summary": "Der AfD-Kandidat erhält bei der Abstimmung im Landtag 41 Stimmen. Das ist eine zu wenig, um Ministerpräsident zu werden – aber zwei mehr, als die AfD Sitze hat. Woher kommen die Stimmen? Die Suche nach Erklärungen läuft.",
           "source": "SZ",
           "paywall": false,
           "image": null
