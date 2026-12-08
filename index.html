@@ -1,109 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>📰 News Digest</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { 
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-      background: #000000;
-      color: #333;
-      min-height: 100vh;
-      padding: 20px;
-    }
-    .container { max-width: 900px; margin: 0 auto; background: white; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,0.2); overflow: hidden; }
-    .header { background: #2a2a2a; color: white; padding: 40px 20px; text-align: center; }
-    .header h1 { font-size: 2.5em; margin-bottom: 10px; }
-    .header p { font-size: 1.1em; opacity: 0.9; }
-    .timestamp { font-size: 0.9em; opacity: 0.8; margin-top: 10px; }
-    .content { padding: 30px; }
-    .source-section { margin-bottom: 40px; }
-    .source-title { color: #667eea; font-size: 1.5em; border-bottom: 3px solid #667eea; padding-bottom: 10px; margin-bottom: 20px; }
-    .article { 
-      margin-bottom: 25px; 
-      padding: 15px; 
-      background: #f8f9fa; 
-      border-left: 5px solid #667eea; 
-      border-radius: 5px;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .article:hover { transform: translateX(5px); box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2); }
-    .article-title { font-weight: 600; font-size: 1.1em; color: #333; margin-bottom: 8px; }
-    .article-summary { color: #666; line-height: 1.6; margin-bottom: 10px; font-size: 0.95em; }
-    .article-link { 
-      display: inline-block;
-      color: #667eea; 
-      text-decoration: none;
-      font-size: 0.9em;
-      word-break: break-all;
-      max-width: 100%;
-      padding: 5px;
-      background: rgba(102, 126, 234, 0.1);
-      border-radius: 3px;
-    }
-    .article-link:hover { text-decoration: underline; }
-    .article.paywall { border-left-color: #ff6b6b; background: rgba(255, 107, 107, 0.05); }
-    .article.paywall .article-title::before { content: '🔒 '; color: #ff6b6b; }
-    .paywall-badge { display: inline-block; background: #ff6b6b; color: white; padding: 2px 8px; border-radius: 3px; font-size: 0.75em; font-weight: 600; margin-left: 8px; }
-    .article-image { width: 100%; max-height: 200px; object-fit: cover; border-radius: 4px; margin-bottom: 10px; display: block; }
-    .footer { background: #f8f9fa; padding: 20px; text-align: center; color: #999; font-size: 0.9em; border-top: 1px solid #eee; }
-    .loading { text-align: center; padding: 40px; color: #999; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📰 News Digest</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #000; color: #333; min-height: 100vh; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.2); overflow: hidden; }
+.header { background: #2a2a2a; color: #fff; padding: 40px 20px; text-align: center; }
+.header h1 { font-size: 2.3em; margin-bottom: 10px; }
+.header p { font-size: 1.05em; opacity: .9; }
+.timestamp { font-size: .9em; opacity: .8; margin-top: 10px; }
+.content { padding: 30px; }
+.source-section { margin-bottom: 40px; }
+.source-title { color: #667eea; font-size: 1.45em; border-bottom: 3px solid #667eea; padding-bottom: 10px; margin-bottom: 20px; }
+.source-title .count { font-size: .65em; color: #999; font-weight: 400; }
+.card { margin-bottom: 22px; padding: 15px; background: #f8f9fa; border-left: 5px solid #667eea; border-radius: 5px; scroll-margin-top: 10px; }
+.card:target { box-shadow: 0 0 0 3px #667eea55; }
+.head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 8px; font-size: .85em; color: #999; }
+.head .author { font-weight: 700; color: #333; }
+.title { font-weight: 600; font-size: 1.08em; color: #222; margin-bottom: 6px; }
+.summary { color: #444; line-height: 1.6; margin-bottom: 8px; }
+details { margin: 6px 0 8px; font-size: .9em; color: #666; }
+details summary { cursor: pointer; color: #667eea; }
+details .orig { white-space: pre-line; margin-top: 6px; line-height: 1.55; }
+.orig a, .summary a { color: #667eea; word-break: break-all; }
+.link { display: inline-block; color: #667eea; text-decoration: none; font-size: .88em; padding: 4px 6px; background: rgba(102,126,234,.1); border-radius: 3px; }
+.link:hover { text-decoration: underline; }
+.also { font-size: .82em; color: #888; margin-top: 6px; }
+.also a { color: #888; }
+.footer { background: #f8f9fa; padding: 20px; text-align: center; color: #999; font-size: .85em; border-top: 1px solid #eee; }
+
+.card.paywall { border-left-color: #ff6b6b; background: rgba(255,107,107,.05); }
+.badge { display: inline-block; background: #ff6b6b; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: .72em; font-weight: 600; margin-left: 8px; vertical-align: middle; }
+.thumb { width: 100%; max-height: 200px; object-fit: cover; border-radius: 4px; margin-bottom: 10px; display: block; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <div class="header">
-      <h1>📰 News Digest</h1>
-      <p>Aktuelle Nachrichten aus verschiedenen Quellen</p>
-      <p class="timestamp">Letzte Aktualisierung: 8.12.2026, 20:00:08</p>
-    </div>
-    <div class="content" id="content">
-      <div class="loading">Loading...</div>
-    </div>
-    <div class="footer">
-      <p>Generated by r4z0r • aktualisiert täglich mehrmals</p>
-    </div>
-  </div>
-
-  <script>
-    // Fetch latest news from /latest.json
-    fetch('/news-digest/latest.json')
-      .then(r => r.json())
-      .then(data => {
-        const content = document.getElementById('content');
-        content.innerHTML = '';
-        
-        if (!data.news || data.news.length === 0) {
-          content.innerHTML = '<p style="color: #999;">No news available yet.</p>';
-          return;
-        }
-        
-        data.news.forEach(source => {
-          const section = document.createElement('div');
-          section.className = 'source-section';
-          section.innerHTML = `<h2 class="source-title">${source.source}</h2>`;
-          
-          source.headlines.forEach(article => {
-            const articleDiv = document.createElement('div');
-            articleDiv.className = 'article' + (article.paywall ? ' paywall' : '');
-            const paywallBadge = article.paywall ? '<span class="paywall-badge">PAYWALL</span>' : '';
-            articleDiv.innerHTML = `
-              ${article.image ? '<img class="article-image" src="' + article.image + '" loading="lazy" alt="">' : ''}
-              <div class="article-title">${article.title}${paywallBadge}</div>
-              ${article.summary ? '<div class="article-summary">' + article.summary + '</div>' : ''}
-              <a href="${article.url}" target="_blank" class="article-link">${article.url}</a>
-            `;
-            section.appendChild(articleDiv);
-          });
-          
-          content.appendChild(section);
-        });
-      })
-      .catch(err => {
-        document.getElementById('content').innerHTML = '<p style="color: red;">Error loading news: ' + err + '</p>';
-      });
-  </script>
+<div class="container">
+<div class="header">
+  <h1>📰 News Digest</h1>
+  <p>Aktuelle Nachrichten aus verschiedenen Quellen</p>
+  <p class="timestamp">Letzte Aktualisierung: 08.12.2026, 22:17</p>
+</div>
+<div class="content"><div class="source-section"><h2 class="source-title">FAZ</h2><div class="card paywall"><img class="thumb" src="https://media0.faz.net/image/w1200h627/85c1b094c890/w2130h1112x0y113o/202612/7b7a8621-018d-4c99-8a53-8e1316e3de1a/jede-stimme-zaehlt-die.webp" loading="lazy" alt=""><div class="head"><span>08.12.2026 21:01</span></div><div class="title">🔒 Zur Wahl Siegmunds: Der Tag von Magdeburg<span class="badge">PAYWALL</span></div><div class="summary">Die AfD sei nun in der Mitte des Staates angekommen und regiere von Sachsen-Anhalt aus künftig auch im Bund mit. Während der Landtagssitzung habe die Partei ihre Ablehnung parlamentarischer Verfahren offen gezeigt.</div><a href="https://www.faz.net/aktuell/feuilleton/debatten/die-afd-ist-im-inneren-des-staates-angekommen-201756622.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card"><img class="thumb" src="https://media0.faz.net/image/w1200h627/cb4be0c5dda4/w5867h3065x0y727o/202612/80695b32-343c-4675-bb9c-dc986f9f6cec/ron-dekel-praesident-der.webp" loading="lazy" alt=""><div class="head"><span>08.12.2026 20:58</span></div><div class="title">Wahl von Siegmund: Die AfD sieht sich auf dem Durchmarsch</div><div class="summary">Nach der Wahl Ulrich Siegmunds zum Ministerpräsidenten von Sachsen-Anhalt kritisiert sein Vorgänger die Verräter in der eigenen Fraktion. Kurz darauf wechseln seine Leibwächter in den Dienst des Nachfolgers.</div><a href="https://www.faz.net/aktuell/feuilleton/debatten/nach-siegmund-wahl-sieht-sich-afd-auf-dem-durchmarsch-201756770.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card paywall"><img class="thumb" src="https://media0.faz.net/image/w1200h627/4bcda6c8d0aa/w5838h3050x0y429o/202612/e57e0485-481e-4e77-8129-022cb9e54b48/peter-kurth-mitte-bei-der.webp" loading="lazy" alt=""><div class="head"><span>08.12.2026 19:32</span></div><div class="title">🔒 Peter Kurth: Das ist Siegmunds „Superminister“ in Sachsen-Anhalt<span class="badge">PAYWALL</span></div><div class="summary">Die erste AfD-geführte Landesregierung in Sachsen-Anhalt ist vereidigt. An der Spitze des Finanzministeriums gibt es zwei Überraschungen.</div><a href="https://www.faz.net/aktuell/wirtschaft/peter-kurth-wird-finanz-und-wirtschaftsminister-in-sachsen-anhalt-wer-ist-siegmunds-superminister-201756710.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div></div><div class="source-section"><h2 class="source-title">Spiegel</h2><div class="card paywall"><img class="thumb" src="https://cdn.prod.www.spiegel.de/images/b601b795-13ad-4c91-b5d4-9c418bba78f3_w1200_r1.778_fpx36_fpy50.jpg" loading="lazy" alt=""><div class="head"><span>08.12.2026 19:23</span></div><div class="title">🔒 Sachsen-Anhalt: Woher kam der Stimmenzuwachs für Ulrich Siegmund?<span class="badge">PAYWALL</span></div><div class="summary">Nach Siegmunds Wahl steht fest, dass mindestens fünf Abgeordnete anderer Fraktionen ihm zum Amt des Ministerpräsidenten verholfen haben. Offen bleibt, wer sie sind; der Artikel nennt Indizien.</div><a href="https://www.spiegel.de/politik/deutschland/sachsen-anhalt-woher-kam-der-stimmenzuwachs-fuer-ulrich-siegmund-a-8a321a16-6b4e-433c-8382-1a2bb0319798" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card paywall"><img class="thumb" src="https://cdn.prod.www.spiegel.de/images/e55039be-46ae-4952-b601-a688ae672435_w1200_r1.778_fpx46.48_fpy45.jpg" loading="lazy" alt=""><div class="head"><span>08.12.2026 19:12</span></div><div class="title">🔒 Mercedes: Unruhe in der Belegschaft – wackelt jetzt der Deal?<span class="badge">PAYWALL</span></div><div class="summary">Mercedes hat eine Einigung erzielt: längere Arbeitszeit gegen Standortgarantien. Die Belegschaft stimmt nun darüber ab, wobei die Abstimmung zur Machtprobe werden könnte.</div><a href="https://www.spiegel.de/wirtschaft/unternehmen/mercedes-unruhe-in-der-belegschaft-wackelt-jetzt-der-deal-a-24943016-77e7-4e42-9670-fbefd72eed6a" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card paywall"><img class="thumb" src="https://cdn.prod.www.spiegel.de/images/6c789d2b-e4cf-4cad-91c8-f3ca5462a8f3_w1200_r1.778_fpx83_fpy29.jpg" loading="lazy" alt=""><div class="head"><span>08.12.2026 18:44</span></div><div class="title">🔒 Israel: Was sich unter einem Premier Gadi Eisenkot verändern könnte<span class="badge">PAYWALL</span></div><div class="summary">Gadi Eisenkot steht kurz davor, neuer israelischer Regierungschef zu werden. Gefragt wird, wie radikal er mit der Politik Benjamin Netanyahus brechen würde.</div><a href="https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div></div><div class="source-section"><h2 class="source-title">Tagesschau</h2><div class="card"><img class="thumb" src="https://images.tagesschau.de/image/d68cf023-6b8c-4642-b5e9-244590cc0071/AAABold4HcQ/AAABnSSvrFg/16x9-big/protest-berlin-106.jpg?width=1280" loading="lazy" alt=""><div class="head"><span>08.12.2026 22:03</span></div><div class="title">Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt</div><div class="summary">Nach Siegmunds Wahl zum ersten AfD-Ministerpräsidenten gab es bundesweit Demonstrationen. In Magdeburg kamen rund 2.000 Menschen zusammen, in München und Frankfurt nahmen auch Oberbürgermeister teil.</div><a href="https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card"><img class="thumb" src="https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280" loading="lazy" alt=""><div class="head"><span>08.12.2026 21:56</span></div><div class="title">Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++</div><div class="summary">Der erste AfD-Ministerpräsident Siegmund spricht im ARD-Brennpunkt über die Prioritäten seiner Regierung. Migrationspolitik und Innere Sicherheit stehen ganz oben auf der Liste.</div><a href="https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card"><img class="thumb" src="https://images.tagesschau.de/image/808b93a0-a0fd-497f-951b-e50c9af933a5/AAABolb2m9Q/AAABnSSvrFg/16x9-big/eu-parlament-afd-100.jpg?width=1280" loading="lazy" alt=""><div class="head"><span>08.12.2026 19:42</span></div><div class="title">EU-Reaktionen auf Siegmund-Wahl: &quot;Zweifellos die letzte Warnstufe&quot;</div><div class="summary">Im EU-Parlament ist nach Siegmunds Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue Landesregierung daran, wie viel Geld Sachsen-Anhalt aus dem EU-Haushalt erhält.</div><a href="https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div></div><div class="source-section"><h2 class="source-title">Telepolis</h2><div class="card"><img class="thumb" src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/6/4/0/shutterstock_2669249223-c68cd1e6fde40861.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" loading="lazy" alt=""><div class="head"><span>08.12.2026 14:00</span></div><div class="title">Hamburg prüft wieder: Wenn der Verfassungsschutz Berufswege mitbestimmt</div><div class="summary">Hamburg prüft erneut Regelanfragen des Verfassungsschutzes, über 4.000 in einem Monat, und ein Vertrag läuft überraschend aus. Auch Bremen zieht nach.</div><a href="https://www.telepolis.de/article/Hamburg-prueft-wieder-Wenn-der-Verfassungsschutz-Berufswege-mitbestimmt-11552863.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card"><img class="thumb" src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/8/7/socular-d3a585abf4b64289.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" loading="lazy" alt=""><div class="head"><span>08.12.2026 13:30</span></div><div class="title">Sachsen-Anhalt: Ulrich Siegmund zum Ministerpräsidenten gewählt</div><div class="summary">Ulrich Siegmund (AfD) wurde zum Ministerpräsidenten Sachsen-Anhalts gewählt, erstmals stellt die AfD damit einen Regierungschef eines Bundeslandes. Er muss eine Minderheitsregierung führen.</div><a href="https://www.telepolis.de/article/Sachsen-Anhalt-Ulrich-Siegmund-zum-Ministerpraesidenten-gewaehlt-11553149.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card"><img class="thumb" src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/9/5/master_siegmund_afd-ac1a77d34d1fad18.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" loading="lazy" alt=""><div class="head"><span>08.12.2026 13:03</span></div><div class="title">Rundfunk-Ausstieg: Siegmunds Eile passt nicht zu allen Verträgen</div><div class="summary">Siegmund will noch 2026 aus dem Rundfunkstaatsvertrag aussteigen. Beim Medienstaatsvertrag drängt laut Artikel nichts, und für den Ausstieg braucht er die Zustimmung des Landtags.</div><a href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Siegmunds-Eile-passt-nicht-zu-allen-Vertraegen-11553165.html" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div></div><div class="source-section"><h2 class="source-title">SZ</h2><div class="card paywall"><img class="thumb" src="https://www.sueddeutsche.de/2026/12/08/a9629b1f-7e81-4524-b0ad-9fb30ea752a6.jpg?q=60&amp;fm=webp&amp;width=1200&amp;rect=920%2C384%2C2156%2C1213" loading="lazy" alt=""><div class="head"><span>08.12.2026 21:30</span></div><div class="title">🔒 Sachsen-Anhalt: Das sind die Minister in Siegmunds Kabinett<span class="badge">PAYWALL</span></div><div class="summary">Siegmund besetzt die wichtigsten Posten seines Kabinetts ausschließlich mit Männern. Der Artikel stellt die Minister vor.</div><a href="https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-kabinett-2026-li.3593076" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card paywall"><img class="thumb" src="https://www.sueddeutsche.de/2026/03/14/14db8a1c-6740-4994-ae8d-a752b921274c.jpg?q=60&amp;fm=webp&amp;width=1200&amp;rect=0%2C215%2C4000%2C2250" loading="lazy" alt=""><div class="head"><span>08.12.2026 21:10</span></div><div class="title">🔒 Bundesrats-Initiative: Länder wollen Erfolgsaussichten für AfD-Verbot prüfen<span class="badge">PAYWALL</span></div><div class="summary">Mehrere Länder wollen über eine Bundesratsinitiative eine Arbeitsgruppe einsetzen, die Erfolgsaussichten eines AfD-Verbotsantrags prüfen soll. Nicht alle Bundesländer unterstützen den Vorstoß.</div><a href="https://www.sueddeutsche.de/politik/afd-verbotsverfahren-bundesrat-bund-laender-arbeitsgruppe-li.3592851" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div><div class="card paywall"><img class="thumb" src="https://www.sueddeutsche.de/2026/12/08/40b53099-746e-4f04-b7c3-43c126c24ecd.jpg?q=60&amp;fm=webp&amp;width=1200&amp;rect=0%2C209%2C4000%2C2250" loading="lazy" alt=""><div class="head"><span>08.12.2026 20:40</span></div><div class="title">🔒 Newsblog zu Sachsen-Anhalt: CDU-Führung leitet einstimmig Parteiausschluss von Mike Mohring ein<span class="badge">PAYWALL</span></div><div class="summary">Die CDU-Führung hat einstimmig ein Parteiausschlussverfahren gegen Mike Mohring eingeleitet, der Finanzstaatssekretär unter Siegmund werden soll. Mohring will laut eigenen Angaben in der Union bleiben.</div><a href="https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-mohring-cdu-bundesvorstand-parteiausschlussverfahren-merz-li.3591920" target="_blank" rel="noopener" class="link">Artikel lesen ↗</a></div></div></div>
+<div class="footer">Generated by r4z0r · Zusammenfassungen: KI (Claude), können Fehler enthalten – im Zweifel Originalquelle lesen</div>
+</div>
 </body>
 </html>

@@ -1,33 +1,36 @@
 {
-  "generated": "2026-12-08T19:00:08.850Z",
-  "timestamp": "8.12.2026, 20:00:08",
+  "generated": "2026-12-08T21:17:23.207638+00:00",
+  "timestamp": "08.12.2026, 22:17:23",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Sachsen-Anhalt: Diese Männer gehören zu Siegmunds Kabinett",
-          "url": "https://www.faz.net/aktuell/politik/inland/kabinett-siegmund-das-sind-die-afd-minister-in-sachsen-anhalt-201749315.html",
-          "summary": "Keine einzige Frau, ein prominenter CDU-Politiker und ein paar neue Gesichter – nach der Wahl zum Ministerpräsidenten hat Ulrich Siegmund seine Minister ernannt.",
+          "title": "Zur Wahl Siegmunds: Der Tag von Magdeburg",
+          "url": "https://www.faz.net/aktuell/feuilleton/debatten/die-afd-ist-im-inneren-des-staates-angekommen-201756622.html",
+          "summary": "Die AfD sei nun in der Mitte des Staates angekommen und regiere von Sachsen-Anhalt aus künftig auch im Bund mit. Während der Landtagssitzung habe die Partei ihre Ablehnung parlamentarischer Verfahren offen gezeigt.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/85c1b094c890/w2130h1112x0y113o/202612/7b7a8621-018d-4c99-8a53-8e1316e3de1a/jede-stimme-zaehlt-die.webp",
+          "published": "2026-12-08T20:01:14+00:00"
+        },
+        {
+          "title": "Wahl von Siegmund: Die AfD sieht sich auf dem Durchmarsch",
+          "url": "https://www.faz.net/aktuell/feuilleton/debatten/nach-siegmund-wahl-sieht-sich-afd-auf-dem-durchmarsch-201756770.html",
+          "summary": "Nach der Wahl Ulrich Siegmunds zum Ministerpräsidenten von Sachsen-Anhalt kritisiert sein Vorgänger die Verräter in der eigenen Fraktion. Kurz darauf wechseln seine Leibwächter in den Dienst des Nachfolgers.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/1d9cbd6ed3c5/w6144h3210x0y123o/202612/18539ca4-73a0-479a-b7b8-292301cd126b/ein-teil-der-neuen.webp"
+          "image": "https://media0.faz.net/image/w1200h627/cb4be0c5dda4/w5867h3065x0y727o/202612/80695b32-343c-4675-bb9c-dc986f9f6cec/ron-dekel-praesident-der.webp",
+          "published": "2026-12-08T19:58:07+00:00"
         },
         {
           "title": "Peter Kurth: Das ist Siegmunds „Superminister“ in Sachsen-Anhalt",
           "url": "https://www.faz.net/aktuell/wirtschaft/peter-kurth-wird-finanz-und-wirtschaftsminister-in-sachsen-anhalt-wer-ist-siegmunds-superminister-201756710.html",
-          "summary": "Die erste AfD-geführte Landesregierung ist vereidigt. An der Spitze des Finanzministeriums gibt es gleich zwei Überraschungen.",
+          "summary": "Die erste AfD-geführte Landesregierung in Sachsen-Anhalt ist vereidigt. An der Spitze des Finanzministeriums gibt es zwei Überraschungen.",
           "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/4bcda6c8d0aa/w5838h3050x0y429o/202612/e57e0485-481e-4e77-8129-022cb9e54b48/peter-kurth-mitte-bei-der.webp"
-        },
-        {
-          "title": "Magdeburg und Berlin: Die verdammte Pflicht und Schuldigkeit der Koalition",
-          "url": "https://www.faz.net/aktuell/politik/inland/afd-in-sachsen-anhalt-der-wahlsieg-von-ulrich-siegmund-und-die-pflicht-von-kanzler-friedrich-merz-201756208.html",
-          "summary": "Der Triumph der AfD in Magdeburg wird die Stimmung zwischen Union und SPD nicht heben. Ein Bruch der Koalition aber würde nichts besser machen.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/51bc73f5f5fc/w6192h3235x0y769o/202612/2309fa97-496d-4f04-af41-50c90b7b6798/im-siegestaumel-aendert-man.webp"
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/4bcda6c8d0aa/w5838h3050x0y429o/202612/e57e0485-481e-4e77-8129-022cb9e54b48/peter-kurth-mitte-bei-der.webp",
+          "published": "2026-12-08T18:32:05+00:00"
         }
       ]
     },
@@ -36,27 +39,30 @@
       "headlines": [
         {
           "title": "Sachsen-Anhalt: Woher kam der Stimmenzuwachs für Ulrich Siegmund?",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-woher-kam-der-stimmenzuwachs-fuer-ulrich-siegmund-a-8a321a16-6b4e-433c-8382-1a2bb0319798#ref=rss",
-          "summary": "Nach der Wahl von Ulrich Siegmund ist klar: Mindestens fünf Abgeordnete anderer Fraktionen haben dem Rechtsextremisten ins Ministerpräsidenten-Amt geholfen. Nur wer? Das sind die Indizien.",
+          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-woher-kam-der-stimmenzuwachs-fuer-ulrich-siegmund-a-8a321a16-6b4e-433c-8382-1a2bb0319798",
+          "summary": "Nach Siegmunds Wahl steht fest, dass mindestens fünf Abgeordnete anderer Fraktionen ihm zum Amt des Ministerpräsidenten verholfen haben. Offen bleibt, wer sie sind; der Artikel nennt Indizien.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b601b795-13ad-4c91-b5d4-9c418bba78f3_w1200_r1.778_fpx36_fpy50.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/b601b795-13ad-4c91-b5d4-9c418bba78f3_w1200_r1.778_fpx36_fpy50.jpg",
+          "published": "2026-12-08T18:23:00+00:00"
         },
         {
-          "title": "News des Tages: Ulrich Siegmund, Sachsen-Anhalt, USA, Chuck Schumer, Alexandria Ocasio-Cortez, München, Oktoberfest",
-          "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss",
-          "summary": "Der erste AfD-Ministerpräsident Ulrich Siegmund ist im Amt, im Landtag spielten sich beispiellose Szenen ab. Die US-Demokraten verjüngen sich. Und bald könnte es neues Bier auf dem Oktoberfest geben. Das ist die Lage am Dienstagabend.",
+          "title": "Mercedes: Unruhe in der Belegschaft – wackelt jetzt der Deal?",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-unruhe-in-der-belegschaft-wackelt-jetzt-der-deal-a-24943016-77e7-4e42-9670-fbefd72eed6a",
+          "summary": "Mercedes hat eine Einigung erzielt: längere Arbeitszeit gegen Standortgarantien. Die Belegschaft stimmt nun darüber ab, wobei die Abstimmung zur Machtprobe werden könnte.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/37f50ae4-1293-405b-a72b-9772a8cf97c2_w1200_r1.778_fpx61_fpy61.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/e55039be-46ae-4952-b601-a688ae672435_w1200_r1.778_fpx46.48_fpy45.jpg",
+          "published": "2026-12-08T18:12:00+00:00"
         },
         {
           "title": "Israel: Was sich unter einem Premier Gadi Eisenkot verändern könnte",
-          "url": "https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss",
-          "summary": "Er steht kurz davor, der neue Regierungschef Israels zu werden. Wie radikal würde Gadi Eisenkot mit der Politik von Benjamin Netanyahu brechen?",
+          "url": "https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff",
+          "summary": "Gadi Eisenkot steht kurz davor, neuer israelischer Regierungschef zu werden. Gefragt wird, wie radikal er mit der Politik Benjamin Netanyahus brechen würde.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/6c789d2b-e4cf-4cad-91c8-f3ca5462a8f3_w1200_r1.778_fpx83_fpy29.jpg"
+          "image": "https://cdn.prod.www.spiegel.de/images/6c789d2b-e4cf-4cad-91c8-f3ca5462a8f3_w1200_r1.778_fpx83_fpy29.jpg",
+          "published": "2026-12-08T17:44:00+00:00"
         }
       ]
     },
@@ -64,28 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Liveblog Sachsen-Anhalt: ++ Hunderte bei Andacht im Magdeburger Dom ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-          "summary": "Nach der Wahl von Siegmund zum ersten AfD-Ministerpräsidenten formiert sich bundesweit Protest. In zahlreichen deutschen Städten demonstrieren Menschen, Hunderte waren bei einer Andacht im Magdeburger Dom.",
+          "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+          "summary": "Nach Siegmunds Wahl zum ersten AfD-Ministerpräsidenten gab es bundesweit Demonstrationen. In Magdeburg kamen rund 2.000 Menschen zusammen, in München und Frankfurt nahmen auch Oberbürgermeister teil.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/c873fd33-3775-4b9a-9fa5-7e4680e143b1/AAABolcEXSA/AAABnSSvrFg/16x9-big/magdeburger-dom-andacht-100.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/d68cf023-6b8c-4642-b5e9-244590cc0071/AAABold4HcQ/AAABnSSvrFg/16x9-big/protest-berlin-106.jpg?width=1280",
+          "published": "2026-12-08T21:03:39+00:00"
+        },
+        {
+          "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+          "summary": "Der erste AfD-Ministerpräsident Siegmund spricht im ARD-Brennpunkt über die Prioritäten seiner Regierung. Migrationspolitik und Innere Sicherheit stehen ganz oben auf der Liste.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280",
+          "published": "2026-12-08T20:56:10+00:00"
         },
         {
           "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
           "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-          "summary": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wieviel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
+          "summary": "Im EU-Parlament ist nach Siegmunds Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue Landesregierung daran, wie viel Geld Sachsen-Anhalt aus dem EU-Haushalt erhält.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/808b93a0-a0fd-497f-951b-e50c9af933a5/AAABolb2m9Q/AAABnSSvrFg/16x9-big/eu-parlament-afd-100.jpg?width=1280"
-        },
-        {
-          "title": "\"Zäsur für die politische Kultur der Bundesrepublik\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html",
-          "summary": "Die AfD stellt erstmals eine Landesregierung. Der Politikwissenschaftler Oliver Lembcke sieht darin einen Einschnitt für die politische Kultur. Eine Staatskrise sei es aber nicht. Die CDU sei nach dem Machtverlust unter besonderem Druck.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/55845a68-1a81-423f-b540-bd91bc07a896/AAABolbXEfc/AAABnSSvrFg/16x9-big/siegmund-254.jpg?width=1280"
+          "image": "https://images.tagesschau.de/image/808b93a0-a0fd-497f-951b-e50c9af933a5/AAABolb2m9Q/AAABnSSvrFg/16x9-big/eu-parlament-afd-100.jpg?width=1280",
+          "published": "2026-12-08T18:42:12+00:00"
         }
       ]
     },
@@ -95,26 +104,29 @@
         {
           "title": "Hamburg prüft wieder: Wenn der Verfassungsschutz Berufswege mitbestimmt",
           "url": "https://www.telepolis.de/article/Hamburg-prueft-wieder-Wenn-der-Verfassungsschutz-Berufswege-mitbestimmt-11552863.html",
-          "summary": "000 Regelanfragen in nur einem Monat, ein Vertrag läuft plötzlich aus. Auch Bremen zieht nach. Wer entscheidet, ob Gesinnung zum Karrierehindernis wird?",
+          "summary": "Hamburg prüft erneut Regelanfragen des Verfassungsschutzes, über 4.000 in einem Monat, und ein Vertrag läuft überraschend aus. Auch Bremen zieht nach.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/6/4/0/shutterstock_2669249223-c68cd1e6fde40861.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/6/4/0/shutterstock_2669249223-c68cd1e6fde40861.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-08T13:00:00+00:00"
         },
         {
           "title": "Sachsen-Anhalt: Ulrich Siegmund zum Ministerpräsidenten gewählt",
           "url": "https://www.telepolis.de/article/Sachsen-Anhalt-Ulrich-Siegmund-zum-Ministerpraesidenten-gewaehlt-11553149.html",
-          "summary": "Erstmals in der Geschichte der Bundesrepublik stellt die rechtsextreme AfD den Ministerpräsidenten eines Bundeslandes. Er muss eine Minderheitsregierung führen.",
+          "summary": "Ulrich Siegmund (AfD) wurde zum Ministerpräsidenten Sachsen-Anhalts gewählt, erstmals stellt die AfD damit einen Regierungschef eines Bundeslandes. Er muss eine Minderheitsregierung führen.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/8/7/socular-d3a585abf4b64289.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/8/7/socular-d3a585abf4b64289.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-08T12:30:00+00:00"
         },
         {
           "title": "Rundfunk-Ausstieg: Siegmunds Eile passt nicht zu allen Verträgen",
           "url": "https://www.telepolis.de/article/Rundfunk-Ausstieg-Siegmunds-Eile-passt-nicht-zu-allen-Vertraegen-11553165.html",
-          "summary": "Der neu gewählte Ministerpräsident will noch 2026 kündigen. Beim Medienstaatsvertrag drängt aber nichts, und für den Ausstieg braucht er den Landtag.",
+          "summary": "Siegmund will noch 2026 aus dem Rundfunkstaatsvertrag aussteigen. Beim Medienstaatsvertrag drängt laut Artikel nichts, und für den Ausstieg braucht er die Zustimmung des Landtags.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/9/5/master_siegmund_afd-ac1a77d34d1fad18.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/9/5/master_siegmund_afd-ac1a77d34d1fad18.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-08T12:03:00+00:00"
         }
       ]
     },
@@ -124,26 +136,29 @@
         {
           "title": "Sachsen-Anhalt: Das sind die Minister in Siegmunds Kabinett",
           "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-kabinett-2026-li.3593076",
-          "summary": "Der erste AfD-Ministerpräsident des Landes besetzt die wichtigsten Posten ausschließlich mit Männern – was weiß man über sie?",
+          "summary": "Siegmund besetzt die wichtigsten Posten seines Kabinetts ausschließlich mit Männern. Der Artikel stellt die Minister vor.",
           "source": "SZ",
-          "paywall": false,
-          "image": null
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/08/a9629b1f-7e81-4524-b0ad-9fb30ea752a6.jpg?q=60&fm=webp&width=1200&rect=920%2C384%2C2156%2C1213",
+          "published": "2026-12-08T20:30:00+00:00"
         },
         {
-          "title": "Newsblog zu Sachsen-Anhalt: CDU-Stimmen für Siegmund? Merz widerspricht",
-          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-siegmund-merz-zdf-li.3591920",
-          "summary": "Der Bundeskanzler weist den Verdacht zurück, dass mehrere der 15 CDU-Landtagsabgeordneten in Magdeburg für den AfD-Kandidaten gestimmt haben.",
+          "title": "Bundesrats-Initiative: Länder wollen Erfolgsaussichten für AfD-Verbot prüfen",
+          "url": "https://www.sueddeutsche.de/politik/afd-verbotsverfahren-bundesrat-bund-laender-arbeitsgruppe-li.3592851",
+          "summary": "Mehrere Länder wollen über eine Bundesratsinitiative eine Arbeitsgruppe einsetzen, die Erfolgsaussichten eines AfD-Verbotsantrags prüfen soll. Nicht alle Bundesländer unterstützen den Vorstoß.",
           "source": "SZ",
-          "paywall": false,
-          "image": null
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/03/14/14db8a1c-6740-4994-ae8d-a752b921274c.jpg?q=60&fm=webp&width=1200&rect=0%2C215%2C4000%2C2250",
+          "published": "2026-12-08T20:10:00+00:00"
         },
         {
-          "title": "AfD: Erster rechtsextremer Ministerpräsident seit 1945",
-          "url": "https://www.sueddeutsche.de/politik/ulrich-siegmund-afd-sachsen-anhalt-ministerpraesident-rechtsextremismus-li.3592383",
-          "summary": "Die AfD übernimmt mit Ulrich Siegmund die Regierung in Sachsen-Anhalt. Es ist eine Zäsur in der deutschen Nachkriegsgeschichte – in Magdeburg spielen sich chaotische Szenen ab.",
+          "title": "Newsblog zu Sachsen-Anhalt: CDU-Führung leitet einstimmig Parteiausschluss von Mike Mohring ein",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-mohring-cdu-bundesvorstand-parteiausschlussverfahren-merz-li.3591920",
+          "summary": "Die CDU-Führung hat einstimmig ein Parteiausschlussverfahren gegen Mike Mohring eingeleitet, der Finanzstaatssekretär unter Siegmund werden soll. Mohring will laut eigenen Angaben in der Union bleiben.",
           "source": "SZ",
-          "paywall": false,
-          "image": null
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/08/40b53099-746e-4f04-b7c3-43c126c24ecd.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-08T19:40:40+00:00"
         }
       ]
     }
