@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T21:17:23.207638+00:00",
-  "timestamp": "08.12.2026, 22:17:23",
+  "generated": "2026-12-09T01:16:17.100164+00:00",
+  "timestamp": "09.12.2026, 02:16:17",
   "news": [
     {
       "source": "FAZ",
@@ -38,6 +38,15 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Donald Trump: Kommunikationsdirektor Steven Cheung verlässt das Weiße Haus",
+          "url": "https://www.spiegel.de/ausland/donald-trump-kommunikationsdirektor-steven-cheung-verlaesst-das-weisse-haus-a-f0f03ddf-34fc-4a7f-bb47-dadbca3ef697",
+          "summary": "Einen Demokraten bezeichnete er einst als »Mongoloiden«, unliebsame Reporter als »geisteskrank«: Mit rüdem Stil begeisterte Steven Cheung seinen Boss Donald Trump. Künftig muss der US-Präsident auf seinen Kommunikationschef verzichten.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/19da64bb-c711-42f3-99bd-aae55ffdbf48_w1200_r1.778_fpx45.33_fpy50.jpg",
+          "published": "2026-12-09T00:11:00+00:00"
+        },
+        {
           "title": "Sachsen-Anhalt: Woher kam der Stimmenzuwachs für Ulrich Siegmund?",
           "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-woher-kam-der-stimmenzuwachs-fuer-ulrich-siegmund-a-8a321a16-6b4e-433c-8382-1a2bb0319798",
           "summary": "Nach Siegmunds Wahl steht fest, dass mindestens fünf Abgeordnete anderer Fraktionen ihm zum Amt des Ministerpräsidenten verholfen haben. Offen bleibt, wer sie sind; der Artikel nennt Indizien.",
@@ -54,21 +63,30 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/e55039be-46ae-4952-b601-a688ae672435_w1200_r1.778_fpx46.48_fpy45.jpg",
           "published": "2026-12-08T18:12:00+00:00"
-        },
-        {
-          "title": "Israel: Was sich unter einem Premier Gadi Eisenkot verändern könnte",
-          "url": "https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff",
-          "summary": "Gadi Eisenkot steht kurz davor, neuer israelischer Regierungschef zu werden. Gefragt wird, wie radikal er mit der Politik Benjamin Netanyahus brechen würde.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/6c789d2b-e4cf-4cad-91c8-f3ca5462a8f3_w1200_r1.778_fpx83_fpy29.jpg",
-          "published": "2026-12-08T17:44:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+          "summary": "Der erste AfD-Ministerpräsident Siegmund spricht im ARD-Brennpunkt über die Prioritäten seiner Regierung. Migrationspolitik und Innere Sicherheit stehen ganz oben auf der Liste.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280",
+          "published": "2026-12-09T00:48:48+00:00"
+        },
+        {
+          "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
+          "summary": "Ulrich Siegmund spricht im ARD-Brennpunkt über seine Wahl als Chef in der neuen AfD-Minderheitsregierung. Er sei sehr dankbar und froh. Er wolle ein Ministerpräsident für alle \"rechtschaffenden\" Sachsen-Anhalter sein.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/cd5fd3e2-9132-4e1f-9054-ada05007fe03/AAABolf4wp0/AAABnSSvrFg/16x9-big/ulrich-siegmund-mdr-moderatoren-100.jpg?width=1280",
+          "published": "2026-12-08T23:00:15+00:00"
+        },
         {
           "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
           "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
@@ -77,30 +95,21 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/d68cf023-6b8c-4642-b5e9-244590cc0071/AAABold4HcQ/AAABnSSvrFg/16x9-big/protest-berlin-106.jpg?width=1280",
           "published": "2026-12-08T21:03:39+00:00"
-        },
-        {
-          "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-          "summary": "Der erste AfD-Ministerpräsident Siegmund spricht im ARD-Brennpunkt über die Prioritäten seiner Regierung. Migrationspolitik und Innere Sicherheit stehen ganz oben auf der Liste.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280",
-          "published": "2026-12-08T20:56:10+00:00"
-        },
-        {
-          "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-          "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-          "summary": "Im EU-Parlament ist nach Siegmunds Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue Landesregierung daran, wie viel Geld Sachsen-Anhalt aus dem EU-Haushalt erhält.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/808b93a0-a0fd-497f-951b-e50c9af933a5/AAABolb2m9Q/AAABnSSvrFg/16x9-big/eu-parlament-afd-100.jpg?width=1280",
-          "published": "2026-12-08T18:42:12+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "China schließt Design des nächsten Hochgeschwindigkeitszugs CR450 ab",
+          "url": "https://www.telepolis.de/article/China-schliesst-Design-des-naechsten-Hochgeschwindigkeitszugs-CR450-ab-11553109.html",
+          "summary": "Der CR450 verbraucht bei 400 km/h so viel Energie wie sein Vorgänger bei 350. Peking feiert den Durchbruch. Bleibt die Frage, wann der Zug wirklich fährt.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/6/7/CR450AF-0201_at_CARS_Testing_Track__20250213152718_-c0813ced439c63a7.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-08T23:00:00+00:00"
+        },
         {
           "title": "Hamburg prüft wieder: Wenn der Verfassungsschutz Berufswege mitbestimmt",
           "url": "https://www.telepolis.de/article/Hamburg-prueft-wieder-Wenn-der-Verfassungsschutz-Berufswege-mitbestimmt-11552863.html",
@@ -118,21 +127,30 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/8/7/socular-d3a585abf4b64289.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-08T12:30:00+00:00"
-        },
-        {
-          "title": "Rundfunk-Ausstieg: Siegmunds Eile passt nicht zu allen Verträgen",
-          "url": "https://www.telepolis.de/article/Rundfunk-Ausstieg-Siegmunds-Eile-passt-nicht-zu-allen-Vertraegen-11553165.html",
-          "summary": "Siegmund will noch 2026 aus dem Rundfunkstaatsvertrag aussteigen. Beim Medienstaatsvertrag drängt laut Artikel nichts, und für den Ausstieg braucht er die Zustimmung des Landtags.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/9/5/master_siegmund_afd-ac1a77d34d1fad18.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-08T12:03:00+00:00"
         }
       ]
     },
     {
       "source": "SZ",
       "headlines": [
+        {
+          "title": "FC Bayern in der Champions League: Prager Favoritensturz",
+          "url": "https://www.sueddeutsche.de/sport/fc-bayern-prag-champions-league-tore-niederlage-li.3593170",
+          "summary": "Fünf Gegentore! Der FC Bayern verteidigt so schwach wie selten und verliert auf blamable Weise mit 3:5 gegen Außenseiter Slavia Prag. Das Weiterkommen in der Champions League ist in Gefahr.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/08/f0db875c-f686-41c3-8c02-3594067aa0b6.jpg?q=60&fm=webp&width=1200&rect=833%2C88%2C2825%2C1589",
+          "published": "2026-12-08T22:11:01+00:00"
+        },
+        {
+          "title": "Sachsen-Anhalt: Und plötzlich ist da Gemeinschaft",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-magdeburg-andacht-dom-li.3593173",
+          "summary": "Am Ende eines denkwürdigen Tages versammeln sich viele Magdeburger im Dom und singen. Selbst die unschuldigsten Lieder klingen an diesem Abend wie eine Anspielung.\nAm Abend nach Ulrich Siegmunds Wahl versammeln sich viele Magdeburger im Dom und singen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/08/248047ad-b04e-42bb-aee0-a5b6f0bd35eb.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
+          "published": "2026-12-08T21:35:55+00:00"
+        },
         {
           "title": "Sachsen-Anhalt: Das sind die Minister in Siegmunds Kabinett",
           "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-kabinett-2026-li.3593076",
@@ -141,24 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/08/a9629b1f-7e81-4524-b0ad-9fb30ea752a6.jpg?q=60&fm=webp&width=1200&rect=920%2C384%2C2156%2C1213",
           "published": "2026-12-08T20:30:00+00:00"
-        },
-        {
-          "title": "Bundesrats-Initiative: Länder wollen Erfolgsaussichten für AfD-Verbot prüfen",
-          "url": "https://www.sueddeutsche.de/politik/afd-verbotsverfahren-bundesrat-bund-laender-arbeitsgruppe-li.3592851",
-          "summary": "Mehrere Länder wollen über eine Bundesratsinitiative eine Arbeitsgruppe einsetzen, die Erfolgsaussichten eines AfD-Verbotsantrags prüfen soll. Nicht alle Bundesländer unterstützen den Vorstoß.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/03/14/14db8a1c-6740-4994-ae8d-a752b921274c.jpg?q=60&fm=webp&width=1200&rect=0%2C215%2C4000%2C2250",
-          "published": "2026-12-08T20:10:00+00:00"
-        },
-        {
-          "title": "Newsblog zu Sachsen-Anhalt: CDU-Führung leitet einstimmig Parteiausschluss von Mike Mohring ein",
-          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-mohring-cdu-bundesvorstand-parteiausschlussverfahren-merz-li.3591920",
-          "summary": "Die CDU-Führung hat einstimmig ein Parteiausschlussverfahren gegen Mike Mohring eingeleitet, der Finanzstaatssekretär unter Siegmund werden soll. Mohring will laut eigenen Angaben in der Union bleiben.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/08/40b53099-746e-4f04-b7c3-43c126c24ecd.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-08T19:40:40+00:00"
         }
       ]
     }
