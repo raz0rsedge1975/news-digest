@@ -1,18 +1,27 @@
 {
-  "generated": "2026-12-09T01:16:17.100164+00:00",
-  "timestamp": "09.12.2026, 02:16:17",
+  "generated": "2026-12-09T05:16:16.249108+00:00",
+  "timestamp": "09.12.2026, 06:16:16",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Zur Wahl Siegmunds: Der Tag von Magdeburg",
-          "url": "https://www.faz.net/aktuell/feuilleton/debatten/die-afd-ist-im-inneren-des-staates-angekommen-201756622.html",
-          "summary": "Die AfD sei nun in der Mitte des Staates angekommen und regiere von Sachsen-Anhalt aus künftig auch im Bund mit. Während der Landtagssitzung habe die Partei ihre Ablehnung parlamentarischer Verfahren offen gezeigt.",
+          "title": "TV-Kritik MAischberger: Von Storch dreht Maischberger die Fragen im Mund um – und kommt damit durch",
+          "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/storch-bei-maischberger-afd-programm-in-freundlicher-sprache-und-ein-ki-kanzler-accg-201757830.html",
+          "summary": "Beatrix von Storch übersetzt bei Maischberger am Abend der Siegmund-Wahl das AfD-Programm in freundlichere Sprache, und die Moderatorin lässt die Ausflüchte durchgehen. Für Verwunderung sorgt der Begriff „KI-Kanzler“.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/85c1b094c890/w2130h1112x0y113o/202612/7b7a8621-018d-4c99-8a53-8e1316e3de1a/jede-stimme-zaehlt-die.webp",
-          "published": "2026-12-08T20:01:14+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/64f78867106e/w4500h2351x0y478o/202612/94d0af83-7638-417c-adf9-f372f531da94/die-afd-bundestagsabgeordnete.webp",
+          "published": "2026-12-09T03:22:36+00:00"
+        },
+        {
+          "title": "Deutschland Liveblog: Stimmen für Siegmund: SPD fordert von der Union Klarheit",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-stimmen-fuer-siegmund-spd-fordert-von-union-aufarbeitung-faz-110093143.html",
+          "summary": "Im Liveblog fordert die SPD von der Union Klarheit nach der Wahl von Siegmund in Sachsen-Anhalt. Weitere Meldungen betreffen Söders Aussage „Wir müssen mehr liefern“, Wissenschaftler zu AfD-Verbotsverfahren und einen möglichen Ausschluss Mohrings aus der CDU.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/acc8f6e3cb70/w6000h3135x0y715o/202612/df0ab71b-75b1-42ba-b5cd-ecaff515025b/spd-generalsekretaer-tim.webp",
+          "published": "2026-12-09T03:20:55+00:00"
         },
         {
           "title": "Wahl von Siegmund: Die AfD sieht sich auf dem Durchmarsch",
@@ -22,15 +31,6 @@
           "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/cb4be0c5dda4/w5867h3065x0y727o/202612/80695b32-343c-4675-bb9c-dc986f9f6cec/ron-dekel-praesident-der.webp",
           "published": "2026-12-08T19:58:07+00:00"
-        },
-        {
-          "title": "Peter Kurth: Das ist Siegmunds „Superminister“ in Sachsen-Anhalt",
-          "url": "https://www.faz.net/aktuell/wirtschaft/peter-kurth-wird-finanz-und-wirtschaftsminister-in-sachsen-anhalt-wer-ist-siegmunds-superminister-201756710.html",
-          "summary": "Die erste AfD-geführte Landesregierung in Sachsen-Anhalt ist vereidigt. An der Spitze des Finanzministeriums gibt es zwei Überraschungen.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/4bcda6c8d0aa/w5838h3050x0y429o/202612/e57e0485-481e-4e77-8129-022cb9e54b48/peter-kurth-mitte-bei-der.webp",
-          "published": "2026-12-08T18:32:05+00:00"
         }
       ]
     },
@@ -38,9 +38,18 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "News: Friedrich Merz beschwichtigt nach Siegmund-Wahl, Bundestag stimmt über Widerspruchslösung bei Organspenden ab, Strompreise teuer wie lange nicht",
+          "url": "https://www.spiegel.de/politik/deutschland/news-friedrich-merz-beschwichtigt-nach-siegmund-wahl-bundestag-stimmt-ueber-widerspruchsloesung-bei-organspenden-ab-strompreise-teuer-wie-lange-nicht-a-0c108ab8-c462-4643-9446-71b7e0326821",
+          "summary": "Bundeskanzler Merz rät nach der Siegmund-Wahl in Magdeburg zur Gelassenheit und reagiert gereizt auf Fragen zur Rolle der CDU. Zudem stimmt der Bundestag über die Widerspruchslösung bei Organspenden ab, und der Strompreis ist so hoch wie lange nicht.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/a4e96769-96da-47a6-a8b7-4a7c8716d947_w1200_r1.778_fpx53.24_fpy50.98.jpg",
+          "published": "2026-12-09T04:43:00+00:00"
+        },
+        {
           "title": "Donald Trump: Kommunikationsdirektor Steven Cheung verlässt das Weiße Haus",
           "url": "https://www.spiegel.de/ausland/donald-trump-kommunikationsdirektor-steven-cheung-verlaesst-das-weisse-haus-a-f0f03ddf-34fc-4a7f-bb47-dadbca3ef697",
-          "summary": "Einen Demokraten bezeichnete er einst als »Mongoloiden«, unliebsame Reporter als »geisteskrank«: Mit rüdem Stil begeisterte Steven Cheung seinen Boss Donald Trump. Künftig muss der US-Präsident auf seinen Kommunikationschef verzichten.",
+          "summary": "Steven Cheung, Kommunikationsdirektor im Weißen Haus, verlässt seinen Posten. Er war für einen rüden Stil bekannt, mit dem er Präsident Trump begeisterte.",
           "source": "Spiegel",
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/19da64bb-c711-42f3-99bd-aae55ffdbf48_w1200_r1.778_fpx45.33_fpy50.jpg",
@@ -54,15 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/b601b795-13ad-4c91-b5d4-9c418bba78f3_w1200_r1.778_fpx36_fpy50.jpg",
           "published": "2026-12-08T18:23:00+00:00"
-        },
-        {
-          "title": "Mercedes: Unruhe in der Belegschaft – wackelt jetzt der Deal?",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-unruhe-in-der-belegschaft-wackelt-jetzt-der-deal-a-24943016-77e7-4e42-9670-fbefd72eed6a",
-          "summary": "Mercedes hat eine Einigung erzielt: längere Arbeitszeit gegen Standortgarantien. Die Belegschaft stimmt nun darüber ab, wobei die Abstimmung zur Machtprobe werden könnte.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/e55039be-46ae-4952-b601-a688ae672435_w1200_r1.778_fpx46.48_fpy45.jpg",
-          "published": "2026-12-08T18:12:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-          "summary": "Der erste AfD-Ministerpräsident Siegmund spricht im ARD-Brennpunkt über die Prioritäten seiner Regierung. Migrationspolitik und Innere Sicherheit stehen ganz oben auf der Liste.",
+          "title": "Schönheits-OPs - Das riskante Geschäft mit den Augenlidern",
+          "url": "https://www.tagesschau.de/investigativ/swr/schoenheits-ops-augenlider-100.html",
+          "summary": "Schönheitsoperationen an den Augenlidern nehmen zu, und SWR-Recherchen zeigen bundesweite Klagen Betroffener über Komplikationen. Ein Ärzteverband fordert strengere Voraussetzungen für die Eingriffe.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1280",
-          "published": "2026-12-09T00:48:48+00:00"
+          "image": "https://images.tagesschau.de/image/493de572-22a5-4d82-af20-d01cd0ae094f/AAABolXAbKA/AAABnSSvrFg/16x9-big/augenlid-operation-100.jpg?width=1280",
+          "published": "2026-12-09T05:12:45+00:00"
         },
         {
-          "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
-          "summary": "Ulrich Siegmund spricht im ARD-Brennpunkt über seine Wahl als Chef in der neuen AfD-Minderheitsregierung. Er sei sehr dankbar und froh. Er wolle ein Ministerpräsident für alle \"rechtschaffenden\" Sachsen-Anhalter sein.",
+          "title": "Liveblog Sachsen-Anhalt: ++ Siegmund kündigt Streichung eines Ministeriums an ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+          "summary": "Die AfD hat im Sachsen-Anhalter Landtag keine eigene Mehrheit, und keine andere Partei will mit ihr koalieren. Der neue Regierungschef Siegmund kündigte nach der ersten Kabinettssitzung die Streichung eines Ministeriums an.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/cd5fd3e2-9132-4e1f-9054-ada05007fe03/AAABolf4wp0/AAABnSSvrFg/16x9-big/ulrich-siegmund-mdr-moderatoren-100.jpg?width=1280",
-          "published": "2026-12-08T23:00:15+00:00"
+          "image": "https://images.tagesschau.de/image/1608ae47-f9c3-469c-a321-00d1f4ece300/AAABoliu8QE/AAABnSSvrFg/16x9-big/siegmund-270.jpg?width=1280",
+          "published": "2026-12-09T04:38:59+00:00"
         },
         {
-          "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
-          "summary": "Nach Siegmunds Wahl zum ersten AfD-Ministerpräsidenten gab es bundesweit Demonstrationen. In Magdeburg kamen rund 2.000 Menschen zusammen, in München und Frankfurt nahmen auch Oberbürgermeister teil.",
+          "title": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
+          "summary": "Die Zahl der Anträge auf Kriegsdienstverweigerung in Deutschland steigt weiter stark an. Von Anfang Januar bis Ende November gingen über 18.000 Anträge beim zuständigen Amt ein.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/d68cf023-6b8c-4642-b5e9-244590cc0071/AAABold4HcQ/AAABnSSvrFg/16x9-big/protest-berlin-106.jpg?width=1280",
-          "published": "2026-12-08T21:03:39+00:00"
+          "image": "https://images.tagesschau.de/image/0cd8802d-d2d1-4874-813f-6fa460333a52/AAABolkCY7w/AAABnSSvrFg/16x9-big/wehrpflicht-protest-100.jpg?width=1280",
+          "published": "2026-12-09T04:26:13+00:00"
         }
       ]
     },
@@ -104,7 +104,7 @@
         {
           "title": "China schließt Design des nächsten Hochgeschwindigkeitszugs CR450 ab",
           "url": "https://www.telepolis.de/article/China-schliesst-Design-des-naechsten-Hochgeschwindigkeitszugs-CR450-ab-11553109.html",
-          "summary": "Der CR450 verbraucht bei 400 km/h so viel Energie wie sein Vorgänger bei 350. Peking feiert den Durchbruch. Bleibt die Frage, wann der Zug wirklich fährt.",
+          "summary": "China hat das Design des Hochgeschwindigkeitszugs CR450 abgeschlossen, der bei 400 km/h so viel Energie verbraucht wie sein Vorgänger bei 350 km/h. Offen bleibt, wann der Zug tatsächlich in Betrieb geht.",
           "source": "Telepolis",
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/6/7/CR450AF-0201_at_CARS_Testing_Track__20250213152718_-c0813ced439c63a7.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "FC Bayern in der Champions League: Prager Favoritensturz",
-          "url": "https://www.sueddeutsche.de/sport/fc-bayern-prag-champions-league-tore-niederlage-li.3593170",
-          "summary": "Fünf Gegentore! Der FC Bayern verteidigt so schwach wie selten und verliert auf blamable Weise mit 3:5 gegen Außenseiter Slavia Prag. Das Weiterkommen in der Champions League ist in Gefahr.",
+          "title": "USA: Alexandria Ocasio-Cortez verzichtet auf Präsidentschaftskandidatur",
+          "url": "https://www.sueddeutsche.de/politik/trump-wahlkampf-praesidentschaft-schumer-mamdani-el-sayed-bernie-sanders-li.3593138",
+          "summary": "Alexandria Ocasio-Cortez verzichtet auf eine Präsidentschaftskandidatur 2028 und will stattdessen für den Senat kandidieren. Damit rückt der Traum der demokratischen Sozialisten vom Weißen Haus in die Ferne.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/08/f0db875c-f686-41c3-8c02-3594067aa0b6.jpg?q=60&fm=webp&width=1200&rect=833%2C88%2C2825%2C1589",
-          "published": "2026-12-08T22:11:01+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/09/d7c19778-31b5-4136-b2e8-aa476144bdc7.jpg?q=60&fm=webp&width=1200&rect=115%2C509%2C3596%2C2023",
+          "published": "2026-12-09T03:18:25+00:00"
         },
         {
-          "title": "Sachsen-Anhalt: Und plötzlich ist da Gemeinschaft",
-          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-magdeburg-andacht-dom-li.3593173",
-          "summary": "Am Ende eines denkwürdigen Tages versammeln sich viele Magdeburger im Dom und singen. Selbst die unschuldigsten Lieder klingen an diesem Abend wie eine Anspielung.\nAm Abend nach Ulrich Siegmunds Wahl versammeln sich viele Magdeburger im Dom und singen.",
+          "title": "Analysen im Fernsehen: Des Kanzlers schwerster Schlag",
+          "url": "https://www.sueddeutsche.de/medien/lanz-maischberger-siegmund-afd-ard-zdf-merz-soeder-sachsen-anhalt-li.3593000",
+          "summary": "Die Wahl Ulrich Siegmunds zum Ministerpräsidenten war ein Ernstfall, auf den weder „Maischberger“ noch „Lanz“ laut Teaser wirklich vorbereitet waren. Der Beitrag befasst sich mit den TV-Analysen dazu.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/08/248047ad-b04e-42bb-aee0-a5b6f0bd35eb.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
-          "published": "2026-12-08T21:35:55+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/09/d47557c6-be85-4e35-a445-21cda807ef70.jpg?q=60&fm=webp&width=1200&rect=432%2C175%2C3568%2C2007",
+          "published": "2026-12-09T01:32:28+00:00"
         },
         {
-          "title": "Sachsen-Anhalt: Das sind die Minister in Siegmunds Kabinett",
-          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-kabinett-2026-li.3593076",
-          "summary": "Siegmund besetzt die wichtigsten Posten seines Kabinetts ausschließlich mit Männern. Der Artikel stellt die Minister vor.",
+          "title": "Koalition: Und dann redet Pistorius von „Verrat“",
+          "url": "https://www.sueddeutsche.de/politik/boris-pistorius-sachsen-anhalt-ulrich-siegmund-friedrich-merz-spd-li.3593032",
+          "summary": "Die SPD-Fraktion kommt nach der Wahl in Magdeburg zu einer spontanen Sondersitzung zusammen. Dabei geht es um neuen Ärger über Kanzler Merz, der keine Stimmen der CDU für Siegmund sehen will, und Pistorius spricht von „Verrat“.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/08/a9629b1f-7e81-4524-b0ad-9fb30ea752a6.jpg?q=60&fm=webp&width=1200&rect=920%2C384%2C2156%2C1213",
-          "published": "2026-12-08T20:30:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/08/c1ec8adf-44c6-4289-8e8f-fa34f198ed40.jpg?q=60&fm=webp&width=1200&rect=0%2C81%2C4000%2C2250",
+          "published": "2026-12-08T23:47:00+00:00"
         }
       ]
     }
