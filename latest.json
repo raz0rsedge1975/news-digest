@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-10T17:15:57.058352+00:00",
-  "timestamp": "10.12.2026, 18:15:57",
+  "generated": "2026-12-10T21:16:25.312928+00:00",
+  "timestamp": "10.12.2026, 22:16:25",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Treffen in Berlin: Als die Kameras verschwinden, sagt Siegmund kein Wort",
-          "url": "https://www.faz.net/aktuell/politik/inland/siegmund-schweigt-in-der-runde-der-ministerpraesidenten-201762801.html",
-          "summary": "AfD-Regierungschef Siegmund nutzt seine erste Ministerpräsidentenkonferenz als Bühne. Dass er sich mit einem CDU-Kollegen auffallend gut versteht, stört manche in der SPD.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/c77510bf2061/w4178h2183x0y473o/b3e4fde1-20be-46db-87d2-19553c32b739-4Z8A2444.jpg/sitznachbarn-aus.webp",
-          "published": "2026-12-10T17:11:32+00:00"
-        },
-        {
-          "title": "Deutschland Liveblog: Merz spricht nach MPK von „guter Atmosphäre“",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-merz-spricht-nach-mpk-von-guter-atmosphaere-faz-110093143.html",
-          "summary": "Merz äußert sich nach der MPK zur ersten Sitzung mit Siegmund und spricht von einer „guten Atmosphäre“. Zudem erlässt der Finanzminister von Sachsen-Anhalt eine Haushaltssperre und die AfD-Fraktion beantragt die Kündigung von Rundfunkverträgen.",
+          "title": "Wechsel in Israel: Eisenkot wird nicht alles anders machen als Netanjahu",
+          "url": "https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-als-israels-neuer-premier-was-wird-er-wirklich-anders-machen-201762496.html",
+          "summary": "Der neue Ministerpräsident Eisenkot setzt einen anderen Grundton in der israelischen Politik. Die geopolitischen Realitäten bleiben jedoch unverändert.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/6310b2b3c383/w6000h3135x0y433o/202612/3198d6e7-ac5e-4f13-9d52-39754e0a3590/pressekonferenz-in-berlin-olaf.webp",
-          "published": "2026-12-10T17:07:03+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/79293862b1f5/w5510h2878x317y918o/202612/d7d87067-372b-4f83-aec9-8449ee3f42fa/gadi-eisenkot-am-abend-der.webp",
+          "published": "2026-12-10T20:39:19+00:00"
         },
         {
-          "title": "WIrecard-Prozess: Staatsanwälte fordern 13 Jahre Haft für Markus Braun",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wirecard-prozess-staatsanwaltschaft-fordert-13-jahre-haft-fuer-ex-wirecard-chef-markus-braun-201761394.html",
-          "summary": "Die Staatsanwaltschaft sieht im Wirecard-Prozess die Vorwürfe gegen Markus Braun als erwiesen an und fordert 13 Jahre Haft. Den Kronzeugen Oliver Bellenhaus hält die Anklage für glaubwürdig.",
+          "title": "Liveblog Nahost: 58 der 120 Knessetabgeordneten stimmen für Eisenkot",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-58-der-120-knessetabgeordneten-stimmen-fuer-eisenkot-faz-200583539.html",
+          "summary": "Eisenkot gewinnt die Vertrauensabstimmung im Parlament mit 58 von 120 Stimmen und löst Netanjahu ab. Netanjahu erklärt, Israels Feinde wollten diese neue Regierung.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/8d0eb1c73bfa/w5838h3050x233y432o/202612/8c5171da-49f1-42a1-a0dd-541b6068a29e/der-fruehere-vorstandschef-von.webp",
-          "published": "2026-12-10T14:50:04+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/fd49e939018f/w4364h2280x0y314o/202612/7191067f-2a17-4e43-9dfb-d88f957e7749/gadi-eisenkot-stellt-im.webp",
+          "published": "2026-12-10T20:22:28+00:00"
+        },
+        {
+          "title": "Abstimmung in Knesset: Eisenkot löst Netanjahu als Ministerpräsident Israels ab",
+          "url": "https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-ist-neuer-ministerpraesident-israels-201762554.html",
+          "summary": "Eisenkot hat für ein Bündnis gegen Netanjahu viele Kompromisse eingehen müssen. Im Koalitionsvertrag steckt Konfliktpotenzial, und Netanjahu gibt sich kämpferisch.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/90b507674eb2/w6000h3135x0y745o/202612/1814728d-dd50-4cd2-88d1-8ae6a7b6dde9/der-neue-israelische.webp",
+          "published": "2026-12-10T20:17:00+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "News des Tages: Markus Söder, MPK, Neues Nazi-Archiv, Wladimir Putin",
-          "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-markus-soeder-mpk-neues-nazi-archiv-wladimir-putin-a-7a78b965-a080-4859-a47e-63107e9ad516",
-          "summary": "Die Forderungen nach einem Kanzlertausch werden lauter. Zudem lädt Putin zur »Bürgersprechstunde« ein und ein neues interaktives Tool zur NS-Vergangenheit ist online.",
+          "title": "Friedrich Merz: Erstes Treffen mit Siegmund wird zur Belastungsprobe",
+          "url": "https://www.spiegel.de/politik/friedrich-merz-erstes-treffen-mit-siegmund-wird-zur-belastungsprobe-a-85bcd5c4-f7ec-4d39-9608-18ae7c12adce",
+          "summary": "Ulrich Siegmund trifft zwei Tage nach seiner Wahl zum Ministerpräsidenten erstmals auf Kanzler Merz und die anderen Länderchefs. Hinter den Kulissen soll es hitzig zugehen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/1f0b7b01-7658-46ab-a7fc-2c40dfef6de2_w1200_r1.778_fpx41.05_fpy44.98.jpg",
-          "published": "2026-12-10T16:53:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/3c7db3fb-3a4c-4510-9b23-a9b46550c11f_w1200_r1.778_fpx48_fpy50.jpg",
+          "published": "2026-12-10T21:01:00+00:00"
         },
         {
-          "title": "Sachsen-Anhalt und die AfD: »Gerade in Polen und Frankreich sitzt die Angst tief«",
-          "url": "https://www.spiegel.de/ausland/sachsen-anhalt-und-die-afd-gerade-in-polen-und-frankreich-sitzt-die-angst-tief-a-745e83cd-8cf3-49e4-bb40-132a8b561ab2",
-          "summary": "Die italienische Politikwissenschaftlerin Nathalie Tocci spricht über die wachsenden Bedenken der deutschen Nachbarn angesichts der Aufrüstung und des Erstarkens der AfD. Sie erörtert auch den richtigen Umgang mit den Rechtsextremen.",
+          "title": "Ursula von der Leyen: Keine dritte Amtszeit als EU-Kommissionspräsidentin",
+          "url": "https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3",
+          "summary": "EU-Kommissionspräsidentin Ursula von der Leyen plant, 2029 nach zehn Jahren abzutreten und keine dritte Amtszeit anzustreben. Sie will mehr Zeit mit ihrer Familie verbringen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b6f63e9f-e76a-4839-a134-5375c29c6605_w1200_r1.778_fpx50_fpy37.jpg",
-          "published": "2026-12-10T16:48:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/68a39bcd-1b6c-423c-a93e-c6a2fafa412d_w1200_r1.778_fpx48_fpy64.jpg",
+          "published": "2026-12-10T20:37:00+00:00"
         },
         {
-          "title": "Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Markus Braun",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-markus-braun-a-b7dfcbe4-6401-4352-a13c-55a56c3d0e43",
-          "summary": "Im Prozess gegen Markus Braun sieht die Staatsanwaltschaft nach vierjähriger Beweisaufnahme die Betrugsvorwürfe als erwiesen an und fordert 13 Jahre Haft. Braun bestreitet die Vorwürfe.",
+          "title": "Israel: Eisenkot wird nach Knesset-Abstimmung neuer Ministerpräsident",
+          "url": "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384",
+          "summary": "Gadi Eisenkot erhält in der Knesset-Vertrauensabstimmung die Unterstützung des Parlaments und wird neuer Ministerpräsident. Damit endet die Ära Netanjahu.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d1b4cafc-6da0-4672-b44e-aa2ac5d82dcf_w1200_r1.778_fpx53.33_fpy50.jpg",
-          "published": "2026-12-10T14:35:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/fdb5a5ba-1e55-4ae5-8614-d43762aaf13d_w1200_r1.778_fpx45.98_fpy44.96.jpg",
+          "published": "2026-12-10T20:16:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Marktbericht: Anleger scheuen weitere Risiken",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
-          "summary": "Der DAX kommt nicht nachhaltig über die Marke von 26.000 Punkten hinaus. Nach der US-Zinserhöhung am Vortag nahmen Anleger heute wieder Gewinne mit.",
+          "title": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
+          "summary": "Die Ministerpräsidenten suchten auf ihrer ersten Konferenz mit AfD-Beteiligung den Ausgleich zwischen keiner politischen Zusammenarbeit mit der AfD und einer gemeinsamen Linie aller Länder. Dagmar Pepping berichtet.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/a021b8c8-10c0-4683-a7e8-c41b7264fd73/AAABlep15Cg/AAABnSSvrFg/16x9-big/boerse-frankfurt-176.jpg?width=1280",
-          "published": "2026-12-10T17:10:21+00:00"
+          "image": "https://images.tagesschau.de/image/23b8b03c-0386-43e1-a686-ef6065aeab22/AAABomGrAj0/AAABnSSvrFg/16x9-big/siegmund-284.jpg?width=1280",
+          "published": "2026-12-10T20:54:11+00:00"
         },
         {
-          "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
-          "summary": "Die Staatsanwaltschaft fordert im Wirecard-Prozess 13 Jahre Haft für den früheren Vorstandschef Braun. Auch für die beiden Mitangeklagten werden mehrjährige Haftstrafen gefordert.",
+          "title": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
+          "summary": "Ursula von der Leyen will laut eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen und steht für eine dritte Amtszeit nicht zur Verfügung. Damit wäre 2029 Schluss.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/9baaa4e9-7deb-4479-bae7-edebee83d21b/AAABomDJzts/AAABnSSvrFg/16x9-big/markus-braun-118.jpg?width=1280",
-          "published": "2026-12-10T16:29:28+00:00"
+          "image": "https://images.tagesschau.de/image/a2d40e90-34c9-4221-a31b-2142743e7bd7/AAABomF5oes/AAABnSSvrFg/16x9-big/von-der-leyen-764.jpg?width=1280",
+          "published": "2026-12-10T20:43:01+00:00"
         },
         {
-          "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
-          "summary": "Der Landtag in Magdeburg befasst sich kommende Woche mit der Kündigung der Medienstaatsverträge, nachdem die AfD einen Antrag eingereicht hat. MDR und DJV kritisierten den Schritt scharf.",
+          "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
+          "summary": "Lars Klingbeil erwägt laut ARD-Hauptstadtstudio einen Rückzug vom SPD-Parteivorsitz. Als möglichen Nachfolger hat er Bremens Bürgermeister Bovenschulte angesprochen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/121a9af1-2b73-4962-9993-6cc6247fe1af/AAABomBvhaY/AAABnSSvrFg/16x9-big/rundfunkbeitrag-154.jpg?width=1280",
-          "published": "2026-12-10T16:11:44+00:00"
+          "image": "https://images.tagesschau.de/image/f4867a80-1d32-49b9-8246-6a99dccb7a9f/AAABomE9dZs/AAABnSSvrFg/16x9-big/klingbeil-486.jpg?width=1280",
+          "published": "2026-12-10T19:37:24+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Krieg in der Ukraine: 40 000 Soldaten in Kaliningrad: Selenskij warnt vor Plänen Russlands",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-kaliningrad-russland-li.3585810",
-          "summary": "Russische Geheimdokumente sollen Pläne für eine massive Aufrüstung der Region Kaliningrad mit 40.000 Soldaten enthalten, so der ukrainische Präsident Selenskij. Er erinnert an ähnliche Maßnahmen auf der Krim vor Beginn des Ukrainekriegs 2022.",
+          "title": "Israel: Eisenkot löst Netanjahu als Premierminister ab",
+          "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-premierminister-regierung-li.3594457",
+          "summary": "Nach Jahren unter Netanjahu bekommt Israel eine neue Regierung unter Eisenkot, was eine politische Zäsur markiert. Die Koalition verfügt jedoch nur über eine Minderheit im Parlament.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/10/7149e6a2-1e1f-46ed-ae9d-fdfd6bdb290a.jpg?q=60&fm=webp&width=1200&rect=0%2C212%2C4000%2C2250",
-          "published": "2026-12-10T16:24:35+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/10/4cd66fb4-78f4-4f5f-b66f-6103fc60435c.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
+          "published": "2026-12-10T20:21:02+00:00"
         },
         {
-          "title": "SZ-Podcast „Deutsch-Amerikanische Freundschaft“: „Man erkennt nicht immer sofort, wenn etwas Großes geschieht“",
-          "url": "https://www.sueddeutsche.de/politik/sz-podcast-deutsch-amerikanische-freundschaft-man-erkennt-nicht-immer-sofort-wenn-etwas-grosses-geschieht-li.3592055",
-          "summary": "Im Podcast wird gefragt, ob die Wahl Ulrich Siegmunds zum Ministerpräsidenten in Sachsen-Anhalt eine historische Zäsur ist. Diskutiert wird auch, ob es der AfD ähnlich ergehen könnte wie Trumps Republikanern.",
+          "title": "Brüssel: Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
+          "url": "https://www.sueddeutsche.de/politik/ursula-von-der-leyen-eu-kommission-bruessel-ende-amtszeit-li.3594453",
+          "summary": "Ursula von der Leyen will 2029 als EU-Kommissionschefin aufhören und nicht ein drittes Mal kandidieren. Ihre derzeitige Amtszeit endet 2029.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/10/018ae51b-65aa-465a-9a9d-8b7239ab45f8.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C2398%2C1349",
-          "published": "2026-12-10T15:31:07+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/10/7da062c8-02ca-47d5-b8ab-798e59d9768b.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
+          "published": "2026-12-10T20:01:21+00:00"
         },
         {
-          "title": "Manuela Schwesig: Mit ihr als SPD-Chefin kann sich Merz warm anziehen",
-          "url": "https://www.sueddeutsche.de/meinung/spd-vorsitz-manuela-schwesig-friedrich-merz-kommentar-li.3593961",
-          "summary": "Kommentator Georg Ismar hält Manuela Schwesig als SPD-Chefin für die richtige Wahl, die die Partei beleben könne. Er mahnt jedoch, dass sie nicht weiter vor allem gegen den Kanzler Politik machen dürfe.",
+          "title": "Merz über Treffen mit Siegmund: „Zwischendurch habe ich nicht daran denken müssen, dass der da sitzt“",
+          "url": "https://www.sueddeutsche.de/politik/merz-siegmund-ministerpraesidentenkonferenz-afd-kanzleramt-li.3594208",
+          "summary": "Merz berichtet, er habe während des Treffens zwischendurch nicht daran denken müssen, dass der rechtsextreme Ministerpräsident Siegmund im Kanzleramt sitzt. Laut Merz gab es einen Disput über die Ukraine.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/10/4bbd3c28-2313-4273-b35a-6ae6079e6d9c.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-10T15:28:37+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/10/747c31b7-534a-4291-bd33-432bb02bfd0b.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-10T19:12:50+00:00"
         }
       ]
     }
