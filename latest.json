@@ -1,10 +1,28 @@
 {
-  "generated": "2026-12-10T01:16:16.937292+00:00",
-  "timestamp": "10.12.2026, 02:16:16",
+  "generated": "2026-12-10T05:17:24.399433+00:00",
+  "timestamp": "10.12.2026, 06:17:24",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Zahlungsverkehr: EU macht Weg frei für digitalen Euro",
+          "url": "https://www.faz.net/aktuell/finanzen/eu-macht-weg-frei-fuer-digitalen-euro-accg-201761695.html",
+          "summary": "Die EU hat sich auf einen Rechtsrahmen für den digitalen Euro geeinigt, Händler müssen ihn akzeptieren. Zahlungen sind auch offline möglich, wobei bei Verlust des Handys das Geld womöglich verloren ist.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/1a9b3885e1f6/w6048h3160x0y436o/202612/7a70ce27-5428-4f3b-a835-d081e5b8eec1/geldstuecke-liegen-auf-einem.webp",
+          "published": "2026-12-10T03:20:15+00:00"
+        },
+        {
+          "title": "Deutschland Liveblog: Richterbund fordert nach Siegmund-Wahl mehr Schutz für Justiz",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-widerspruchsloesung-nimmt-erste-abstimmungshuerde-im-bundestag-faz-110093143.html",
+          "summary": "Der Richterbund fordert nach der Wahl von Ulrich Siegmund mehr Schutz für die Justiz und warnt vor parteipolitischer Personalauswahl. Außerdem beschließt der Bundestag eine Widerspruchsregelung.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/1448394d6733/w4648h2428x0y144o/202612/bbe109ef-8f57-4791-b99a-103578f516ef/der-afd-politiker-bennet.webp",
+          "published": "2026-12-10T02:04:26+00:00"
+        },
         {
           "title": "Siegmunds Kabinett: Siegmunds Sieben",
           "url": "https://www.faz.net/aktuell/ulrich-siegmund-stellt-sein-kabinett-vor-wer-regiert-sachsen-anhalt-mit-der-afd-201759370.html",
@@ -13,30 +31,21 @@
           "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/dd9d867873dc/w4625h2416x0y363o/202612/345fc394-d1c6-4e4d-b1c8-0d42addf1046/neues-kabinett-in-magdeburg.webp",
           "published": "2026-12-09T22:04:28+00:00"
-        },
-        {
-          "title": "Russische Propaganda: Wie die russische Propaganda Siegmunds Wahl kommentiert",
-          "url": "https://www.faz.net/aktuell/politik/inland/wie-die-russische-propaganda-siegmunds-wahl-kommentiert-201759166.html",
-          "summary": "In Russland wird die Wahl des ersten AfD-Ministerpräsidenten begrüßt und genutzt, um Friedrich Merz schlechtzumachen. Die russische Propaganda kommentiert damit Siegmunds Wahl.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/b9f9e48db648/w4878h2548x1202y430o/202612/23ef6b09-cd4d-4ec5-b3bb-533f17e2b2bf/ulrich-siegmund-von-der-afd.webp",
-          "published": "2026-12-09T21:56:39+00:00"
-        },
-        {
-          "title": "SPD-Vorsitz: Schwesig nimmt den Kampf auf",
-          "url": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-kandidiert-fuer-spd-vorsitz-was-das-fuer-die-bundesregierung-bedeutet-201761181.html",
-          "summary": "Manuela Schwesig kandidiert für den SPD-Vorsitz, ihre Wahl gilt als sicher. Damit verändert sich nach Einschätzung der Autoren die Lage der Bundesregierung und werden Reformdebatten komplizierter.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/49b3ed2ad656/w6000h3135x0y481o/202612/0e9ab8e2-62e1-4c11-b69b-64dc4d11285d/erprobt-im-wahlkampf-manuela.webp",
-          "published": "2026-12-09T20:11:10+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "News: Manuela Schwesig kandidiert für SPD-Vorsitz, Ulrich Siegmund bei Ministerpräsidentenkonferenz, Knesset stimmt über neue Regierung ab",
+          "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81",
+          "summary": "Manuela Schwesig kandidiert für den SPD-Vorsitz, und Ministerpräsidenten sowie Kanzler treffen erstmals auf den AfD-Vertreter Ulrich Siegmund. Zudem könnte in Israel eine neue Regierung gebildet werden, die Knesset stimmt darüber ab.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/85e97a17-553a-4623-94e9-b13ea93c80a1_w1200_r1.778_fpx53.88_fpy44.98.jpg",
+          "published": "2026-12-10T04:36:00+00:00"
+        },
         {
           "title": "US-Leitzins: Fed erhöht trotz Druck von Donald Trump die Zinsen",
           "url": "https://www.spiegel.de/wirtschaft/us-leitzins-fed-erhoeht-trotz-druck-von-donald-trump-die-zinsen-a-a878b2d2-c7ad-4006-9e22-9d62ce0580d6",
@@ -54,15 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/5ddd0ac1-abd1-4501-b0b2-87cec0a72fec_w1200_r1.778_fpx65.32_fpy49.99.jpg",
           "published": "2026-12-09T20:24:00+00:00"
-        },
-        {
-          "title": "Sachsen-Anhalt: »Das erste Opfer des Rechtspopulismus sind immer die Konservativen« - SPIEGEL-Talk",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-02d3bc9e-e84c-43a8-952e-e6f1cbd880c2",
-          "summary": "Ein SPIEGEL-Talk mit Sahra Wagenknecht, Alexander Throm und Lukas Rietzschel diskutiert, wer Ulrich Siegmund in Sachsen-Anhalt zur Macht verhalf. Themen sind Überläufer, Brandmauer und Prognosen für die CDU.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/e0a561cf-4947-4a41-ada9-1eb9e329e77f_w1200_r1.778_fpx50_fpy50.png",
-          "published": "2026-12-09T19:39:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-          "summary": "Die AfD hat im Sachsen-Anhalter Landtag keine eigene Mehrheit, und keine andere Partei will mit ihr koalieren. Der neue Regierungschef Siegmund kündigte nach der ersten Kabinettssitzung die Streichung eines Ministeriums an.",
+          "title": "Wasser in Molkereien - Hoher Verbrauch, wenig Transparenz",
+          "url": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
+          "summary": "Bayerische Molkereien geben nicht preis, wie viel Wasser sie nutzen. Recherchen von BR und SZ zufolge entnehmen viele Betriebe jährlich etwa so viel Grundwasser, wie eine Kleinstadt verbraucht.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/701bfea8-5b1d-46a0-b60f-f8d0e755d104/AAABokDRP7g/AAABnSSvrFg/16x9-big/afd-logo-194.jpg?width=1280",
-          "published": "2026-12-09T21:27:33+00:00"
+          "image": "https://images.tagesschau.de/image/f09e7a09-371c-4481-8e3a-5a707ee1bb9e/AAABmjm9txA/AAABnSSvrFg/16x9-big/erzeugerpreise-124.jpg?width=1280",
+          "published": "2026-12-10T05:00:59+00:00"
         },
         {
-          "title": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html",
-          "summary": "Im tagesthemen-Interview begründet Manuela Schwesig ihre Kandidatur für den SPD-Vorsitz. Sie will, dass die SPD wieder Orientierung gibt und Haltung zeigt, und der Vormarsch der AfD müsse aufgehalten werden.",
+          "title": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
+          "summary": "EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll. Europa soll damit unabhängiger von US-Anbietern wie Visa oder PayPal werden.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/64327f64-15f4-4e48-a999-8cf27be0ba6e/AAABolx6A-4/AAABnSSvrFg/16x9-big/sendungsbild-1840604.jpg?width=1280",
-          "published": "2026-12-09T21:12:25+00:00"
+          "image": "https://images.tagesschau.de/image/c9198075-5c73-478b-a443-3600e985221c/AAABn0aTGRk/AAABnSSvrFg/16x9-big/bargeldlos-122.jpg?width=1280",
+          "published": "2026-12-10T04:33:21+00:00"
         },
         {
-          "title": "Kampf gegen Inflation: Fed hebt Leitzins an",
-          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
-          "summary": "Die US-Notenbank hebt den Leitzins zum zweiten Mal in diesem Jahr an, weil die Teuerungsrate nicht nachlässt. US-Präsident Trump hatte zuvor erneut eine Zinssenkung gefordert.",
+          "title": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+          "summary": "Nvidia-Chef Huang muss vor US-Abgeordneten erscheinen, wobei es vermutlich um einen Kunden in Taiwan geht, dessen Identität noch unklar ist. Der Chipkonzern hält hohe Strafen für möglich und streicht seinem Chef die Vergütung.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/02f78990-1bea-4093-a2fd-313396ae55c2/AAABolyKbRI/AAABnSSvrFg/16x9-big/warsh-fed-100.jpg?width=1280",
-          "published": "2026-12-09T20:41:45+00:00"
+          "image": "https://images.tagesschau.de/image/2fac28b0-ea52-4251-8967-f5dc149b85fc/AAABol4wFjU/AAABnSSvrFg/16x9-big/jensen-huang-130.jpg?width=1280",
+          "published": "2026-12-10T04:22:19+00:00"
         }
       ]
     },
@@ -134,6 +134,24 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Newsblog zu Sachsen-Anhalt: Richterbund fordert mehr Schutz für Justiz",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-brandenburg-woidke-mpk-ost-li.3591920",
+          "summary": "Nach dem Wahlerfolg der AfD warnt der Richterbund vor politischem Einfluss auf die Justizbehörden und fordert ein Handeln der Bundesregierung. Brandenburg will die MPK-Ost nicht wie bisher fortsetzen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/10/23f721e7-472a-4f18-9249-0df3ded18e9e.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-10T02:59:19+00:00"
+        },
+        {
+          "title": "Finanzministerium: Milliarden aus dem Sondervermögen verschwinden im Haushalt",
+          "url": "https://www.sueddeutsche.de/politik/sondervermoegen-infrastruktur-lars-klingbeil-haushalt-schuldenbremse-li.3592414",
+          "summary": "Die 500 Milliarden Euro des Sondervermögens stehen laut Bericht im Haushalt zur Verfügung, können aber weniger als erwartet leisten. Der Vergleich mit einem ausgestellten Dinosaurier soll dies verdeutlichen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/09/29/a3014812-bf47-4b50-b5e0-ea1fd5fcd48e.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C3500%2C1969",
+          "published": "2026-12-09T23:02:00+00:00"
+        },
+        {
           "title": "Champions League: Am Ende herrscht pure Begeisterung in Dortmund",
           "url": "https://www.sueddeutsche.de/sport/bvb-inter-champions-league-li.3593825",
           "summary": "Maximilian Beier erzielte in der Nachspielzeit den Siegtreffer zum 2:1 des BVB gegen Inter Mailand. Dortmund stößt damit unter die besten Teams der Champions League vor und hat gute Chancen aufs Achtelfinale.",
@@ -141,24 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/09/0549d4ad-c948-4955-ad28-310657d37791.jpg?q=60&fm=webp&width=1200&rect=0%2C180%2C4000%2C2250",
           "published": "2026-12-09T22:20:36+00:00"
-        },
-        {
-          "title": "Champions League: Wieder ein Fehler von Al-Dakhil – Stuttgart enttäuscht auch gegen Lille",
-          "url": "https://www.sueddeutsche.de/sport/vfb-stuttgart-lille-champions-league-li.3593833",
-          "summary": "Der VfB Stuttgart verliert 0:1 gegen OSC Lille, die Krise verfestigt sich und das Weiterkommen in der Champions League ist gefährdet. Ein Verteidiger patzt früh im Spiel.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/09/59ca0d10-0b80-4095-952f-b56df5359a40.jpg?q=60&fm=webp&width=1200&rect=0%2C178%2C4000%2C2250",
-          "published": "2026-12-09T22:07:23+00:00"
-        },
-        {
-          "title": "Bundesregierung: Manuela Schwesig will SPD-Chefin werden",
-          "url": "https://www.sueddeutsche.de/politik/manuela-schwesig-spd-vorsitz-friedrich-merz-mecklenburg-vorpommern-bundesregierung-li.3593784",
-          "summary": "Die Ministerpräsidentin von Mecklenburg-Vorpommern, Manuela Schwesig, bewirbt sich per Instagram-Video um den SPD-Parteivorsitz. Allein will sie dies allerdings nicht tun.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/09/7a03a895-5175-4e5b-a519-2f7a9d4cd2fa.jpg?q=60&fm=webp&width=1200&rect=0%2C405%2C4000%2C2250",
-          "published": "2026-12-09T20:04:39+00:00"
         }
       ]
     }
