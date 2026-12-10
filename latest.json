@@ -1,18 +1,27 @@
 {
-  "generated": "2026-12-09T21:16:32.310085+00:00",
-  "timestamp": "09.12.2026, 22:16:32",
+  "generated": "2026-12-10T01:16:16.937292+00:00",
+  "timestamp": "10.12.2026, 02:16:16",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Bundestagsbeschluss: Deutschland bekommt die Widerspruchslösung – nach jahrzehntelanger Debatte",
-          "url": "https://www.faz.net/aktuell/politik/inland/fuer-mehr-organspenden-bundestag-beschliesst-widerspruchsregelung-201761328.html",
-          "summary": "Der Bundestag hat die Widerspruchsregelung bei der Organspende beschlossen, nach jahrzehntelanger Debatte. Die Mehrheitsverhältnisse im Parlament haben sich dafür zuletzt deutlich verschoben.",
+          "title": "Siegmunds Kabinett: Siegmunds Sieben",
+          "url": "https://www.faz.net/aktuell/ulrich-siegmund-stellt-sein-kabinett-vor-wer-regiert-sachsen-anhalt-mit-der-afd-201759370.html",
+          "summary": "Der neue sachsen-anhaltische Ministerpräsident Siegmund streicht ein Ministerium. Sein Kabinett setzt sich aus Personen aus verschiedenen Machtzirkeln zusammen.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/dd9d867873dc/w4625h2416x0y363o/202612/345fc394-d1c6-4e4d-b1c8-0d42addf1046/neues-kabinett-in-magdeburg.webp",
+          "published": "2026-12-09T22:04:28+00:00"
+        },
+        {
+          "title": "Russische Propaganda: Wie die russische Propaganda Siegmunds Wahl kommentiert",
+          "url": "https://www.faz.net/aktuell/politik/inland/wie-die-russische-propaganda-siegmunds-wahl-kommentiert-201759166.html",
+          "summary": "In Russland wird die Wahl des ersten AfD-Ministerpräsidenten begrüßt und genutzt, um Friedrich Merz schlechtzumachen. Die russische Propaganda kommentiert damit Siegmunds Wahl.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/6a955bcdbb41/w4800h2508x0y347o/0dfe4366-3bfc-4d37-b5e6-df07ef19f3a1-1O7A1209-2-.jpg/nur-dem-eigenen-gewissen.webp",
-          "published": "2026-12-09T20:57:36+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/b9f9e48db648/w4878h2548x1202y430o/202612/23ef6b09-cd4d-4ec5-b3bb-533f17e2b2bf/ulrich-siegmund-von-der-afd.webp",
+          "published": "2026-12-09T21:56:39+00:00"
         },
         {
           "title": "SPD-Vorsitz: Schwesig nimmt den Kampf auf",
@@ -22,21 +31,30 @@
           "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/49b3ed2ad656/w6000h3135x0y481o/202612/0e9ab8e2-62e1-4c11-b69b-64dc4d11285d/erprobt-im-wahlkampf-manuela.webp",
           "published": "2026-12-09T20:11:10+00:00"
-        },
-        {
-          "title": "Erster AfD-Ministerpräsident: AfD will Regierungsmacht nutzen – und gegen den Bundeshaushalt klagen",
-          "url": "https://www.faz.net/aktuell/wirtschaft/nach-wahl-von-ulrich-siegmund-afd-will-regierungsmacht-nutzen-und-gegen-den-bundeshaushalt-klagen-201759282.html",
-          "summary": "Die AfD will nach der Machtübernahme in Sachsen-Anhalt ihre Regierungsmacht nutzen und gegen den Bundeshaushalt klagen. Als Vorbild dient ausgerechnet der heutige Bundeskanzler.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/f03f4af6852c/w5086h2657x127y191o/202612/0365e203-d57b-4ebd-a2f2-bdd5475237c0/die-afd-politiker-tino.webp",
-          "published": "2026-12-09T19:17:15+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "US-Leitzins: Fed erhöht trotz Druck von Donald Trump die Zinsen",
+          "url": "https://www.spiegel.de/wirtschaft/us-leitzins-fed-erhoeht-trotz-druck-von-donald-trump-die-zinsen-a-a878b2d2-c7ad-4006-9e22-9d62ce0580d6",
+          "summary": "Die US-Notenbank hat die Zinsen erhöht, obwohl Präsident Trump eine Senkung gefordert hatte. Sie plant im kommenden Jahr noch zweimal weitere Erhöhungen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/6ac12958-9b74-4b2a-9ed6-6eae5d12a570_w1200_r1.778_fpx76_fpy31.jpg",
+          "published": "2026-12-09T22:05:00+00:00"
+        },
+        {
+          "title": "Manuela Schwesig: Warum Kritik an der SPD-Hoffnungsträgern nötig bleibt",
+          "url": "https://www.spiegel.de/politik/manuela-schwesig-warum-kritik-an-der-spd-hoffnungstraegern-noetig-bleibt-a-0e0e12ff-27c1-4f3d-8031-4bd49e8f52c2",
+          "summary": "Manuela Schwesig kandidiert für den SPD-Vorsitz und gilt als praktisch gewählt. Es wird gefragt, ob sie so von Kritik verschont bleiben sollte, wie es zuletzt geschah.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/5ddd0ac1-abd1-4501-b0b2-87cec0a72fec_w1200_r1.778_fpx65.32_fpy49.99.jpg",
+          "published": "2026-12-09T20:24:00+00:00"
+        },
         {
           "title": "Sachsen-Anhalt: »Das erste Opfer des Rechtspopulismus sind immer die Konservativen« - SPIEGEL-Talk",
           "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-02d3bc9e-e84c-43a8-952e-e6f1cbd880c2",
@@ -45,30 +63,21 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/e0a561cf-4947-4a41-ada9-1eb9e329e77f_w1200_r1.778_fpx50_fpy50.png",
           "published": "2026-12-09T19:39:00+00:00"
-        },
-        {
-          "title": "Markus Söder: Weshalb Teile der SPD vom Kanzlertausch träumen",
-          "url": "https://www.spiegel.de/politik/deutschland/markus-soeder-weshalb-teile-der-spd-vom-kanzlertausch-traeumen-a-e277b3fe-04b7-459c-8b37-e20e93253388",
-          "summary": "Nach dem AfD-Dammbruch in Sachsen-Anhalt wächst in der SPD die Wut auf Kanzler Merz. Einige Sozialdemokraten loben dabei auffallend deutlich Markus Söder, Merz' Rivalen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/1f0b7b01-7658-46ab-a7fc-2c40dfef6de2_w1200_r1.778_fpx49_fpy23.jpg",
-          "published": "2026-12-09T19:17:00+00:00"
-        },
-        {
-          "title": "Organspende: Parlament führt automatische Spenderrolle für Erwachsene ein",
-          "url": "https://www.spiegel.de/wissenschaft/mensch/organspende-parlament-fuehrt-automatische-spenderrolle-fuer-erwachsene-ein-a-cee42c53-4da8-402b-bc31-3db67f55c712",
-          "summary": "Das Parlament hat eine grundlegende Änderung der Organspende-Regeln beschlossen. Künftig gelten alle Erwachsenen als Organspender, es sei denn, sie widersprechen ausdrücklich.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b5153b40-801a-4cb5-8264-4dd54d6c523a_w1200_r1.778_fpx30_fpy45.jpg",
-          "published": "2026-12-09T19:12:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+          "summary": "Die AfD hat im Sachsen-Anhalter Landtag keine eigene Mehrheit, und keine andere Partei will mit ihr koalieren. Der neue Regierungschef Siegmund kündigte nach der ersten Kabinettssitzung die Streichung eines Ministeriums an.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/701bfea8-5b1d-46a0-b60f-f8d0e755d104/AAABokDRP7g/AAABnSSvrFg/16x9-big/afd-logo-194.jpg?width=1280",
+          "published": "2026-12-09T21:27:33+00:00"
+        },
         {
           "title": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
           "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html",
@@ -86,21 +95,21 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/02f78990-1bea-4093-a2fd-313396ae55c2/AAABolyKbRI/AAABnSSvrFg/16x9-big/warsh-fed-100.jpg?width=1280",
           "published": "2026-12-09T20:41:45+00:00"
-        },
-        {
-          "title": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-          "summary": "Die AfD hat im Sachsen-Anhalter Landtag keine eigene Mehrheit, und keine andere Partei will mit ihr koalieren. Der neue Regierungschef Siegmund kündigte nach der ersten Kabinettssitzung die Streichung eines Ministeriums an.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/701bfea8-5b1d-46a0-b60f-f8d0e755d104/AAABokDRP7g/AAABnSSvrFg/16x9-big/afd-logo-194.jpg?width=1280",
-          "published": "2026-12-09T20:28:56+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Chinesische Sonde entnimmt erstmals Proben von einem Asteroiden",
+          "url": "https://www.telepolis.de/article/Chinesische-Sonde-entnimmt-erstmals-Proben-von-einem-Asteroiden-11554683.html",
+          "summary": "Die chinesische Sonde Tianwen-2 hat auf dem Asteroiden Kamoʻoalewa Material eingesammelt. China ist damit das dritte Land, dem eine solche Probenentnahme gelingt; die Herkunft des Gesteins ist offen.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/6/8/Tianwen-2_Image_of_Kamo__oalewa_from_300_meters-e6a7afc0c0c9fb9b.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-09T23:00:00+00:00"
+        },
         {
           "title": "Integrationsbarometer: Wer würde Deutschland mit der Waffe verteidigen?",
           "url": "https://www.telepolis.de/article/Integrationsbarometer-Wer-wuerde-Deutschland-mit-der-Waffe-verteidigen-11554879.html",
@@ -118,21 +127,30 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/1/9/shutterstock_2753004233-1b80443f8c83723a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-09T13:00:00+00:00"
-        },
-        {
-          "title": "Pjöngjang gewinnt zwischen Peking und Moskau an Spielraum",
-          "url": "https://www.telepolis.de/article/Pjoengjang-gewinnt-zwischen-Peking-und-Moskau-an-Spielraum-11554397.html",
-          "summary": "Kim Jong Un reist im Panzerzug nach Peking und wird dort mit allen Ehren empfangen. Hinter dem Protokoll steht laut Beitrag ein Machtspiel um Einfluss zwischen Peking und Moskau.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/4/2/4/shutterstock_2550143013-b4a7ac50c922f88b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-09T10:30:00+00:00"
         }
       ]
     },
     {
       "source": "SZ",
       "headlines": [
+        {
+          "title": "Champions League: Am Ende herrscht pure Begeisterung in Dortmund",
+          "url": "https://www.sueddeutsche.de/sport/bvb-inter-champions-league-li.3593825",
+          "summary": "Maximilian Beier erzielte in der Nachspielzeit den Siegtreffer zum 2:1 des BVB gegen Inter Mailand. Dortmund stößt damit unter die besten Teams der Champions League vor und hat gute Chancen aufs Achtelfinale.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/09/0549d4ad-c948-4955-ad28-310657d37791.jpg?q=60&fm=webp&width=1200&rect=0%2C180%2C4000%2C2250",
+          "published": "2026-12-09T22:20:36+00:00"
+        },
+        {
+          "title": "Champions League: Wieder ein Fehler von Al-Dakhil – Stuttgart enttäuscht auch gegen Lille",
+          "url": "https://www.sueddeutsche.de/sport/vfb-stuttgart-lille-champions-league-li.3593833",
+          "summary": "Der VfB Stuttgart verliert 0:1 gegen OSC Lille, die Krise verfestigt sich und das Weiterkommen in der Champions League ist gefährdet. Ein Verteidiger patzt früh im Spiel.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/09/59ca0d10-0b80-4095-952f-b56df5359a40.jpg?q=60&fm=webp&width=1200&rect=0%2C178%2C4000%2C2250",
+          "published": "2026-12-09T22:07:23+00:00"
+        },
         {
           "title": "Bundesregierung: Manuela Schwesig will SPD-Chefin werden",
           "url": "https://www.sueddeutsche.de/politik/manuela-schwesig-spd-vorsitz-friedrich-merz-mecklenburg-vorpommern-bundesregierung-li.3593784",
@@ -141,24 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/09/7a03a895-5175-4e5b-a519-2f7a9d4cd2fa.jpg?q=60&fm=webp&width=1200&rect=0%2C405%2C4000%2C2250",
           "published": "2026-12-09T20:04:39+00:00"
-        },
-        {
-          "title": "Britisches Königshaus: Dianas „Rachekleid“ für 7,2 Millionen Dollar versteigert",
-          "url": "https://www.sueddeutsche.de/panorama/diana-charles-camilla-paris-ehe-london-scheidung-li.3593314",
-          "summary": "Dianas sogenanntes „Rachekleid“ wurde in New York für 7,2 Millionen Dollar versteigert. Damit ist es das teuerste je verkaufte Kleidungsstück.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/09/f2147dfb-8171-4e32-8ba4-4aee3090d469.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-09T19:24:15+00:00"
-        },
-        {
-          "title": "Medizinpolitik: Bundestag beschließt Widerspruchsregelung bei Organspenden",
-          "url": "https://www.sueddeutsche.de/politik/organspende-widerspruchsloesung-bundestag-li.3593794",
-          "summary": "Der Bundestag hat die Widerspruchsregelung bei Organspenden beschlossen, wonach jeder Bürger möglicher Organspender ist, außer er hat ausdrücklich widersprochen. Die Regelung soll ab 2030 gelten.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/09/61fcc1f2-a444-47ef-925a-7cf2a50bda9f.jpg?q=60&fm=webp&width=1200&rect=0%2C116%2C3809%2C2143",
-          "published": "2026-12-09T19:16:05+00:00"
         }
       ]
     }
