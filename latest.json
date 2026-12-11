@@ -1,10 +1,19 @@
 {
-  "generated": "2026-12-11T01:17:31.373778+00:00",
-  "timestamp": "11.12.2026, 02:17:31",
+  "generated": "2026-12-11T05:16:38.544065+00:00",
+  "timestamp": "11.12.2026, 06:16:38",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Liveblog Nahost: EU-Spitze hofft nach Machtwechsel in Israel auf Neuanfang",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-spitze-hofft-nach-machtwechsel-in-israel-auf-neuanfang-faz-200583539.html",
+          "summary": "Nach dem Machtwechsel in Israel hofft die EU-Spitze, vertreten durch von der Leyen, auf Fortschritte für Frieden. Eisenkot hat die Vertrauensabstimmung gewonnen und löst Netanjahu ab, der warnt, Israels Feinde wollten diese neue Regierung.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/6b9a7d90d02b/w5472h2859x0y394o/202612/7584f1f3-3cba-456e-9fbf-470a38eff3ed/gadi-eisenkot-ist-neuer.webp",
+          "published": "2026-12-11T03:22:00+00:00"
+        },
         {
           "title": "Wechsel in Israel: Eisenkot wird nicht alles anders machen als Netanjahu",
           "url": "https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-als-israels-neuer-premier-was-wird-er-wirklich-anders-machen-201762496.html",
@@ -22,15 +31,6 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/90b507674eb2/w6000h3135x0y745o/202612/1814728d-dd50-4cd2-88d1-8ae6a7b6dde9/der-neue-israelische.webp",
           "published": "2026-12-10T20:17:00+00:00"
-        },
-        {
-          "title": "Lage an der Front: Kiew dankt Russlands Militär für die „konsequente Irreführung“ Putins",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-dankt-russlands-militaer-fuer-die-konsequente-irrefuehrung-putins-201763223.html",
-          "summary": "Russland kommt in der Ukraine kaum noch voran, verstärkt dafür aber Angriffe auf die Zivilbevölkerung. Das Militär versorgt Präsident Putin laut Bericht mit geschönten Lagebildern.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/87df4a094e41/w6960h3636x0y599o/202612/dcfcc3c3-0b2e-4d18-8292-fa860f5231bf/selbstbewusste-toene-der.webp",
-          "published": "2026-12-10T17:52:38+00:00"
         }
       ]
     },
@@ -38,13 +38,13 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Marine Le Pen: Pariser Gericht will Berufung gegen Verurteilung im März prüfen",
-          "url": "https://www.spiegel.de/ausland/marine-le-pen-pariser-gericht-will-berufung-gegen-verurteilung-im-maerz-pruefen-a-64c78d19-8109-4f58-a56b-75da363e784f",
-          "summary": "Das Pariser Gericht will Berufung gegen Marine Le Pens Verurteilung voraussichtlich Anfang April prüfen. Eine Urteilsverkündung nach der Präsidentschaftswahl ist ebenfalls möglich.",
+          "title": "News: AfD-Pläne in Sachsen-Anhalt, Nvidia-Chips in China, Wort des Jahres",
+          "url": "https://www.spiegel.de/politik/deutschland/news-afd-plaene-in-sachsen-anhalt-nvidia-chips-in-china-wort-des-jahres-a-c4769c20-f008-47b6-a6d1-544140eb8bc9",
+          "summary": "Die AfD in Sachsen-Anhalt hat ehrgeizige Pläne, die jedoch Grenzen gesetzt sind. Außerdem ist der Einsatz von Nvidia-Chips in China weit verbreiteter als von Jensen Huang eingeräumt, und Gadi Eisenkot wird neuer israelischer Premierminister.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d2f13935-0d70-40b8-aac8-98f1eab74da0_w1200_r1.778_fpx55.31_fpy44.99.jpg",
-          "published": "2026-12-11T00:18:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/be0195d3-55e3-403a-82a3-d12805d54835_w1200_r1.778_fpx61.82_fpy49.99.jpg",
+          "published": "2026-12-11T04:43:00+00:00"
         },
         {
           "title": "Fed-Zinsentscheid: Trump wütet gegen Fed-Chef Warsh nach Zinserhöhung",
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
-          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
-          "summary": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Damit löst er Benjamin Netanjahu als Regierungschef ab.",
+          "title": "AfD-Sachsen Anhalt: Neuer Verdacht von Vetternwirtschaft",
+          "url": "https://www.tagesschau.de/investigativ/ndr-wdr/afd-sachsen-anhalt-vetternwirtschaft-102.html",
+          "summary": "Nach der Affäre in der AfD Sachsen-Anhalt zu Jahresbeginn gibt es neue Vorwürfe der Vetternwirtschaft. Laut Recherchen von WDR und NDR ermitteln Behörden gegen den Europaabgeordneten Arno Bausemer.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/52e3ed6a-5873-4db6-aff5-b22dfaade16e/AAABomGwCTk/AAABnSSvrFg/16x9-big/eisenkot-vertrauensfrage-100.jpg?width=1280",
-          "published": "2026-12-11T00:12:56+00:00"
+          "image": "https://images.tagesschau.de/image/d75d240b-75ec-435f-99cf-5f3d56d55d27/AAABomBihzg/AAABnSSvrFg/16x9-big/bausemer-114.jpg?width=1280",
+          "published": "2026-12-11T05:00:39+00:00"
         },
         {
-          "title": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
-          "summary": "Die Ministerpräsidenten suchten auf ihrer ersten Konferenz mit AfD-Beteiligung den Ausgleich zwischen keiner politischen Zusammenarbeit mit der AfD und einer gemeinsamen Linie aller Länder. Dagmar Pepping berichtet.",
+          "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
+          "summary": "Ukrainische Unternehmen haben wegen Luftangriffen, Zulieferausfällen und zerstörten Transportwegen neue Produktionsstrategien entwickelt. Dazu gehört eine engere Zusammenarbeit untereinander.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/23b8b03c-0386-43e1-a686-ef6065aeab22/AAABomGrAj0/AAABnSSvrFg/16x9-big/siegmund-284.jpg?width=1280",
-          "published": "2026-12-10T20:54:11+00:00"
+          "image": "https://images.tagesschau.de/image/fc8766e8-e88a-474a-ba71-ce7be255990c/AAABomNQm7E/AAABnSSvrFg/16x9-big/arbeiter-ukraine-100.jpg?width=1280",
+          "published": "2026-12-11T04:15:57+00:00"
         },
         {
-          "title": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
-          "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
-          "summary": "Ursula von der Leyen will laut eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen und steht für eine dritte Amtszeit nicht zur Verfügung. Damit wäre 2029 Schluss.",
+          "title": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
+          "summary": "Der Machtwechsel in Israel ist historisch und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/a2d40e90-34c9-4221-a31b-2142743e7bd7/AAABomF5oes/AAABnSSvrFg/16x9-big/von-der-leyen-764.jpg?width=1280",
-          "published": "2026-12-10T20:43:01+00:00"
+          "image": "https://images.tagesschau.de/image/f949efbb-0370-4996-9608-6d934d5d7942/AAABomNQa9o/AAABnSSvrFg/16x9-big/eisenkot-138.jpg?width=1280",
+          "published": "2026-12-11T04:15:44+00:00"
         }
       ]
     },
@@ -134,6 +134,24 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Alice Weidel bei „Markus Lanz“: Umschalten auf Vorwärtsverteidigung",
+          "url": "https://www.sueddeutsche.de/medien/alice-weidel-afd-markus-lanz-talkshow-li.3593690",
+          "summary": "AfD-Chefin Alice Weidel verteidigt bei Markus Lanz ihre Partei und vor allem ihre männlichen Parteikollegen. Die Stelle, an der Lanz sie ins Schlingern bringt, steht im Mittelpunkt.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/11/e230fcba-73d0-4402-9ce3-0ba57207212e.jpg?q=60&fm=webp&width=1200&rect=171%2C0%2C3623%2C2038",
+          "published": "2026-12-11T03:42:45+00:00"
+        },
+        {
+          "title": "Schach-WM: Vom ambitionierten Außenseiter zum König",
+          "url": "https://www.sueddeutsche.de/sport/schach-weltmeister-sindarov-wm-gukesh-genf-li.3594004",
+          "summary": "Javokhir Sindarov, 21 Jahre alt, gewinnt die Schach-WM gegen Gukesh Dommaraju. Der Usbeke dominiert seit einem Jahr und könnte die Ära nach Carlsen prägen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/10/51ab5289-ce45-4608-aa99-2a8d9ee5da12.jpg?q=60&fm=webp&width=1200&rect=638%2C70%2C3195%2C1797",
+          "published": "2026-12-11T01:03:46+00:00"
+        },
+        {
           "title": "Musik: Sänger Don McLean ist tot",
           "url": "https://www.sueddeutsche.de/kultur/don-mclean-american-pie-songwriter-musikbranche-nachruf-li.3594466",
           "summary": "Der US-Sänger und Songwriter Don McLean ist im Alter von 81 Jahren gestorben. Bekannt wurde er vor allem durch seinen Hit „American Pie“ aus den 70er Jahren.",
@@ -141,24 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/10/31581805-1502-40d1-a081-03f635b287ab.jpg?q=60&fm=webp&width=1200&rect=0%2C290%2C4000%2C2250",
           "published": "2026-12-10T22:05:05+00:00"
-        },
-        {
-          "title": "Israel: Eisenkot löst Netanjahu als Premierminister ab",
-          "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-premierminister-regierung-li.3594457",
-          "summary": "Nach Jahren unter Netanjahu bekommt Israel eine neue Regierung unter Eisenkot, was eine politische Zäsur markiert. Die Koalition verfügt jedoch nur über eine Minderheit im Parlament.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/10/4cd66fb4-78f4-4f5f-b66f-6103fc60435c.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
-          "published": "2026-12-10T20:21:02+00:00"
-        },
-        {
-          "title": "Brüssel: Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
-          "url": "https://www.sueddeutsche.de/politik/ursula-von-der-leyen-eu-kommission-bruessel-ende-amtszeit-li.3594453",
-          "summary": "Ursula von der Leyen will 2029 als EU-Kommissionschefin aufhören und nicht ein drittes Mal kandidieren. Ihre derzeitige Amtszeit endet 2029.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/10/7da062c8-02ca-47d5-b8ab-798e59d9768b.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
-          "published": "2026-12-10T20:01:21+00:00"
         }
       ]
     }
