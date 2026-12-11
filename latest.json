@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:16:25.312928+00:00",
-  "timestamp": "10.12.2026, 22:16:25",
+  "generated": "2026-12-11T01:17:31.373778+00:00",
+  "timestamp": "11.12.2026, 02:17:31",
   "news": [
     {
       "source": "FAZ",
@@ -15,15 +15,6 @@
           "published": "2026-12-10T20:39:19+00:00"
         },
         {
-          "title": "Liveblog Nahost: 58 der 120 Knessetabgeordneten stimmen für Eisenkot",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-58-der-120-knessetabgeordneten-stimmen-fuer-eisenkot-faz-200583539.html",
-          "summary": "Eisenkot gewinnt die Vertrauensabstimmung im Parlament mit 58 von 120 Stimmen und löst Netanjahu ab. Netanjahu erklärt, Israels Feinde wollten diese neue Regierung.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/fd49e939018f/w4364h2280x0y314o/202612/7191067f-2a17-4e43-9dfb-d88f957e7749/gadi-eisenkot-stellt-im.webp",
-          "published": "2026-12-10T20:22:28+00:00"
-        },
-        {
           "title": "Abstimmung in Knesset: Eisenkot löst Netanjahu als Ministerpräsident Israels ab",
           "url": "https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-ist-neuer-ministerpraesident-israels-201762554.html",
           "summary": "Eisenkot hat für ein Bündnis gegen Netanjahu viele Kompromisse eingehen müssen. Im Koalitionsvertrag steckt Konfliktpotenzial, und Netanjahu gibt sich kämpferisch.",
@@ -31,12 +22,39 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/90b507674eb2/w6000h3135x0y745o/202612/1814728d-dd50-4cd2-88d1-8ae6a7b6dde9/der-neue-israelische.webp",
           "published": "2026-12-10T20:17:00+00:00"
+        },
+        {
+          "title": "Lage an der Front: Kiew dankt Russlands Militär für die „konsequente Irreführung“ Putins",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-dankt-russlands-militaer-fuer-die-konsequente-irrefuehrung-putins-201763223.html",
+          "summary": "Russland kommt in der Ukraine kaum noch voran, verstärkt dafür aber Angriffe auf die Zivilbevölkerung. Das Militär versorgt Präsident Putin laut Bericht mit geschönten Lagebildern.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/87df4a094e41/w6960h3636x0y599o/202612/dcfcc3c3-0b2e-4d18-8292-fa860f5231bf/selbstbewusste-toene-der.webp",
+          "published": "2026-12-10T17:52:38+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "Marine Le Pen: Pariser Gericht will Berufung gegen Verurteilung im März prüfen",
+          "url": "https://www.spiegel.de/ausland/marine-le-pen-pariser-gericht-will-berufung-gegen-verurteilung-im-maerz-pruefen-a-64c78d19-8109-4f58-a56b-75da363e784f",
+          "summary": "Das Pariser Gericht will Berufung gegen Marine Le Pens Verurteilung voraussichtlich Anfang April prüfen. Eine Urteilsverkündung nach der Präsidentschaftswahl ist ebenfalls möglich.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/d2f13935-0d70-40b8-aac8-98f1eab74da0_w1200_r1.778_fpx55.31_fpy44.99.jpg",
+          "published": "2026-12-11T00:18:00+00:00"
+        },
+        {
+          "title": "Fed-Zinsentscheid: Trump wütet gegen Fed-Chef Warsh nach Zinserhöhung",
+          "url": "https://www.spiegel.de/wirtschaft/fed-zinsentscheid-trump-wuetet-gegen-fed-chef-warsh-nach-zinserhoehung-a-c35bfcf2-8848-4040-af94-bdd2305407ba",
+          "summary": "Die US-Notenbank Fed hat die Zinsen erhöht, und Trump reagiert wütend auf Fed-Chef Kevin Warsh. Warsh war von Trump persönlich für die Leitung der Notenbank ausgewählt worden.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/4b3485fa-0c86-4963-87e6-1066731c040c_w1200_r1.778_fpx48.67_fpy44.98.jpg",
+          "published": "2026-12-10T23:31:00+00:00"
+        },
         {
           "title": "Friedrich Merz: Erstes Treffen mit Siegmund wird zur Belastungsprobe",
           "url": "https://www.spiegel.de/politik/friedrich-merz-erstes-treffen-mit-siegmund-wird-zur-belastungsprobe-a-85bcd5c4-f7ec-4d39-9608-18ae7c12adce",
@@ -45,30 +63,21 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/3c7db3fb-3a4c-4510-9b23-a9b46550c11f_w1200_r1.778_fpx48_fpy50.jpg",
           "published": "2026-12-10T21:01:00+00:00"
-        },
-        {
-          "title": "Ursula von der Leyen: Keine dritte Amtszeit als EU-Kommissionspräsidentin",
-          "url": "https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3",
-          "summary": "EU-Kommissionspräsidentin Ursula von der Leyen plant, 2029 nach zehn Jahren abzutreten und keine dritte Amtszeit anzustreben. Sie will mehr Zeit mit ihrer Familie verbringen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/68a39bcd-1b6c-423c-a93e-c6a2fafa412d_w1200_r1.778_fpx48_fpy64.jpg",
-          "published": "2026-12-10T20:37:00+00:00"
-        },
-        {
-          "title": "Israel: Eisenkot wird nach Knesset-Abstimmung neuer Ministerpräsident",
-          "url": "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384",
-          "summary": "Gadi Eisenkot erhält in der Knesset-Vertrauensabstimmung die Unterstützung des Parlaments und wird neuer Ministerpräsident. Damit endet die Ära Netanjahu.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/fdb5a5ba-1e55-4ae5-8614-d43762aaf13d_w1200_r1.778_fpx45.98_fpy44.96.jpg",
-          "published": "2026-12-10T20:16:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
+          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
+          "summary": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Damit löst er Benjamin Netanjahu als Regierungschef ab.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/52e3ed6a-5873-4db6-aff5-b22dfaade16e/AAABomGwCTk/AAABnSSvrFg/16x9-big/eisenkot-vertrauensfrage-100.jpg?width=1280",
+          "published": "2026-12-11T00:12:56+00:00"
+        },
         {
           "title": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat",
           "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
@@ -86,21 +95,21 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/a2d40e90-34c9-4221-a31b-2142743e7bd7/AAABomF5oes/AAABnSSvrFg/16x9-big/von-der-leyen-764.jpg?width=1280",
           "published": "2026-12-10T20:43:01+00:00"
-        },
-        {
-          "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
-          "summary": "Lars Klingbeil erwägt laut ARD-Hauptstadtstudio einen Rückzug vom SPD-Parteivorsitz. Als möglichen Nachfolger hat er Bremens Bürgermeister Bovenschulte angesprochen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/f4867a80-1d32-49b9-8246-6a99dccb7a9f/AAABomE9dZs/AAABnSSvrFg/16x9-big/klingbeil-486.jpg?width=1280",
-          "published": "2026-12-10T19:37:24+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "„Echtes Sicherheitsproblem“: Passdaten von Spitzenpolitikern geleaked",
+          "url": "https://www.telepolis.de/article/Echtes-Sicherheitsproblem-Passdaten-von-Spitzenpolitikern-geleaked-11555648.html",
+          "summary": "Sicherheitslücken in Visasystemen mehrerer Länder haben Daten von Millionen Reisenden offengelegt. Betroffen sind unter anderem Bundespräsident Steinmeier und Außenminister Wadephul.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/5/9/shutterstock_2637053657-fbac45270f376739.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-10T23:00:00+00:00"
+        },
         {
           "title": "Sachsen-Anhalt: Der MDR kommt unter Druck",
           "url": "https://www.telepolis.de/article/Sachsen-Anhalt-Der-MDR-kommt-unter-Druck-11556204.html",
@@ -118,21 +127,21 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/7/9/afdwaage2-e60e35bfe76a9728.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-10T13:00:00+00:00"
-        },
-        {
-          "title": "Seekrieg: Wenn jeder Frachter verdächtig wird",
-          "url": "https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html",
-          "summary": "China erprobt Schiffe mit Waffencontainern, und vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Das Mutterschiff der Seedrohnen bleibt unbekannt.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/1/8/Master_Lange-2dece5b22366e27e.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-10T12:14:00+00:00"
         }
       ]
     },
     {
       "source": "SZ",
       "headlines": [
+        {
+          "title": "Musik: Sänger Don McLean ist tot",
+          "url": "https://www.sueddeutsche.de/kultur/don-mclean-american-pie-songwriter-musikbranche-nachruf-li.3594466",
+          "summary": "Der US-Sänger und Songwriter Don McLean ist im Alter von 81 Jahren gestorben. Bekannt wurde er vor allem durch seinen Hit „American Pie“ aus den 70er Jahren.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/10/31581805-1502-40d1-a081-03f635b287ab.jpg?q=60&fm=webp&width=1200&rect=0%2C290%2C4000%2C2250",
+          "published": "2026-12-10T22:05:05+00:00"
+        },
         {
           "title": "Israel: Eisenkot löst Netanjahu als Premierminister ab",
           "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-premierminister-regierung-li.3594457",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/10/7da062c8-02ca-47d5-b8ab-798e59d9768b.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
           "published": "2026-12-10T20:01:21+00:00"
-        },
-        {
-          "title": "Merz über Treffen mit Siegmund: „Zwischendurch habe ich nicht daran denken müssen, dass der da sitzt“",
-          "url": "https://www.sueddeutsche.de/politik/merz-siegmund-ministerpraesidentenkonferenz-afd-kanzleramt-li.3594208",
-          "summary": "Merz berichtet, er habe während des Treffens zwischendurch nicht daran denken müssen, dass der rechtsextreme Ministerpräsident Siegmund im Kanzleramt sitzt. Laut Merz gab es einen Disput über die Ukraine.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/10/747c31b7-534a-4291-bd33-432bb02bfd0b.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-10T19:12:50+00:00"
         }
       ]
     }
