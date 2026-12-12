@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T21:17:27.093711+00:00",
-  "timestamp": "11.12.2026, 22:17:27",
+  "generated": "2026-12-12T01:17:04.168627+00:00",
+  "timestamp": "12.12.2026, 02:17:04",
   "news": [
     {
       "source": "FAZ",
@@ -38,6 +38,15 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "USA: Bundesstaat Maryland verhängt Notstand nach Cyberangriffen",
+          "url": "https://www.spiegel.de/ausland/usa-bundesstaat-maryland-verhaengt-notstand-nach-cyberangriffen-a-cac917a4-09c6-4d8a-899d-a855fd05c048",
+          "summary": "Es ist das erste Mal, dass ein US-Bundesstaat wegen Attacken auf Computersysteme den Notstand ausruft: Maryland hat dies nach Angriffen auf die Arbeitslosenversicherung getan. Helfen soll nun die Nationalgarde.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/e043b589-b166-405a-a3f3-909bf017c3a3_w1200_r1.778_fpx36_fpy40.jpg",
+          "published": "2026-12-11T21:15:00+00:00"
+        },
+        {
           "title": "Frankfurt (Oder) und Słubice: Die letzte Fahrt der Linie 983 nach Słubice",
           "url": "https://www.spiegel.de/mobilitaet/bus-bahn/frankfurt-oder-und-slubice-die-letzte-fahrt-der-linie-983-nach-slubice-a-bbf56dfc-ccdf-4f3b-84c5-ca0c1483154a",
           "summary": "Die Buslinie war Symbol für ein offenes Europa: Sie verband Frankfurt an der Oder und das polnische Słubice. Was die gekappte Verbindung über das Verhältnis zu unseren Nachbarn sagt.",
@@ -45,15 +54,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/fd12779d-199e-4667-bd3a-d7d64f08f90e_w1200_r1.778_fpx65_fpy61.jpg",
           "published": "2026-12-11T19:43:00+00:00"
-        },
-        {
-          "title": "Umgang mit Krisen: Warum zwei Nobelpreisträgerinnen nicht auf Hoffnung warten",
-          "url": "https://www.spiegel.de/psychologie/umgang-mit-krisen-warum-zwei-nobelpreistraegerinnen-nicht-auf-hoffnung-warten-a-004d810a-751e-41da-b669-449e082b984b",
-          "summary": "Krieg, Rechtsruck, Wirtschaftsflaute, KI: Viele Menschen fühlen sich ohnmächtig. Zwei Trägerinnen des Alternativen Nobelpreises erzählen, wie sie trotzdem handeln und warum sie nicht auf Hoffnung warten.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d8990822-cff9-46c8-adc2-94956ecc9ab7_w1200_r1.778_fpx52_fpy37.jpg",
-          "published": "2026-12-11T18:36:00+00:00"
         },
         {
           "title": "Zentralrat der Juden: Präsident Schuster kritisiert antisemitische Äußerungen der AfD",
@@ -72,11 +72,11 @@
         {
           "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
           "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-          "summary": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
+          "summary": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/9529bd48-dd16-4734-a442-58358ce3336a/AAABohL7BTM/AAABnSSvrFg/16x9-big/donald-trump-1018.jpg?width=1280",
-          "published": "2026-12-11T20:28:51+00:00"
+          "published": "2026-12-11T21:31:20+00:00"
         },
         {
           "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
@@ -134,6 +134,15 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Krieg in der Ukraine: Feuerpausen über Feiertage: Moskau und Kiew zeigen sich offen für Trumps Vorschlag",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-trump-putin-feuerpause-waffenruhe-weihnachten-kiew-li.3585810",
+          "summary": "Nach einem Gespräch mit dem russischen Präsidenten nennt Trump zwei Zeitfenster: Die Kämpfe sollen vom 31. Dezember bis 2. Januar ruhen und noch einmal vom 6. bis 8. Januar. Moskau und Kiew signalisieren Bereitschaft dazu, Details aber bleiben offen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/11/de251282-3529-4937-8885-d8d09aa4751d.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-11T21:44:00+00:00"
+        },
+        {
           "title": "Sachsen-Anhalt: Siegmund trifft auf den Regierungsalltag",
           "url": "https://www.sueddeutsche.de/politik/ulrich-siegmund-sachsen-anhalt-afd-haushaltssperre-ministerpraesident-li.3594698",
           "summary": "Nach seiner Begegnung mit den Ministerpräsidenten und dem Kanzler ist der AfD-Politiker zurück in Magdeburg. Dort muss er sparen, Wahlversprechen verschieben – und seine Regierungsmannschaft umbauen.\nDer AfD-Ministerpräsident ist zurück in Magdeburg.",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/11/7e8dfc58-058f-465e-9714-a4e207a923d9.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
           "published": "2026-12-11T19:03:46+00:00"
-        },
-        {
-          "title": "Schach-WM: „Der Herausforderer fand den einzigen Zug, mit dem er im Spiel bleibt“",
-          "url": "https://www.sueddeutsche.de/sport/schach-wm-sindarov-weltmeister-analyse-li.3594801",
-          "summary": "In der 13. WM-Partie muss Javokhir Sindarov „buchstäblich um sein Leben kämpfen“ – doch in den entscheidenden Momenten agiert er weltmeisterlich präzise. Wie der Usbeke seinen Triumph perfekt machte.\nIn der 13. Partie steht der Usbeke am Abgrund.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/11/0949982b-3981-45ff-b8ea-1c86e85ae72a.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C3840%2C2160",
-          "published": "2026-12-11T18:54:15+00:00"
         }
       ]
     }
