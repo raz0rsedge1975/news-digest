@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T01:17:04.168627+00:00",
-  "timestamp": "12.12.2026, 02:17:04",
+  "generated": "2026-12-12T05:17:04.184042+00:00",
+  "timestamp": "12.12.2026, 06:17:04",
   "news": [
     {
       "source": "FAZ",
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
-          "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-          "summary": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
+          "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+          "summary": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/9529bd48-dd16-4734-a442-58358ce3336a/AAABohL7BTM/AAABnSSvrFg/16x9-big/donald-trump-1018.jpg?width=1280",
-          "published": "2026-12-11T21:31:20+00:00"
+          "image": "https://images.tagesschau.de/image/049c8073-fb53-4367-a121-052ecbb8b4cd/AAABomhW7xM/AAABnSSvrFg/16x9-big/wizzair-ryanair-100.jpg?width=1280",
+          "published": "2026-12-12T04:00:25+00:00"
         },
         {
-          "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
-          "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
-          "summary": "Dürren, Brände, Preissteigerungen: Schon jetzt sind die El-Niño-Folgen verheerend. Dabei hat das Wetterphänomen seinen Höhepunkt noch gar nicht erreicht. Womit rechnen Forscher in den kommenden Monaten? Von J. Schreiber.",
+          "title": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+          "summary": "Der von Republikanern geführte US-Senat verhinderte einen drohenden Stillstand der Regierungsgeschäfte. In letzter Sekunde wurde ein Haushaltsgesetz verabschiedet. US-Präsident Trump signalisierte, es rasch zu unterzeichnen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/50b9a2a5-73f9-4733-a245-3044115635ec/AAABomXUKuc/AAABnSSvrFg/16x9-big/el-nino-kenia-100.jpg?width=1280",
-          "published": "2026-12-11T19:02:27+00:00"
+          "image": "https://images.tagesschau.de/image/31003ffb-6013-465f-a106-5ba8bf0b239b/AAABomgPMVA/AAABnSSvrFg/16x9-big/us-kapitol-168.jpg?width=1280",
+          "published": "2026-12-12T03:46:39+00:00"
         },
         {
-          "title": "\"Freedom Day\": Initiative kauft deutschlandweit Schwarzfahrer frei",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/schwarzfahren-haftstrafe-100.html",
-          "summary": "Die Initiative \"Freiheitsfonds\" hat die Geldstrafen von bundesweit etwa 100 Menschen bezahlt, die wegen Schwarzfahrens in Haft sitzen. Jedes Jahr landen deshalb etwa 9.000 Menschen im Gefängnis. Von Steven Hartig.",
+          "title": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
+          "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
+          "summary": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/ec7be8dc-37d5-4678-b748-750ac6bce20b/AAABomXp7hk/AAABnSSvrFg/16x9-big/fahrschein-kontrolle-100.jpg?width=1280",
-          "published": "2026-12-11T18:55:34+00:00"
+          "image": "https://images.tagesschau.de/image/44d887bd-f492-4f55-b89a-910e9d4d9785/AAABomdmvLg/AAABnSSvrFg/16x9-big/milwaukee-118.jpg?width=1280",
+          "published": "2026-12-12T02:24:01+00:00"
         }
       ]
     },
