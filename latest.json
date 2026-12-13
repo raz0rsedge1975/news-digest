@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:17:12.319224+00:00",
-  "timestamp": "12.12.2026, 22:17:12",
+  "generated": "2026-12-13T01:15:58.707879+00:00",
+  "timestamp": "13.12.2026, 02:15:58",
   "news": [
     {
       "source": "FAZ",
@@ -10,7 +10,7 @@
           "url": "https://www.faz.net/aktuell/politik/ausland/sarcelles-wie-eine-juedische-gemeinde-in-frankreich-um-ihre-zukunft-fuerchtet-201270513.html",
           "summary": "Früher lebten Juden, Muslime und Christen einträchtig in der kleinen Stadt nördlich von Paris zusammen. Das ist lange vorbei. Juden haben dort zunehmend Angst.",
           "source": "FAZ",
-          "paywall": false,
+          "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/b1a8d5e84e61/w5500h2873x0y398o/202606/43601.0.2173050010/zusammenleben-steht-an-der.webp",
           "published": "2026-12-12T20:57:04+00:00"
         },
@@ -38,13 +38,22 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Trumps G20-Einladungsliste sorgt für Ärger – Abendessen mit Xi geplant",
-          "url": "https://www.spiegel.de/ausland/trumps-g20-einladungsliste-sorgt-fuer-aerger-abendessen-mit-xi-geplant-a-86d32a22-204b-403a-a3e1-c0f627bfd5ce",
-          "summary": "Putin darf kommen, Selenskyj nicht: Vor dem G20-Gipfel in Miami stößt Trumps Gästepolitik auf Kritik. Eine Sonderbehandlung wird Chinas Machthaber Xi zuteil.",
+          "title": "US-Vizepräsident Vance ruft in Rede »Ende des Globalismus« aus – und warnt vor einer Revolution",
+          "url": "https://www.spiegel.de/ausland/us-vizepraesident-vance-ruft-in-rede-ende-des-globalismus-aus-und-warnt-vor-einer-revolution-a-a904b05b-6d95-41b7-84a3-1064e79f4fce",
+          "summary": "In einer Rede vor Konzernchefs setzt US-Vize JD Vance seine Hinwendung zum Populismus fort: Er fordert, die Produktion in den USA zu halten und Arbeiter am Profit durch KI zu beteiligen – sonst drohe eine Revolution.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/e27bfcd5-d38f-4e20-ae89-3d8f6f894f27_w1200_r1.778_fpx57.97_fpy44.99.jpg",
-          "published": "2026-12-12T19:17:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/f273febb-16f4-441d-a10e-7cb605416b0a_w1200_r1.778_fpx72_fpy50.jpg",
+          "published": "2026-12-12T22:55:00+00:00"
+        },
+        {
+          "title": "Serbien: Präsident Aleksandar Čupić warnt vor Spekulationen über die Ursache von Explosion in Munitionsfabrik",
+          "url": "https://www.spiegel.de/ausland/serbien-praesident-aleksandar-cupic-warnt-vor-spekulationen-ueber-die-ursache-von-explosion-in-munitionsfabrik-a-cd2324f1-99aa-45ea-b211-b2d1c5724b6b",
+          "summary": "Die Katastrophe von Barič fällt in eine politisch fragile Zeit: Das Land wird von der Übergangsregierung von Ex-Präsident Vučić geführt, er sprach von möglicher Sabotage. Nun meldet sich Präsident Aleksandar Čupić zu Wort.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/3d53d2e3-571e-409d-8a40-5413f4a550bf_w1200_r1.778_fpx52_fpy55.jpg",
+          "published": "2026-12-12T21:41:00+00:00"
         },
         {
           "title": "SPD: Spitze des NRW-Landesverbands will Hubertus Heil als Parteichef verhindern",
@@ -54,21 +63,30 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/4c8ca374-8018-4765-be58-df3ffa99de1f_w1200_r1.778_fpx57_fpy46.jpg",
           "published": "2026-12-12T18:09:00+00:00"
-        },
-        {
-          "title": "Serbien: Erst eine fatale Kettenreaktion, dann die Apokalypse",
-          "url": "https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92",
-          "summary": "Noch vor zwei Monaten kündigte Serbiens Regierung an, die Rüstungsfabrik »Erster Funke« auszubauen. Jetzt ist sie explodiert. Manche fragen sich nun: Zufall?",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/438f6524-45fc-4bd9-a7aa-e06302d59816_w1200_r1.778_fpx51.34_fpy55.jpg",
-          "published": "2026-12-12T17:16:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+          "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+          "summary": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/d6a56fd0-5d2e-430e-8161-07f5831d1743/AAABomzesks/AAABnSSvrFg/16x9-big/proteste-israel-184.jpg?width=1280",
+          "published": "2026-12-13T00:47:44+00:00"
+        },
+        {
+          "title": "Debatte über neue SPD-Führung: Heil, Jung oder Lauterbach als Co von Schwesig?",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
+          "summary": "Die Sozialdemokraten suchen neue Parteichefs. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wurde bereits nominiert. Doch wer soll mit ihr antreten: Heil, Jung oder Lauterbach? Die Namensliste wird länger.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/19e41e41-52bd-4be8-a1bd-d8e83de49835/AAABomxHzXw/AAABnSSvrFg/16x9-big/schwesig-468.jpg?width=1280",
+          "published": "2026-12-12T22:44:44+00:00"
+        },
         {
           "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
           "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
@@ -77,24 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/51d41dc4-712f-44fb-89a9-75160b3a4c3d/AAABomrI8Gg/AAABnSSvrFg/16x9-big/demonstration-hamburg-110.jpg?width=1280",
           "published": "2026-12-12T20:35:34+00:00"
-        },
-        {
-          "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
-          "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
-          "summary": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/178916ab-db8a-4ba4-ac9d-a4a65a052c0f/AAABomt7b_A/AAABnSSvrFg/16x9-big/puigdemont-390.jpg?width=1280",
-          "published": "2026-12-12T18:36:06+00:00"
-        },
-        {
-          "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
-          "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
-          "summary": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/4a55202a-6bc9-4b40-b307-b206371b2818/AAABomq5QuI/AAABnSSvrFg/16x9-big/bart-de-wever-106.jpg?width=1280",
-          "published": "2026-12-12T15:33:55+00:00"
         }
       ]
     },
