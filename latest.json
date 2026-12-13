@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-13T17:15:50.214580+00:00",
-  "timestamp": "13.12.2026, 18:15:50",
+  "generated": "2026-12-13T21:16:46.982108+00:00",
+  "timestamp": "13.12.2026, 22:16:46",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Gefallene der Gen Z: Putin, der gerührte Kriegsherr",
-          "url": "https://www.faz.net/aktuell/politik/ausland/putin-der-geruehrte-kriegsherr-201766567.html",
-          "summary": "Russlands Herrscher nennt den Krieg eine „Tragödie“. Doch zeigt seine jüngste Jahresendshow, warum er ihn für sinnvoll hält – auch jenseits konkreter Ziele.\nRusslands Herrscher nennt den Krieg eine „Tragödie“.",
+          "title": "Sachsen-Anhalt: Kommt Elon Musk nach Magdeburg?",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ulrich-siegmund-wirbt-um-elon-musk-als-investor-fuer-sachsen-anhalt-201771646.html",
+          "summary": "Ulrich Siegmund trifft sich mit dem schwäbischen Milchmilliardär Theo Müller in Magdeburg. Bekommt der AfD-Ministerpräsident von Sachsen-Anhalt demnächst Besuch von Elon Musk in der Staatskanzlei?",
           "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/361b78c69403/w6231h3255x292y125o/202612/9cd22213-acae-4e37-8f05-535b8f7d0f04/putin-mit-veteranen-soldaten.webp",
-          "published": "2026-12-13T16:35:46+00:00"
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/10ae05d61a2a/w4000h2090x0y286o/202612/f70297ca-998b-42b6-86d6-41e7ec641dc5/ministerpraesident-mit.webp",
+          "published": "2026-12-13T19:50:45+00:00"
         },
         {
-          "title": "Sergej Lawrow: Privat mochte er das amerikanische Leben",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/sergej-lawrow-er-sagt-was-putin-hoeren-will-201751825.html",
-          "summary": "Seit mehr als 22 Jahren ist Sergej Lawrow Russlands Außenminister. Immer rechtfertigt er das, was Putin gerade tut oder will. Auch wenn er es manchmal erraten muss.",
+          "title": "Explosion in Rüstungsfabrik: Ein Desaster – auch für die Ukraine",
+          "url": "https://www.faz.net/aktuell/politik/ausland/nach-bari-was-steht-es-um-serbiens-verhaeltnis-zu-russland-201771331.html",
+          "summary": "Serbische Munition gelangt seit Jahren nach Kiew. Russland hat Belgrad deswegen schon gedroht. Derzeit schließt man zumindest nicht aus, dass die Explosion der Sprengstofffabrik ein Anschlag war.",
           "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/34d846815f19/w6144h3210x0y123o/202610/ca0f96e3-9f0a-4e8f-b8e4-1722b6aca81c/lawrow-im-oktober-in-moskau.webp",
-          "published": "2026-12-13T16:32:57+00:00"
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/adcc9d9c304a/w3399h1775x0y245o/202612/9ccc93fe-87ed-4246-acc2-a5d96a89ee4d/nach-der-explosion.webp",
+          "published": "2026-12-13T18:27:20+00:00"
         },
         {
           "title": "F.A.Z.-Serie Schneller schlau: Jetzt schnappt die Boomer-Falle zu",
@@ -38,37 +38,46 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Die Show muss möglichst schnell weitergehen",
-          "url": "https://www.spiegel.de/ausland/die-show-muss-moeglichst-schnell-weitergehen-a-c8d6c940-bbc5-4243-9606-ffd9e5e9065b",
-          "summary": "Gute eine Woche nach einem verheerenden Drohnenschlag nimmt das Opernhaus von Kyjiw den Betrieb wieder auf. Das verrät viel über die Geisteshaltung der angegriffenen Stadt.\nGut eine Woche nach einem verheerenden Drohnenschlag nimmt das Opernhaus von Kyjiw den Betrieb wieder auf.",
+          "title": "Israel und Palästina: Jair Lapid hält Zweistaatenlösung für nicht umsetzbar",
+          "url": "https://www.spiegel.de/ausland/israel-und-palaestina-jair-lapid-haelt-zweistaatenloesung-fuer-nicht-umsetzbar-a-dcaee090-67b5-4d2f-b947-52a1b320fb96",
+          "summary": "Eine Zweistaatenlösung hält Jair Lapid vorerst für nicht umsetzbar. Zugleich verspricht er, gegen gewalttätige israelische Siedler vorzugehen. Regierungschef Gadi Eisenkot soll noch im Dezember Donald Trump treffen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a79910b6-541c-4ba1-93a1-24e1903d2273_w1200_r1.778_fpx37.5_fpy50.jpg",
-          "published": "2026-12-13T17:03:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/31ad3ae3-91de-4e0f-b191-532275b81373_w1200_r1.778_fpx48_fpy54.jpg",
+          "published": "2026-12-13T20:41:00+00:00"
         },
         {
-          "title": "KI-Quiz: Wie lustig ist eine auf Harald Schmidt trainierte Künstliche Intelligenz?",
-          "url": "https://www.spiegel.de/wirtschaft/ki-quiz-wie-lustig-ist-eine-auf-harald-schmidt-trainierte-kuenstliche-intelligenz-a-5c00ae6f-f7bc-4a27-8d19-19534c5c2e10",
-          "summary": "Kann eine Maschine witzig sein? Der SPIEGEL hat Harald Schmidt als KI-Bot nachgebaut und gegen den echten antreten lassen.",
+          "title": "ChatGPT, Claude und Co.: Bin ich ein schlechter Mensch, weil ich KI-Chatbots nutze?",
+          "url": "https://www.spiegel.de/netzwelt/web/chatgpt-claude-und-co-bin-ich-ein-schlechter-mensch-weil-ich-ki-chatbots-nutze-a-6074644f-a8fb-4416-9110-a794b090f2c7",
+          "summary": "Zusammengeklautes Trainingsmaterial, der Energieverbrauch, Sorgen vor einem Ende des Selbstdenkens oder gar der Menschheit: Gegen KI-Chatbots wird vieles ins Feld geführt. Ist es verwerflich, sie zu benutzen?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/2867bf91-409c-49fc-9923-13438f67dfb0_w1200_r1.778_fpx49_fpy48.jpg",
-          "published": "2026-12-13T16:54:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/48c92389-eb68-4d53-8762-55728723bc9d_w1200_r1.778_fpx68.69_fpy55.jpg",
+          "published": "2026-12-13T19:33:00+00:00"
         },
         {
-          "title": "Nazi-Bunker in Berlin: Denkmalschützer protestieren gegen Abriss",
-          "url": "https://www.spiegel.de/geschichte/nazi-bunker-in-berlin-denkmalschuetzer-protestieren-gegen-abriss-a-f892f30b-63d9-48ad-9fc1-01fd15018101",
-          "summary": "Der Bunker von Hitlers Neuer Reichskanzlei ist teilweise erhalten. Nun soll er dem Bauprojekt eines Investors und einer Tiefgarage weichen. Denkmalschützer sind entsetzt.",
+          "title": "Lee Majors: Er war der Colt für alle Fälle – US-Schauspieler mit 87 Jahren gestorben",
+          "url": "https://www.spiegel.de/kultur/tv/lee-majors-er-war-der-colt-fuer-alle-faelle-us-schauspieler-mit-87-jahren-gestorben-a-bb5050fa-9c28-46af-99a7-6cef89ef684f",
+          "summary": "Er spielte über Jahre den Stuntman Colt Seavers und den »Sechs-Millionen-Dollar-Mann«: Lee Majors arbeitete solide und verlässlich fürs TV, doch der Sprung auf die Leinwand blieb aus. Sein treuester Partner: die linke Augenbraue.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/3ca7bc40-f747-46d2-8728-925575591522_w1200_r1.778_fpx35_fpy33.jpg",
-          "published": "2026-12-13T16:33:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/873971a2-e51d-4f63-a4b8-ebaad231a3e6_w1200_r1.778_fpx62.64_fpy44.99.jpg",
+          "published": "2026-12-13T18:25:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
+          "summary": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/1b766d1a-b8dd-453b-b118-fcdfa80bb739/AAABonC5Qmk/AAABnSSvrFg/16x9-big/baric-serbien-sprengstofffabrik-100.jpg?width=1280",
+          "published": "2026-12-13T18:45:19+00:00"
+        },
         {
           "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
           "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html",
@@ -86,15 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/f7eb477b-d259-41db-a9c5-0ef8a280dfa7/AAABonAnW4M/AAABnSSvrFg/16x9-big/lee-majors-106.jpg?width=1280",
           "published": "2026-12-13T15:50:26+00:00"
-        },
-        {
-          "title": "Papst will sieben neue Kardinäle ernennen",
-          "url": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
-          "summary": "Seit seiner Wahl hat Papst Leo XIV. noch keine neuen Kardinäle ernannt. Nun kündigt er seine erste Personalentscheidung an. Deutsche sind nicht unter den Auserwählten.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/1f936feb-3ca4-4522-b8f3-a0d571443fe4/AAABom-KQHg/AAABnSSvrFg/16x9-big/papst-leo-238.jpg?width=1280",
-          "published": "2026-12-13T15:14:51+00:00"
         }
       ]
     },
@@ -134,6 +134,24 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Bundespolitik: SPD-Arbeitnehmerflügel will Heil als Co-Parteichef",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-spd-vorsitz-heil-schwesig-li.3587609",
+          "summary": "Der Bundesvorstand der SPD-Arbeitsgemeinschaft für Arbeit nominiert Heil einstimmig zum Co-Vorsitzenden neben Schwesig. In der NRW-SPD gibt es scharfe Kritik am Verhalten von Landeschef Achim Post.\nDer Bundesvorstand der SPD-Arbeitsgemeinschaft für Arbeit nominiert Heil …",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/13/62563d88-0f9a-4d31-ac9f-321ded4814b1.jpg?q=60&fm=webp&width=1200&rect=0%2C284%2C4000%2C2250",
+          "published": "2026-12-13T20:48:00+00:00"
+        },
+        {
+          "title": "Anti-Fashion: Kann man Rebellion bei H&M kaufen, Frau Weis?",
+          "url": "https://www.sueddeutsche.de/leben/anti-fashion-fast-fashion-grunge-punk-militaermode-interview-li.3566562",
+          "summary": "Warum wirkt Protest in der Mode immer ästhetisch und verkauft sich auch noch glänzend? Dieser Frage geht die Wissenschaftlerin Diana Weis nach.\nModewissenschaftlerin Diana Weis erklärt, warum Grunge und Punk heute bei Fast-Fashion-Ketten landen – und was das mit echter Rebellion …",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/08/81fa3b51-4b3f-4dae-a138-d182bcd92566.jpg?q=60&fm=webp&width=1200&rect=0%2C917%2C3200%2C1800",
+          "published": "2026-12-13T19:25:34+00:00"
+        },
+        {
           "title": "Haben & Sein: Geschenke 2026: Darüber freut sich die ganze Familie",
           "url": "https://www.sueddeutsche.de/leben/geschenke-weihnachten-familie-kinder-2026-li.3590236",
           "summary": "Noch gute Gaben für die Kinder gesucht? Für die Eltern? Oder gar ein Gemeinschaftsgeschenk? Hier kommen zehn Inspirationen, von denen alle etwas haben.\nVon bunten Gläsern über Sofortbildkameras bis zum smarten Vogelhäuschen – zehn Geschenkideen für Kinder, Eltern und Großeltern.",
@@ -141,24 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/10/ec66e2ba-1698-4799-ba0c-516b456ea91d.jpg?q=60&fm=webp&width=1200&rect=144%2C70%2C3600%2C2025",
           "published": "2026-12-13T16:12:48+00:00"
-        },
-        {
-          "title": "3:3 zwischen ManCity und Chelsea: Die Party ist vorüber",
-          "url": "https://www.sueddeutsche.de/sport/premier-league-manchester-city-mancity-finanzskandal-li.3595376",
-          "summary": "Die City-Krise vertieft sich: Der Klub, dem die Premier League Milliarden-Manipulation vorwirft, hat nur eins der letzten acht Pflichtspiele gewonnen.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/13/5bb63d04-6113-44d0-99a3-67912f11b240.jpg?q=60&fm=webp&width=1200&rect=139%2C610%2C3610%2C2031",
-          "published": "2026-12-13T14:07:34+00:00"
-        },
-        {
-          "title": "EU und Russland: Das Sanktionspaket, in dem es um Deutschlands Olympia-Bewerbung geht",
-          "url": "https://www.sueddeutsche.de/sport/eu-sanktionen-russland-deutschland-olympia-bewerbung-li.3595409",
-          "summary": "Startverbot für russische Teams? Einreisebann für russische Athleten? Manche EU-Staaten wollen die Sanktionen verschärfen. Doch im Sport gehört ausgerechnet die deutsche Regierung zu den Bremsern.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2023/03/28/7ca2f3a1-6bf4-4e77-9115-72289e0e9de0.jpeg?q=60&fm=webp&width=1200&rect=83%2C0%2C1600%2C900",
-          "published": "2026-12-13T14:03:28+00:00"
         }
       ]
     }
