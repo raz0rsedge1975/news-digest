@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-15T09:16:32.307764+00:00",
-  "timestamp": "15.12.2026, 10:16:32",
+  "generated": "2026-12-15T13:19:31.608619+00:00",
+  "timestamp": "15.12.2026, 14:19:31",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Deutsche Aktien: Der Dax ist nicht das, was er mal war",
-          "url": "https://www.faz.net/aktuell/finanzen/dax-im-wandel-autoaktien-von-vw-bmw-und-mercedes-auf-dem-rueckzug-accg-201758644.html",
-          "summary": "Autohersteller und Chemiekonzerne prägten einst das deutsche Aktienbarometer. Davon ist nicht mehr viel übrig. Was die Gründe dafür sind und warum Anleger dem Dax trotzdem nicht abschwören sollten.",
+          "title": "Parteivorsitz: Was die NRW-SPD gegen Hubertus Heil hat",
+          "url": "https://www.faz.net/aktuell/politik/inland/spd-nrw-genossen-gelten-als-gegner-von-hubertus-heil-accg-201777610.html",
+          "summary": "Außer Manuela Schwesig gibt es bisher nur einen erklärten Bewerber für den SPD-Vorsitz. Doch im größten SPD-Landesverband heißt es: „Mr. Bürgergeld“ sei ein „Mann von gestern“.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/157ab030fd60/w5801h3031x0y418o/202504/43601.0.952613126/ein-haendler-vor-seinen.webp",
-          "published": "2026-12-15T07:22:43+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/d12ab5d94df4/w4923h2572x0y295o/202611/c2dbc6a0-e6b9-42ad-b37b-f082d5932407/aermel-hochkrempeln-reicht-das.webp",
+          "published": "2026-12-15T13:07:12+00:00"
         },
         {
-          "title": "Deutschland Liveblog: Erste Regierungserklärung: Wie weit kommt Siegmund mit seinem 100-Tage-Programm?",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-erste-regierungserklaerung-von-siegmund-afd-faz-110093143.html",
-          "summary": "AfD-Ministerpräsident will viel exekutiv umsetzen +++ Kühnert schließt Kandidatur für SPD-Vorsitz aus +++ Umfrage: Mehrheit für Widerspruchsregelung bei Organspende +++ alle Entwicklungen im Liveblog\nWittig geht in Befragung auf Siegmund zu  +++ Kühnert schließt Kandidatur für …",
+          "title": "Einigung mit Trump: Wie wird Erdoğan seine russischen Raketen wieder los?",
+          "url": "https://www.faz.net/aktuell/politik/ausland/waffensystem-trump-zufolge-kann-die-tuerkei-f-35-kampfflugzeuge-kaufen-accg-201776453.html",
+          "summary": "Solange der NATO-Staat Türkei das russische Luftverteidigungssystem besitzt, kann er keine amerikanischen F-35-Flugzeuge kaufen. Laut Trump gibt es jetzt aber eine Lösung.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/67c1264b3f0f/w4256h2223x0y481o/202612/b32ca959-7aca-44a6-a1bd-ddfa4f54ca43/ein-russisches.webp",
+          "published": "2026-12-15T12:18:50+00:00"
+        },
+        {
+          "title": "geopolitik-briefing der f.a.z.: G-20-Gipfel: Weltpolitik vor laufenden Kameras",
+          "url": "https://www.faz.net/podcasts/nico-lange/g20-gipfel-in-miami-weltpolitik-live-vor-laufenden-kameras-201777228.html",
+          "summary": "Der G-20-Gipfel in Miami war anders als alle bisherigen: keine Verhandlungen hinter verschlossenen Türen, sondern eine Arbeitssitzung, bei welcher Trump bewusst die Kameras mitlaufen lässt.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/1b287a8884f0/w5568h2909x0y630o/202612/ffbc6f3b-04e8-4a7e-a313-7b4b3f8ffe48/ulrich-siegmund-am-freitag-in.webp",
-          "published": "2026-12-15T07:09:13+00:00"
-        },
-        {
-          "title": "G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html",
-          "summary": "Der G-20-Gipfel in Miami wird zur Trump-Show. Auch Putin bekommt seine Bühne. Aber die Europäer lassen ihn nicht so leicht davonkommen.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/ea1747353ee7/w5041h2633x0y101o/202612/17e69478-b657-4068-9b97-54b5bcf0de9f/us-praesident-donald-trump.webp",
-          "published": "2026-12-15T03:28:57+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/4d418e418a83/w7154h3737x0y515o/202612/fe3f5048-7b90-4c58-9929-c36e424e47e5/kcsfmg1q-r0.webp",
+          "published": "2026-12-15T11:07:54+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Historikerin Anne Applebaum: »Die AfD ist eine Stimme Russlands«",
-          "url": "https://www.spiegel.de/ausland/historikerin-anne-applebaum-die-afd-ist-eine-stimme-russlands-a-15c28aef-c35d-40e7-872e-322430d5fd92",
-          "summary": "Durch den Erfolg der AfD bekomme die Propaganda Putins einen »offiziellen Anstrich«, warnt die amerikanisch-polnische Historikerin Anne Applebaum. Sie sagt, der Kampf um die liberale Demokratie sei in vollem Gange.",
+          "title": "Höhere Selbstbehalte, neue Hausärzte und weniger Alkohol – so soll das Gesundheitssystem gerettet werden",
+          "url": "https://www.spiegel.de/wirtschaft/service/hoehere-selbstbehalte-neue-hausaerzte-und-weniger-alkohol-so-soll-das-gesundheitssystem-gerettet-werden-a-b2ebdabd-2557-4257-8a65-97512156385b",
+          "summary": "Die Kosten der Krankenkassen laufen aus dem Ruder. Eine Regierungskommission will mit einem Umbau des Gesundheitssystems gegensteuern. Für die Bürger würde das Umstellungen bedeuten.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/ae3f07e6-3b1a-47f6-81c0-8cdc1c1c499f_w1200_r1.778_fpx74_fpy36.jpg",
-          "published": "2026-12-15T08:48:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/1f2c174b-be0e-4ed0-b0fc-1e2bdd3ed230_w1200_r1.778_fpx36_fpy50.jpg",
+          "published": "2026-12-15T12:37:00+00:00"
         },
         {
-          "title": "Ukraine: Friedrich Merz fordert Sergej Lawrow zur Beendigung des Kriegs auf",
-          "url": "https://www.spiegel.de/ausland/ukraine-friedrich-merz-fordert-sergej-lawrow-zur-beendigung-des-kriegs-auf-a-ce2363ab-d99d-4f1f-830d-a054016106ba",
-          "summary": "Bundeskanzler Friedrich Merz nutzte die große weltpolitische Bühne des G20-Gipfels für eine Frontalattacke gegen Russland. Er forderte Außenminister Lawrow auf, den Krieg gegen die Ukraine einzustellen. Die Szene im Video.",
+          "title": "Autoindustrie: EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
+          "url": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c",
+          "summary": "Das Aus für Diesel und Benziner soll gelockert werden: Das Europaparlament hat sich für eine Aufweichung europäischer Klimaregeln für Neuwagen ausgesprochen. Nun muss der Kompromiss noch mit den Mitgliedstaaten verhandelt werden.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/90f81a8d-7a87-434f-89a2-531fb658d7db_w1200_r1.778_fpx82_fpy47.jpg",
-          "published": "2026-12-15T07:20:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/87074a32-4f67-4660-b701-fb7052cc4d1f_w1200_r1.778_fpx60_fpy50.jpg",
+          "published": "2026-12-15T12:24:00+00:00"
         },
         {
-          "title": "Koalition muss Reformen von Einkommensteuer und Arbeitsrecht wohl verschieben",
-          "url": "https://www.spiegel.de/politik/deutschland/koalition-muss-reformen-bei-einkommensteuer-und-arbeitsrecht-wohl-verschieben-a-040a6972-06b1-4ea0-a69c-a93efc40babc",
-          "summary": "Union und SPD wollten Erwerbstätige zu Beginn des kommenden Jahres spürbar entlasten. Doch nach SPIEGEL-Informationen hakt es massiv: Die Reform der Einkommensteuer dürfte sich genauso verzögern wie die Flexibilisierung des Arbeitsrechts.",
+          "title": "Sachsen-Anhalt: Ministerpräsident Ulrich Siegmund kündigt Sparmaßnahmen an",
+          "url": "https://www.spiegel.de/politik/sachsen-anhalt-ministerpraesident-ulrich-siegmund-kuendigt-sparmassnahmen-an-a-53da3d52-b4e1-4002-ad61-f45d17288596",
+          "summary": "Die neue AfD-Regierung in Sachsen-Anhalt hat viel vor. Das Problem: der spärliche Haushalt. Ministerpräsident Siegmund will nun sparen – und gleichzeitig das 100-Tage-Programm seiner Partei umsetzen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/854282fe-7b06-47ba-8b7d-2f8bdc984c5a_w1200_r1.778_fpx54.67_fpy50.jpg",
-          "published": "2026-12-15T07:06:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/ec2d1d55-f01b-47a9-bf57-5aebc1563d78_w1200_r1.778_fpx55_fpy27.jpg",
+          "published": "2026-12-15T11:57:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Marktbericht: Verhaltene Stimmung vor dem EZB-Zinsentscheid",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
-          "summary": "Der DAX fällt zum Handelsstart leicht zurück. Dabei könnten gute Oracle-Zahlen und der niedrige Ölpreis eigentlich für positive Impulse sorgen. Offenbar bremst aber der EZB-Zinsentscheid.",
+          "title": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
+          "summary": "Der neue Bericht des Finanzstabilitätsrats lässt aufhorchen. Immer mehr Kredite kommen von Nichtbanken. Das macht die Finanzwelt in Zeiten hoher Kapitalnachfrage noch komplexer. Von Detlev Landmesser.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/6c27bbdd-9480-4b9a-82b9-1f3c2346ad51/AAABnObPiLk/AAABnSSvrFg/16x9-big/boerse-496.jpg?width=1280",
-          "published": "2026-12-15T09:13:13+00:00"
+          "image": "https://images.tagesschau.de/image/b47a768e-3dd2-498b-bdb8-6e0434004543/AAABonlB8eI/AAABnSSvrFg/16x9-big/banken-164.jpg?width=1280",
+          "published": "2026-12-15T13:14:03+00:00"
         },
         {
-          "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
-          "summary": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
+          "title": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+          "summary": "Die EU ebnet den Weg für eine Genehmigung des Tesla-Assistenten für teilautonomes Fahren. Vertreter der 27 Mitgliedstaaten stimmten in Brüssel dafür. Doch es bleiben Fragen zur Sicherheit der Technologie.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/281319ff-3394-48f3-ab6b-60eb369d2041/AAABomSzujc/AAABnSSvrFg/16x9-big/symrise-110.jpg?width=1280",
-          "published": "2026-12-15T07:49:24+00:00"
+          "image": "https://images.tagesschau.de/image/76053f58-7e56-4fb1-8c22-606146cabb46/AAABonm6aQE/AAABnSSvrFg/16x9-big/tesla-472.jpg?width=1280",
+          "published": "2026-12-15T13:02:35+00:00"
         },
         {
-          "title": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
-          "url": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
-          "summary": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels. Um sie langfristig zu erhalten, müssen einer Studie zufolge Milliarden neuer Bäume gepflanzt werden.",
+          "title": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
+          "url": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html",
+          "summary": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/7d4f2ae0-2371-4fbf-9bcc-f121719cac83/AAABonhwz8c/AAABnSSvrFg/16x9-big/wald-412.jpg?width=1280",
-          "published": "2026-12-15T06:43:09+00:00"
+          "image": "https://images.tagesschau.de/image/1716d320-5946-4874-8291-ffd3a176b15c/AAABnxLGLVE/AAABnSSvrFg/16x9-big/patriot-luftabwehr-100.jpg?width=1280",
+          "published": "2026-12-15T12:07:43+00:00"
         }
       ]
     },
@@ -102,31 +102,31 @@
       "source": "Telepolis",
       "headlines": [
         {
-          "title": "Warum der Ölpreis trotz neuer Angriffe in Hormus fällt",
-          "url": "https://www.telepolis.de/article/Warum-der-Oelpreis-trotz-neuer-Angriffe-in-Hormus-faellt-11560927.html",
-          "summary": "Die Märkte wirken gelassen, obwohl die Spannungen steigen. Überangebot und Winterbenzin drücken die Preise. Wie lange geht das noch so weiter? Ein Gastbeitrag.",
+          "title": "EZB präsentiert Design der neuen Euro-Banknoten",
+          "url": "https://www.telepolis.de/article/EZB-praesentiert-Design-der-neuen-Euro-Banknoten-11561043.html",
+          "summary": "Die Europäische Zentralbank hat das Siegerdesign für die künftigen Euro-Scheine vorgestellt. Die Entscheidung folgt auf eine Online-Befragung.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/3/0/shutterstock_2732464103-ce3740452e651d5e.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-15T09:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/8/9/banknote-design-proposal-h-50-front-7bb9f784869e88a9.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-15T13:00:00+00:00"
         },
         {
-          "title": "Rundfunk-Ausstieg: Sieben Verträge kündigen, und der MDR sendet weiter?",
-          "url": "https://www.telepolis.de/article/Rundfunk-Ausstieg-Sieben-Vertraege-kuendigen-und-der-MDR-sendet-weiter-11560857.html",
-          "summary": "Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.",
+          "title": "„Vom Himmel hoch, da komm‘ ich her“ – zur militärischen Nutzung des Weltraums",
+          "url": "https://www.telepolis.de/article/Vom-Himmel-hoch-da-komm-ich-her-zur-militaerischen-Nutzung-des-Weltraums-11561215.html",
+          "summary": "Staaten rüsten im All auf, Tech-Konzerne planen riesige Satellitennetze. Wer setzt dem Wettlauf Grenzen? Ein Gastbeitrag.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/9/5/Master_Fess-527ce76331c6a9b1.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-15T08:15:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/5/9/Master_Moegling-3b4dff51de5037b7.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-15T12:00:00+00:00"
         },
         {
-          "title": "Wenn KI die Arbeit steuert: Warum Beschäftigte intensiver statt weniger arbeiten",
-          "url": "https://www.telepolis.de/article/Wenn-KI-die-Arbeit-steuert-Warum-Beschaeftigte-intensiver-statt-weniger-arbeiten-11557242.html",
-          "summary": "Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.",
+          "title": "Wohneigentum: Kinder von Mietern werden kaum noch Eigentümer",
+          "url": "https://www.telepolis.de/article/Wohneigentum-Kinder-von-Mietern-werden-kaum-noch-Eigentuemer-11561311.html",
+          "summary": "Wer zur Miete aufwächst, bleibt meist Mieter. Über die eigene Wohnung entscheidet oft das Elternhaus mit – und das Geld, das es weitergibt.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/6/7/schraubstock-2-illu-F-3a1ad4e72c85596a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-15T07:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/0/7/shutterstock_2807960097-d7526b455e42affb.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-15T10:45:00+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Motive für Banknoten: Die neuen Euro-Scheine werden „bayerisch“",
-          "url": "https://www.sueddeutsche.de/bayern/euro-scheine-regensburg-ezb-design-wettbewerb-banknoten-li.3596476",
-          "summary": "Auf den künftigen Geldscheinen werden Vögel zu sehen sein. Das Design dafür stammt von einem Regensburger Künstlerpaar. Das freut auch die bayerische Staatsregierung.\nVögel und EU-Institutionen zieren künftig die Euro-Banknoten.",
+          "title": "Bundespolitik: Etappensieg für Bund im Streit um Corona-Masken – BGH hebt Urteile auf",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-schutzmasken-corona-pandemie-bgh-urteile-maskenhaendler-li.3587609",
+          "summary": "Wegen zu spät gelieferter Schutzmasken während der Pandemie verweigerte der Bund die Zahlung. Das Oberlandesgericht Köln entschied im Streit überwiegend zugunsten der Maskenhändler.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/15/83bc7feb-3a26-43a7-a8dd-fbe0e744ffb5.jpg?q=60&fm=webp&width=1200&rect=0%2C176%2C4000%2C2250",
-          "published": "2026-12-15T07:28:49+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/15/7548ea2e-b63b-4fb9-a265-7fcfa8fe6687.jpg?q=60&fm=webp&width=1200&rect=0%2C165%2C3835%2C2157",
+          "published": "2026-12-15T12:13:06+00:00"
         },
         {
-          "title": "Newsblog zu Sachsen-Anhalt: Siegmund gibt am Vormittag erste Regierungserklärung ab",
-          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-afd-ulrich-siegmund-regierungserklaerung-bsw-medienstaasvertrag-li.3591920",
-          "summary": "Bei der Sitzung des Landtags in Magdeburg will der Ministerpräsident zu den Plänen der AfD-Regierung sprechen. Das BSW unterstützt die Kündigung der Medienstaatsverträge.\nMinisterpräsident Ulrich Siegmund spricht zu den Plänen der AfD-Regierung in Sachsen-Anhalt.",
+          "title": "Krieg in der Ukraine: Litauen: Ukraine übertreibt bei Russlands Kaliningrad-Plänen",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-kaliningrad-litauen-li.3585810",
+          "summary": "Litauens Präsident weist Angaben aus Kiew zu einem geplanten russischen Truppenaufmarsch in der Ostsee-Exklave Kaliningrad zurück. Für die ukrainische Rhetorik hat er trotzdem Verständnis.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/15/241eac29-bcb7-4cb1-8580-460c31197bee.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C4000%2C2250",
-          "published": "2026-12-15T07:12:38+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/15/d0d02a24-fde3-478b-9810-df8c83151a14.jpg?q=60&fm=webp&width=1200&rect=0%2C192%2C4000%2C2250",
+          "published": "2026-12-15T11:55:52+00:00"
         },
         {
-          "title": "Altersvorsorgedepot: Trade Republic macht jetzt auch in Versicherungen",
-          "url": "https://www.sueddeutsche.de/wirtschaft/altersvorsorgedepot-2027-trade-republic-versicherungen-etf-konkurrenz-li.3596062",
-          "summary": "Vor dem Start des neuen Altersvorsorgedepots kommen immer mehr Produkte auf den Markt. Hilft das Verbrauchern?\nDer Neobroker Trade Republic erweitert sein Angebot um Versicherungen und Vermögensverwaltung – und macht damit klassischen Anbietern Konkurrenz",
+          "title": "Newsblog zu Sachsen-Anhalt: Zwischen Handreichung und Angriff – so war Siegmunds erste Regierungserklärung",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-afd-ulrich-siegmund-regierungserklaerung-li.3591920",
+          "summary": "Der rechtsextreme Ministerpräsident von der AfD kündigt im Landtag seine ersten Projekte an. Siegmunds Strategie wird klar, die Opposition reagiert scharf.\nDer rechtsextreme Ministerpräsident von der AfD kündigt im Landtag seine ersten Schritte an.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/14/8ad411a1-d0c1-42e0-b523-0234b078dcd7.jpg?q=60&fm=webp&width=1200&rect=724%2C563%2C3173%2C1785",
-          "published": "2026-12-15T06:00:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/15/6816020c-f5fb-4dd2-866e-13923f2396f0.jpg?q=60&fm=webp&width=1200&rect=0%2C165%2C4000%2C2250",
+          "published": "2026-12-15T11:20:16+00:00"
         }
       ]
     }
