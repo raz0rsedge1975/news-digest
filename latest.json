@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-15T05:15:40.071370+00:00",
-  "timestamp": "15.12.2026, 06:15:40",
+  "generated": "2026-12-15T09:16:32.307764+00:00",
+  "timestamp": "15.12.2026, 10:16:32",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html",
-          "summary": "Der G-20-Gipfel in Miami wird, wie erwartet, zur Trump-Show. Nur in der Ukraine-Frage überlassen die Europäer dem Gastgeber nicht die Regie.",
+          "title": "Deutsche Aktien: Der Dax ist nicht das, was er mal war",
+          "url": "https://www.faz.net/aktuell/finanzen/dax-im-wandel-autoaktien-von-vw-bmw-und-mercedes-auf-dem-rueckzug-accg-201758644.html",
+          "summary": "Autohersteller und Chemiekonzerne prägten einst das deutsche Aktienbarometer. Davon ist nicht mehr viel übrig. Was die Gründe dafür sind und warum Anleger dem Dax trotzdem nicht abschwören sollten.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/157ab030fd60/w5801h3031x0y418o/202504/43601.0.952613126/ein-haendler-vor-seinen.webp",
+          "published": "2026-12-15T07:22:43+00:00"
+        },
+        {
+          "title": "Deutschland Liveblog: Erste Regierungserklärung: Wie weit kommt Siegmund mit seinem 100-Tage-Programm?",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-erste-regierungserklaerung-von-siegmund-afd-faz-110093143.html",
+          "summary": "AfD-Ministerpräsident will viel exekutiv umsetzen +++ Kühnert schließt Kandidatur für SPD-Vorsitz aus +++ Umfrage: Mehrheit für Widerspruchsregelung bei Organspende +++ alle Entwicklungen im Liveblog\nWittig geht in Befragung auf Siegmund zu  +++ Kühnert schließt Kandidatur für …",
           "source": "FAZ",
           "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/1b287a8884f0/w5568h2909x0y630o/202612/ffbc6f3b-04e8-4a7e-a313-7b4b3f8ffe48/ulrich-siegmund-am-freitag-in.webp",
+          "published": "2026-12-15T07:09:13+00:00"
+        },
+        {
+          "title": "G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html",
+          "summary": "Der G-20-Gipfel in Miami wird zur Trump-Show. Auch Putin bekommt seine Bühne. Aber die Europäer lassen ihn nicht so leicht davonkommen.",
+          "source": "FAZ",
+          "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/ea1747353ee7/w5041h2633x0y101o/202612/17e69478-b657-4068-9b97-54b5bcf0de9f/us-praesident-donald-trump.webp",
           "published": "2026-12-15T03:28:57+00:00"
-        },
-        {
-          "title": "USA unter Trump: Merz wendet sich an Lawrow: „Wir sind keine Nazis“",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-ukrainekrieg-laecherlich-faz-19444916.html",
-          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nBeginn des G-20-Gipfels in Miami +++ Putin verurteilt westliche Sanktionen +++ Gericht weist Klage gegen Ex-FBI-Chef Comey ab +++ alle Neuigkeiten im …",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/12b43be2028d/w3360h1755x0y242o/202612/340e78d7-648d-4534-9212-bf9d07ac0a22/bundeskanzler-friedrich-merz.webp",
-          "published": "2026-12-15T01:25:00+00:00"
-        },
-        {
-          "title": "Mietrechtskommission: Besserer Schutz gegen Wuchermieten",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mietrechtskommission-legt-abschlussbericht-vor-schaerfere-regeln-gegen-mietwucher-201773439.html",
-          "summary": "Die „Expertengruppe Mietrecht“ hat ihren Abschlussbericht vorgelegt. Die Bußgeldregelung zu überhöhten Mieten soll verschärft werden. Und für Eigenbedarfskündigungen sollen strengere Regeln gelten.\nDie „Expertengruppe Mietrecht“ hat ihren Abschlussbericht vorgelegt.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/c487bcaa410a/w3934h2055x441y1267o/202612/2f2fc28a-0a4e-41fd-950b-cec161513098/kein-ort-fuer-niedrigmieten.webp",
-          "published": "2026-12-14T20:36:03+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "News: Friedrich Merz bei G20, Landtagsitzung in Sachsen-Anhalt, Räumung Rigaer Straße 94 in Berlin",
-          "url": "https://www.spiegel.de/politik/deutschland/news-friedrich-merz-bei-g20-landtagsitzung-in-sachsen-anhalt-raeumung-rigaer-strasse-94-in-berlin-a-1000833c-c4a4-4749-9ba8-d49e5dff91d9",
-          "summary": "Beim G20-Gipfel findet Friedrich Merz zu längst verloren geglaubter Stärke. In Magdeburg beginnt der rechtsextreme Regierungsalltag. Und in Berlin droht mal wieder Randale. Das ist die Lage am Dienstagmorgen.",
+          "title": "Historikerin Anne Applebaum: »Die AfD ist eine Stimme Russlands«",
+          "url": "https://www.spiegel.de/ausland/historikerin-anne-applebaum-die-afd-ist-eine-stimme-russlands-a-15c28aef-c35d-40e7-872e-322430d5fd92",
+          "summary": "Durch den Erfolg der AfD bekomme die Propaganda Putins einen »offiziellen Anstrich«, warnt die amerikanisch-polnische Historikerin Anne Applebaum. Sie sagt, der Kampf um die liberale Demokratie sei in vollem Gange.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/ad422d74-9050-4bd2-8305-9055aa8e70a8_w1200_r1.778_fpx33.99_fpy45.jpg",
-          "published": "2026-12-15T04:46:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/ae3f07e6-3b1a-47f6-81c0-8cdc1c1c499f_w1200_r1.778_fpx74_fpy36.jpg",
+          "published": "2026-12-15T08:48:00+00:00"
         },
         {
-          "title": "AfD-Talk bei »Hart aber fair«: Kevin Kühnert sagt bedauerlicherweise »Nein«",
-          "url": "https://www.spiegel.de/kultur/afd-talk-bei-hart-aber-fair-kevin-kuehnert-sagt-bedauerlicherweise-nein-a-61fb8676-b2c5-4d8d-b10d-2df3fc6de253",
-          "summary": "Wie soll man reagieren auf die rechtsextreme Landesregierung in Magdeburg? Bei »Hart aber fair« betonen einige Gäste die Wehrhaftigkeit der Demokratie. Andere verteidigen sich. Und dann ist da noch der ehemalige SPD-Generalsekretär mit einer erstaunlichen Idee.",
+          "title": "Ukraine: Friedrich Merz fordert Sergej Lawrow zur Beendigung des Kriegs auf",
+          "url": "https://www.spiegel.de/ausland/ukraine-friedrich-merz-fordert-sergej-lawrow-zur-beendigung-des-kriegs-auf-a-ce2363ab-d99d-4f1f-830d-a054016106ba",
+          "summary": "Bundeskanzler Friedrich Merz nutzte die große weltpolitische Bühne des G20-Gipfels für eine Frontalattacke gegen Russland. Er forderte Außenminister Lawrow auf, den Krieg gegen die Ukraine einzustellen. Die Szene im Video.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/27e3dfc4-b9d1-403b-8a5f-6477fd84fba5_w1200_r1.778_fpx43.34_fpy45.jpg",
-          "published": "2026-12-15T03:53:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/90f81a8d-7a87-434f-89a2-531fb658d7db_w1200_r1.778_fpx82_fpy47.jpg",
+          "published": "2026-12-15T07:20:00+00:00"
         },
         {
-          "title": "Alexander Dobrindt macht bei Gesetz gegen Vergesellschaftung Tempo",
-          "url": "https://www.spiegel.de/politik/alexander-dobrindt-macht-bei-gesetz-gegen-vergesellschaftung-tempo-a-a94f80a7-2155-4d54-8a86-9db917e67dbd",
-          "summary": "Der Bundesinnenminister will per Gesetz ausschließen, dass Landesregierungen privates Wohneigentum enteignen können. Am Mittwoch soll die Novelle laut einem Medienbericht im Kabinett vorliegen. Sie zielt primär auf ein Bundesland.",
+          "title": "Koalition muss Reformen von Einkommensteuer und Arbeitsrecht wohl verschieben",
+          "url": "https://www.spiegel.de/politik/deutschland/koalition-muss-reformen-bei-einkommensteuer-und-arbeitsrecht-wohl-verschieben-a-040a6972-06b1-4ea0-a69c-a93efc40babc",
+          "summary": "Union und SPD wollten Erwerbstätige zu Beginn des kommenden Jahres spürbar entlasten. Doch nach SPIEGEL-Informationen hakt es massiv: Die Reform der Einkommensteuer dürfte sich genauso verzögern wie die Flexibilisierung des Arbeitsrechts.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/5e741c78-a698-4e23-aa98-6ff50f52d455_w1200_r1.778_fpx54.66_fpy49.99.jpg",
-          "published": "2026-12-15T00:03:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/854282fe-7b06-47ba-8b7d-2f8bdc984c5a_w1200_r1.778_fpx54.67_fpy50.jpg",
+          "published": "2026-12-15T07:06:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
-          "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
-          "summary": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
+          "title": "Marktbericht: Verhaltene Stimmung vor dem EZB-Zinsentscheid",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+          "summary": "Der DAX fällt zum Handelsstart leicht zurück. Dabei könnten gute Oracle-Zahlen und der niedrige Ölpreis eigentlich für positive Impulse sorgen. Offenbar bremst aber der EZB-Zinsentscheid.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/36206e0c-5954-40fd-9a27-dfecc6052d0a/AAABondlKAQ/AAABnSSvrFg/16x9-big/venezuela-1202.jpg?width=1280",
-          "published": "2026-12-15T04:05:18+00:00"
+          "image": "https://images.tagesschau.de/image/6c27bbdd-9480-4b9a-82b9-1f3c2346ad51/AAABnObPiLk/AAABnSSvrFg/16x9-big/boerse-496.jpg?width=1280",
+          "published": "2026-12-15T09:13:13+00:00"
         },
         {
-          "title": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
-          "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
-          "summary": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
+          "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
+          "summary": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/cd8275c8-7c86-4e93-ace5-4e2d3b6d2262/AAABonX8DL0/AAABnSSvrFg/16x9-big/autobahn-558.jpg?width=1280",
-          "published": "2026-12-15T02:42:52+00:00"
+          "image": "https://images.tagesschau.de/image/281319ff-3394-48f3-ab6b-60eb369d2041/AAABomSzujc/AAABnSSvrFg/16x9-big/symrise-110.jpg?width=1280",
+          "published": "2026-12-15T07:49:24+00:00"
         },
         {
-          "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
-          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
-          "summary": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
+          "title": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
+          "url": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
+          "summary": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels. Um sie langfristig zu erhalten, müssen einer Studie zufolge Milliarden neuer Bäume gepflanzt werden.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/c1b5f025-9390-4836-9693-b416d818541f/AAABondFqRc/AAABnSSvrFg/16x9-big/g20-modi-100.jpg?width=1280",
-          "published": "2026-12-15T01:58:05+00:00"
+          "image": "https://images.tagesschau.de/image/7d4f2ae0-2371-4fbf-9bcc-f121719cac83/AAABonhwz8c/AAABnSSvrFg/16x9-big/wald-412.jpg?width=1280",
+          "published": "2026-12-15T06:43:09+00:00"
         }
       ]
     },
@@ -102,31 +102,31 @@
       "source": "Telepolis",
       "headlines": [
         {
-          "title": "Ex-Nasa-Mitarbeiter bietet Mondrover-Rad bei Facebook an",
-          "url": "https://www.telepolis.de/article/Ex-Nasa-Mitarbeiter-bietet-Mondrover-Rad-bei-Facebook-an-11553221.html",
-          "summary": "Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.",
+          "title": "Warum der Ölpreis trotz neuer Angriffe in Hormus fällt",
+          "url": "https://www.telepolis.de/article/Warum-der-Oelpreis-trotz-neuer-Angriffe-in-Hormus-faellt-11560927.html",
+          "summary": "Die Märkte wirken gelassen, obwohl die Spannungen steigen. Überangebot und Winterbenzin drücken die Preise. Wie lange geht das noch so weiter? Ein Gastbeitrag.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/2/4/shutterstock_2276427601-b29ed93afd281e64.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-14T23:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/3/0/shutterstock_2732464103-ce3740452e651d5e.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-15T09:00:00+00:00"
         },
         {
-          "title": "Deutschlandticket, Klinik, Rezepte: Was 2027 alles teurer wird",
-          "url": "https://www.telepolis.de/article/Deutschlandticket-Klinik-Rezepte-Was-2027-alles-teurer-wird-11560445.html",
-          "summary": "66,80 Euro fürs Deutschlandticket, 15 Euro pro Kliniktag: Was sich ab Januar ändert und welche Grenze viele Versicherte nicht kennen.",
+          "title": "Rundfunk-Ausstieg: Sieben Verträge kündigen, und der MDR sendet weiter?",
+          "url": "https://www.telepolis.de/article/Rundfunk-Ausstieg-Sieben-Vertraege-kuendigen-und-der-MDR-sendet-weiter-11560857.html",
+          "summary": "Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/8/8/shutterstock_2284892727-41b3b62e7d697a18.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-14T18:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/9/5/Master_Fess-527ce76331c6a9b1.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-15T08:15:00+00:00"
         },
         {
-          "title": "Kernfusion: Was hinter dem 11.339-Sekunden-Rekord steckt",
-          "url": "https://www.telepolis.de/article/Kernfusion-Was-hinter-dem-11-339-Sekunden-Rekord-steckt-11557909.html",
-          "summary": "Über drei Stunden hielt der Shanghaier Tokamak HH70 stabiles Plasma aufrecht. Offiziell bestätigt ist das noch nicht. Was fehlt noch bis zum Kraftwerk?",
+          "title": "Wenn KI die Arbeit steuert: Warum Beschäftigte intensiver statt weniger arbeiten",
+          "url": "https://www.telepolis.de/article/Wenn-KI-die-Arbeit-steuert-Warum-Beschaeftigte-intensiver-statt-weniger-arbeiten-11557242.html",
+          "summary": "Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/2/0/6/JavierLizarazo__cropped_-34cf7cc7b028bd19.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-14T12:30:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/6/7/schraubstock-2-illu-F-3a1ad4e72c85596a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-15T07:00:00+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Bundespolitik: Dobrindt will Enteignung von Wohnungen per Bundesgesetz erschweren",
-          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-enteignungen-wohneigentum-dobrindt-li.3587609",
-          "summary": "Der Bundesinnenminister will laut einem Zeitungsbericht die Enteignung privater Mietwohnungsbestände durch die Bundesländer künftig per Bundesgesetz unterbinden.",
+          "title": "Motive für Banknoten: Die neuen Euro-Scheine werden „bayerisch“",
+          "url": "https://www.sueddeutsche.de/bayern/euro-scheine-regensburg-ezb-design-wettbewerb-banknoten-li.3596476",
+          "summary": "Auf den künftigen Geldscheinen werden Vögel zu sehen sein. Das Design dafür stammt von einem Regensburger Künstlerpaar. Das freut auch die bayerische Staatsregierung.\nVögel und EU-Institutionen zieren künftig die Euro-Banknoten.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/03/2ae36ce0-d861-4b8c-b81c-21be406ea6a9.jpg?q=60&fm=webp&width=1200&rect=0%2C188%2C4000%2C2250",
-          "published": "2026-12-15T04:55:15+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/15/83bc7feb-3a26-43a7-a8dd-fbe0e744ffb5.jpg?q=60&fm=webp&width=1200&rect=0%2C176%2C4000%2C2250",
+          "published": "2026-12-15T07:28:49+00:00"
         },
         {
-          "title": "USA: Merz nimmt sich Russlands Außenminister vor – Trump: „Stärkste Rede bei G-20-Gipfel“",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-putin-g20-gipfel-lawrow-merz-li.3593852",
-          "summary": "Der russische Präsident leugnet beim G-20-Gipfel per Videoschalte die Invasion der Ukraine. Der Bundeskanzler richtet anschließend deutliche Worte an Russland. Der US-Präsident lobt Merz’ Auftritt.",
+          "title": "Newsblog zu Sachsen-Anhalt: Siegmund gibt am Vormittag erste Regierungserklärung ab",
+          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-afd-ulrich-siegmund-regierungserklaerung-bsw-medienstaasvertrag-li.3591920",
+          "summary": "Bei der Sitzung des Landtags in Magdeburg will der Ministerpräsident zu den Plänen der AfD-Regierung sprechen. Das BSW unterstützt die Kündigung der Medienstaatsverträge.\nMinisterpräsident Ulrich Siegmund spricht zu den Plänen der AfD-Regierung in Sachsen-Anhalt.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/14/fdc97eaa-fa57-4cfe-9d6d-2aed8aa38188.jpg?q=60&fm=webp&width=1200&rect=0%2C137%2C2672%2C1503",
-          "published": "2026-12-15T04:01:24+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/15/241eac29-bcb7-4cb1-8580-460c31197bee.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C4000%2C2250",
+          "published": "2026-12-15T07:12:38+00:00"
         },
         {
-          "title": "G 20: „Wie viele Soldaten wollen Sie denn noch opfern für diesen Krieg?“",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-friedrich-merz-sergej-lawrow-wladimir-putin-eu-wolodimir-selenskij-li.3596288",
-          "summary": "An Tag eins des G-20-Gipfels in Florida wird mehr als von Donald Trump geplant über Russlands Krieg in der Ukraine gesprochen. Nach Wladimir Putins Video-Beitrag findet besonders Friedrich Merz deutliche Worte.\nBeim G-20-Gipfels wird viel über Russlands Krieg in der Ukraine …",
+          "title": "Altersvorsorgedepot: Trade Republic macht jetzt auch in Versicherungen",
+          "url": "https://www.sueddeutsche.de/wirtschaft/altersvorsorgedepot-2027-trade-republic-versicherungen-etf-konkurrenz-li.3596062",
+          "summary": "Vor dem Start des neuen Altersvorsorgedepots kommen immer mehr Produkte auf den Markt. Hilft das Verbrauchern?\nDer Neobroker Trade Republic erweitert sein Angebot um Versicherungen und Vermögensverwaltung – und macht damit klassischen Anbietern Konkurrenz",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/15/29771206-7bb3-44bd-a002-ae78821eed35.jpg?q=60&fm=webp&width=1200&rect=0%2C143%2C4000%2C2250",
-          "published": "2026-12-15T02:52:35+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/14/8ad411a1-d0c1-42e0-b523-0234b078dcd7.jpg?q=60&fm=webp&width=1200&rect=724%2C563%2C3173%2C1785",
+          "published": "2026-12-15T06:00:00+00:00"
         }
       ]
     }
