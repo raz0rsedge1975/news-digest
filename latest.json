@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T21:17:34.914449+00:00",
-  "timestamp": "14.12.2026, 22:17:34",
+  "generated": "2026-12-15T01:16:00.720381+00:00",
+  "timestamp": "15.12.2026, 02:16:00",
   "news": [
     {
       "source": "FAZ",
@@ -38,6 +38,15 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Alexander Dobrindt macht bei Gesetz gegen Vergesellschaftung Tempo",
+          "url": "https://www.spiegel.de/politik/alexander-dobrindt-macht-bei-gesetz-gegen-vergesellschaftung-tempo-a-a94f80a7-2155-4d54-8a86-9db917e67dbd",
+          "summary": "Der Bundesinnenminister will per Gesetz ausschließen, dass Landesregierungen privates Wohneigentum enteignen können. Am Mittwoch soll die Novelle laut einem Medienbericht im Kabinett vorliegen. Sie zielt primär auf ein Bundesland.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/5e741c78-a698-4e23-aa98-6ff50f52d455_w1200_r1.778_fpx54.66_fpy49.99.jpg",
+          "published": "2026-12-15T00:03:00+00:00"
+        },
+        {
           "title": "G20-Gipfel in Miami: Wladimir Putin und Europäer durchkreuzen Trumps Pläne",
           "url": "https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127",
           "summary": "Donald Trump wollte Russlands Krieg gegen die Ukraine eigentlich aus seinem Protz-Gipfel in Florida heraushalten. Dass es ganz anders kam, hat vor allem mit dem per Video zugeschalteten Kremlchef zu tun.",
@@ -54,21 +63,30 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/a3e75e80-afaf-4c9a-abf7-ae1088c84507_w1200_r1.778_fpx51_fpy81.jpg",
           "published": "2026-12-14T17:23:00+00:00"
-        },
-        {
-          "title": "AfD in Sachsen-Anhalt: Konservative Empörung statt Selbstkritik",
-          "url": "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd",
-          "summary": "Die AfD übernimmt in Sachsen-Anhalt die Macht. Doch statt über die Folgen zu sprechen, empören sich viele Konservative lieber über die Proteste dagegen. Eine bemerkenswerte Flucht vor der Selbstkritik.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/bb9a02c9-96d2-417b-bb54-b491b62774da_w1200_r1.778_fpx51.32_fpy54.98.jpg",
-          "published": "2026-12-14T16:31:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+          "summary": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/8bdcd650-ad33-46b2-98bc-e7f89c060c2e/AAABonbdbWY/AAABnSSvrFg/16x9-big/kuba-384.jpg?width=1280",
+          "published": "2026-12-15T00:55:31+00:00"
+        },
+        {
+          "title": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö",
+          "url": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
+          "summary": "In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/44d957a8-afb7-46b8-ab2e-ea154c02bd91/AAABonbIpYg/AAABnSSvrFg/16x9-big/synagoge-koeln-102.jpg?width=1280",
+          "published": "2026-12-14T23:33:22+00:00"
+        },
         {
           "title": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
           "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
@@ -77,30 +95,21 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/da6aa277-3422-4065-8255-e8f5d5144b92/AAABonY1-yA/AAABnSSvrFg/16x9-big/metuktire-100.jpg?width=1280",
           "published": "2026-12-14T20:17:57+00:00"
-        },
-        {
-          "title": "Holocaust-Gedenkstätte Yad Vashem errichtet Zentrum in München",
-          "url": "https://www.tagesschau.de/inland/regional/bayern/muenchen-yad-vashem-zentrum-100.html",
-          "summary": "Die Holocaust-Gedenkstätte Yad Vashem wird in München ihr erstes Bildungszentrum außerhalb Israels errichten. Es soll innerhalb von drei Jahren eröffnen und ein Ort zum Erinnern werden. Andere Gedenkstätten äußern Bedenken.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/b25ccf85-03b6-4720-8221-aaa9039e300f/AAABonX4F2M/AAABnSSvrFg/16x9-big/br-symbolbild-die-holocaust-gedenkstaette-yad-vashem-wird-in-muenchen-ihr-erstes-bildungszentrum-ausserhalb-israels-errichten-100.jpg?width=1280",
-          "published": "2026-12-14T19:43:00+00:00"
-        },
-        {
-          "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-          "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-          "summary": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/56e814d1-3b27-45e5-92b7-7b21995d4ee1/AAABonX7a0U/AAABnSSvrFg/16x9-big/ezb-lagarde-eroscheine-100.jpg?width=1280",
-          "published": "2026-12-14T19:15:41+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Ex-Nasa-Mitarbeiter bietet Mondrover-Rad bei Facebook an",
+          "url": "https://www.telepolis.de/article/Ex-Nasa-Mitarbeiter-bietet-Mondrover-Rad-bei-Facebook-an-11553221.html",
+          "summary": "Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/2/4/shutterstock_2276427601-b29ed93afd281e64.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-14T23:00:00+00:00"
+        },
         {
           "title": "Deutschlandticket, Klinik, Rezepte: Was 2027 alles teurer wird",
           "url": "https://www.telepolis.de/article/Deutschlandticket-Klinik-Rezepte-Was-2027-alles-teurer-wird-11560445.html",
@@ -118,15 +127,6 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/2/0/6/JavierLizarazo__cropped_-34cf7cc7b028bd19.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-14T12:30:00+00:00"
-        },
-        {
-          "title": "Kapitalrente ab 2028: Du zahlst ein – aber eine Garantie gibt es nicht",
-          "url": "https://www.telepolis.de/article/Kapitalrente-ab-2028-Du-zahlst-ein-aber-eine-Garantie-gibt-es-nicht-11559644.html",
-          "summary": "Die Koalition verschiebt die Rentenreform ins nächste Jahr. Eine 35-Jährige zahlt laut Entwurf über 10.000 Euro ein – ohne Beitragsgarantie.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/8/0/shutterstock_2493182259-79f99702edc46de3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-14T11:00:00+00:00"
         }
       ]
     },
