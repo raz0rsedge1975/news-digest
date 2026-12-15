@@ -1,10 +1,28 @@
 {
-  "generated": "2026-12-15T01:16:00.720381+00:00",
-  "timestamp": "15.12.2026, 02:16:00",
+  "generated": "2026-12-15T05:15:40.071370+00:00",
+  "timestamp": "15.12.2026, 06:15:40",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html",
+          "summary": "Der G-20-Gipfel in Miami wird, wie erwartet, zur Trump-Show. Nur in der Ukraine-Frage überlassen die Europäer dem Gastgeber nicht die Regie.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/ea1747353ee7/w5041h2633x0y101o/202612/17e69478-b657-4068-9b97-54b5bcf0de9f/us-praesident-donald-trump.webp",
+          "published": "2026-12-15T03:28:57+00:00"
+        },
+        {
+          "title": "USA unter Trump: Merz wendet sich an Lawrow: „Wir sind keine Nazis“",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-ukrainekrieg-laecherlich-faz-19444916.html",
+          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nBeginn des G-20-Gipfels in Miami +++ Putin verurteilt westliche Sanktionen +++ Gericht weist Klage gegen Ex-FBI-Chef Comey ab +++ alle Neuigkeiten im …",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/12b43be2028d/w3360h1755x0y242o/202612/340e78d7-648d-4534-9212-bf9d07ac0a22/bundeskanzler-friedrich-merz.webp",
+          "published": "2026-12-15T01:25:00+00:00"
+        },
         {
           "title": "Mietrechtskommission: Besserer Schutz gegen Wuchermieten",
           "url": "https://www.faz.net/aktuell/wirtschaft/mietrechtskommission-legt-abschlussbericht-vor-schaerfere-regeln-gegen-mietwucher-201773439.html",
@@ -13,30 +31,30 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/c487bcaa410a/w3934h2055x441y1267o/202612/2f2fc28a-0a4e-41fd-950b-cec161513098/kein-ort-fuer-niedrigmieten.webp",
           "published": "2026-12-14T20:36:03+00:00"
-        },
-        {
-          "title": "Mietrechtskommission: Die beste Mietenbremse ist Bauen",
-          "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietrechtskommission-die-beste-mietenbremse-ist-bauen-201774342.html",
-          "summary": "Sowohl für Mieter als auch für Vermieter soll sich die Rechtslage verbessern, so rät es eine Kommission der Justizministerin. Das ist gut – aber nicht genug.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/6d9e9714d3af/w6144h3210x0y375o/202612/2609f929-292a-4f76-be4a-7959f88959fb/dringend-benoetigt.webp",
-          "published": "2026-12-14T20:33:04+00:00"
-        },
-        {
-          "title": "Merkur braucht Hilfe: Ein erster Warnschuss für Banken im Immobiliengeschäft",
-          "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-hilfe-einlagensicherungsfonds-stuetzt-mit-175-millionen-euro-201773486.html",
-          "summary": "Die Merkur Privatbank muss vom Einlagensicherungsfonds mit 175 Millionen Euro gestützt werden. Auch die Aktionäre schießen frisches Geld nach. Auf dem Immobilienmarkt werden Probleme offenkundig.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/78e9fc41c768/w5823h3042x0y419o/202609/43601.0.2535939230/hier-geht-es-aktuell-nicht.webp",
-          "published": "2026-12-14T19:28:42+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "News: Friedrich Merz bei G20, Landtagsitzung in Sachsen-Anhalt, Räumung Rigaer Straße 94 in Berlin",
+          "url": "https://www.spiegel.de/politik/deutschland/news-friedrich-merz-bei-g20-landtagsitzung-in-sachsen-anhalt-raeumung-rigaer-strasse-94-in-berlin-a-1000833c-c4a4-4749-9ba8-d49e5dff91d9",
+          "summary": "Beim G20-Gipfel findet Friedrich Merz zu längst verloren geglaubter Stärke. In Magdeburg beginnt der rechtsextreme Regierungsalltag. Und in Berlin droht mal wieder Randale. Das ist die Lage am Dienstagmorgen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/ad422d74-9050-4bd2-8305-9055aa8e70a8_w1200_r1.778_fpx33.99_fpy45.jpg",
+          "published": "2026-12-15T04:46:00+00:00"
+        },
+        {
+          "title": "AfD-Talk bei »Hart aber fair«: Kevin Kühnert sagt bedauerlicherweise »Nein«",
+          "url": "https://www.spiegel.de/kultur/afd-talk-bei-hart-aber-fair-kevin-kuehnert-sagt-bedauerlicherweise-nein-a-61fb8676-b2c5-4d8d-b10d-2df3fc6de253",
+          "summary": "Wie soll man reagieren auf die rechtsextreme Landesregierung in Magdeburg? Bei »Hart aber fair« betonen einige Gäste die Wehrhaftigkeit der Demokratie. Andere verteidigen sich. Und dann ist da noch der ehemalige SPD-Generalsekretär mit einer erstaunlichen Idee.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/27e3dfc4-b9d1-403b-8a5f-6477fd84fba5_w1200_r1.778_fpx43.34_fpy45.jpg",
+          "published": "2026-12-15T03:53:00+00:00"
+        },
         {
           "title": "Alexander Dobrindt macht bei Gesetz gegen Vergesellschaftung Tempo",
           "url": "https://www.spiegel.de/politik/alexander-dobrindt-macht-bei-gesetz-gegen-vergesellschaftung-tempo-a-a94f80a7-2155-4d54-8a86-9db917e67dbd",
@@ -45,24 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/5e741c78-a698-4e23-aa98-6ff50f52d455_w1200_r1.778_fpx54.66_fpy49.99.jpg",
           "published": "2026-12-15T00:03:00+00:00"
-        },
-        {
-          "title": "G20-Gipfel in Miami: Wladimir Putin und Europäer durchkreuzen Trumps Pläne",
-          "url": "https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127",
-          "summary": "Donald Trump wollte Russlands Krieg gegen die Ukraine eigentlich aus seinem Protz-Gipfel in Florida heraushalten. Dass es ganz anders kam, hat vor allem mit dem per Video zugeschalteten Kremlchef zu tun.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/1b36902c-0df8-4d7e-a9f1-95d1309aab40_w1200_r1.778_fpx33.34_fpy50.jpg",
-          "published": "2026-12-14T20:28:00+00:00"
-        },
-        {
-          "title": "Nvidia: Interne Kontrollmängel rücken Wirtschaftsprüfer PwC in den Fokus",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus-a-2b3192d5-14cb-44ea-83da-b9d2ef210d1a",
-          "summary": "Weil die internen Kontrollen bei Nvidia nicht funktionierten, wachsen die Zweifel an den Bilanzen des Chipherstellers. Und damit auch am Wirtschaftsprüfer PwC.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a3e75e80-afaf-4c9a-abf7-ae1088c84507_w1200_r1.778_fpx51_fpy81.jpg",
-          "published": "2026-12-14T17:23:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
-          "summary": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
+          "title": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
+          "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+          "summary": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/8bdcd650-ad33-46b2-98bc-e7f89c060c2e/AAABonbdbWY/AAABnSSvrFg/16x9-big/kuba-384.jpg?width=1280",
-          "published": "2026-12-15T00:55:31+00:00"
+          "image": "https://images.tagesschau.de/image/36206e0c-5954-40fd-9a27-dfecc6052d0a/AAABondlKAQ/AAABnSSvrFg/16x9-big/venezuela-1202.jpg?width=1280",
+          "published": "2026-12-15T04:05:18+00:00"
         },
         {
-          "title": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö",
-          "url": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
-          "summary": "In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram.",
+          "title": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
+          "summary": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/44d957a8-afb7-46b8-ab2e-ea154c02bd91/AAABonbIpYg/AAABnSSvrFg/16x9-big/synagoge-koeln-102.jpg?width=1280",
-          "published": "2026-12-14T23:33:22+00:00"
+          "image": "https://images.tagesschau.de/image/cd8275c8-7c86-4e93-ace5-4e2d3b6d2262/AAABonX8DL0/AAABnSSvrFg/16x9-big/autobahn-558.jpg?width=1280",
+          "published": "2026-12-15T02:42:52+00:00"
         },
         {
-          "title": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
-          "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
-          "summary": "Sein Engagement für den Regenwald machte ihn weltbekannt. Indigenen-Anführer Raoni Metuktire traf Päpste, Monarchen und legte sich mit manchem Politiker an. Nun starb er im Alter von 94 Jahren.",
+          "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+          "summary": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/da6aa277-3422-4065-8255-e8f5d5144b92/AAABonY1-yA/AAABnSSvrFg/16x9-big/metuktire-100.jpg?width=1280",
-          "published": "2026-12-14T20:17:57+00:00"
+          "image": "https://images.tagesschau.de/image/c1b5f025-9390-4836-9693-b416d818541f/AAABondFqRc/AAABnSSvrFg/16x9-big/g20-modi-100.jpg?width=1280",
+          "published": "2026-12-15T01:58:05+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Bundespolitik: Bundestagspolizei soll mehr Kompetenzen bekommen",
-          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-bundestag-sicherheit-li.3587609",
-          "summary": "Drohnen abwehren, Besucher genauer überprüfen, Extremisten fernhalten: SPD und Union wollen das Bundestagsgebäude in Berlin besser schützen.\nDrohnen abwehren, Besucher besser überprüfen, Extremisten fernhalten: SPD und Union wollen die Befugnisse der Bundestagspolizei erweitern.",
+          "title": "Bundespolitik: Dobrindt will Enteignung von Wohnungen per Bundesgesetz erschweren",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-enteignungen-wohneigentum-dobrindt-li.3587609",
+          "summary": "Der Bundesinnenminister will laut einem Zeitungsbericht die Enteignung privater Mietwohnungsbestände durch die Bundesländer künftig per Bundesgesetz unterbinden.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/14/8449765d-ed0b-4906-ae03-97a19c37d30f.jpg?q=60&fm=webp&width=1200&rect=0%2C217%2C4000%2C2250",
-          "published": "2026-12-14T19:40:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/03/2ae36ce0-d861-4b8c-b81c-21be406ea6a9.jpg?q=60&fm=webp&width=1200&rect=0%2C188%2C4000%2C2250",
+          "published": "2026-12-15T04:55:15+00:00"
         },
         {
-          "title": "Design: Penunzen und Piepmätze",
-          "url": "https://www.sueddeutsche.de/kultur/neue-geldscheine-euro-design-voegel-wann-zentralbank-li.3596047",
-          "summary": "Euro-Scheine sollen bald anders aussehen: In einer Bürgerbefragung hat sich ein Design durchgesetzt, das Vögel, Flüsse und Gebäude hoher EU-Institutionen zeigt.",
+          "title": "USA: Merz nimmt sich Russlands Außenminister vor – Trump: „Stärkste Rede bei G-20-Gipfel“",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-putin-g20-gipfel-lawrow-merz-li.3593852",
+          "summary": "Der russische Präsident leugnet beim G-20-Gipfel per Videoschalte die Invasion der Ukraine. Der Bundeskanzler richtet anschließend deutliche Worte an Russland. Der US-Präsident lobt Merz’ Auftritt.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/14/84ae7f81-b178-49c4-b059-e05ab10e3fe5.jpg?q=60&fm=webp&width=1200&rect=0%2C96%2C4000%2C2250",
-          "published": "2026-12-14T19:10:55+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/14/fdc97eaa-fa57-4cfe-9d6d-2aed8aa38188.jpg?q=60&fm=webp&width=1200&rect=0%2C137%2C2672%2C1503",
+          "published": "2026-12-15T04:01:24+00:00"
         },
         {
-          "title": "Podcast „Und nun zum Sport“: Krise bei den Bayern: Warum der Kompany-Fußball an Grenzen stößt",
-          "url": "https://www.sueddeutsche.de/sport/fc-bayern-podcast-krise-und-nun-zum-sport-li.3595678",
-          "summary": "Durch das 1:3 gegen Hoffenheim rutschen die Münchner auf Platz vier der Bundesliga ab. Die vielen Ausfälle plagen das Team – aber es gibt noch weitere Gründe für die aktuell bedenkliche Lage.\nMit dem 1:3 gegen Hoffenheim rutschen die Münchner auf Platz vier der Bundesliga ab.",
+          "title": "G 20: „Wie viele Soldaten wollen Sie denn noch opfern für diesen Krieg?“",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-friedrich-merz-sergej-lawrow-wladimir-putin-eu-wolodimir-selenskij-li.3596288",
+          "summary": "An Tag eins des G-20-Gipfels in Florida wird mehr als von Donald Trump geplant über Russlands Krieg in der Ukraine gesprochen. Nach Wladimir Putins Video-Beitrag findet besonders Friedrich Merz deutliche Worte.\nBeim G-20-Gipfels wird viel über Russlands Krieg in der Ukraine …",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2025/03/12/0afd3006-5fca-48c8-8ca9-4264ae6d9876.jpeg?q=60&fm=webp&width=1200&rect=0%2C0%2C2560%2C1440",
-          "published": "2026-12-14T16:23:39+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/15/29771206-7bb3-44bd-a002-ae78821eed35.jpg?q=60&fm=webp&width=1200&rect=0%2C143%2C4000%2C2250",
+          "published": "2026-12-15T02:52:35+00:00"
         }
       ]
     }
