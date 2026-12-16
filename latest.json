@@ -1,42 +1,60 @@
 {
-  "generated": "2026-12-16T01:17:18.201449+00:00",
-  "timestamp": "16.12.2026, 02:17:18",
+  "generated": "2026-12-16T05:17:04.794336+00:00",
+  "timestamp": "16.12.2026, 06:17:04",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
+          "title": "Berufliche Neuorientierung: 1000 Euro weniger im Monat, aber glücklich",
+          "url": "https://www.faz.net/aktuell/finanzen/weniger-gehalt-mehr-sinn-drei-menschen-erzaehlen-vom-berufsneustart-accg-201754887.html",
+          "summary": "Viele Menschen fangen mitten im Berufsleben noch mal ganz was Neues an. Drei Wechsler haben uns erzählt, wie sich das auf ihr Gehalt ausgewirkt hat.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/f21bf34552e4/w8124h4244x0y588o/202603/43601.0.1921976594/manche-traeumen-sogar-davon.webp",
+          "published": "2026-12-16T04:49:34+00:00"
+        },
+        {
+          "title": "F.A.Z. Frühdenker: Wer wird die SPD an Schwesigs Seite führen?",
+          "url": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-wird-die-spd-an-schwesigs-seite-fuehren-faz-fruehdenker-201779465.html",
+          "summary": "AfD und BSW beschließen in Sachsen-Anhalt wohl die Kündigung der Rundfunkstaatsverträge. Manuela Schwesig schlägt der SPD vor, wer neben ihr die Partei führen soll. Und den Führerschein gibt es ab heute auch digital.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/684d8dfd7108/w4878h2548x740y1384o/202612/ed17b51a-3a94-4f5a-8890-eaab37231a0a/manuela-schwesig-spd.webp",
+          "published": "2026-12-16T04:46:36+00:00"
+        },
+        {
           "title": "Liveblog Ukrainekrieg: Trump spricht Selenskyj Friedenswillen ab und fordert Neuwahlen",
           "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-trump-spricht-selenskyj-friedenswillen-ab-und-fordert-neuwahlen-faz-110683325.html",
-          "summary": "Trump: Putin hingegen sei zu einer Einigung bereit +++ Ukraine und Russland tauschen 1000 Kriegsgefangene aus +++ UN-Kommission wirft Russland Verbrechen gegen die Menschlichkeit vor +++ alle Neuigkeiten im Liveblog",
+          "summary": "Trump: Putin hingegen sei zu einer Einigung bereit +++ Ukraine und Russland tauschen 1000 Kriegsgefangene aus +++ Merz zollt Selenskyj Respekt für Rückzugs-Angebot bei Kriegsende +++ alle Neuigkeiten im Liveblog\nTrump: Putin hingegen sei zu einer Einigung bereit +++ Ukraine und …",
           "source": "FAZ",
           "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/e52df7aec77f/w3196h1669x0y231o/202612/98cf3931-1b01-4108-bcb3-3c1fc06bb5d2/us-praesident-donald-trump-hat.webp",
-          "published": "2026-12-16T00:33:19+00:00"
-        },
-        {
-          "title": "USA unter Trump: Merz reagiert auf Lawrows Nazi-Vorwürfe gegen die Ukraine",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-merz-reagiert-auf-lawrows-nazi-vorwuerfe-gegen-die-ukraine-faz-19444916.html",
-          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nLawrow: Selenskyj ist Anführer eines „Naziregimes“+++ Trump über Friedensschluss: „Könnte zehn Minuten dauern“ +++ alle Neuigkeiten im Liveblog",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/88cb03968649/w6144h3210x0y564o/202612/c5718068-23c7-47f6-ac70-45e0010176cf/der-russische-aussenminister.webp",
-          "published": "2026-12-15T21:49:01+00:00"
-        },
-        {
-          "title": "Wegen neuer Raketen: Nordkorea droht Japan mit seinen Nuklearstreitkräften",
-          "url": "https://www.faz.net/aktuell/politik/ausland/wegen-neuen-raketen-nordkorea-droht-japan-mit-seinen-nuklearstreitkraeften-201776982.html",
-          "summary": "Nach der Stationierung von Hyperschallraketen auf der Insel Hokkaido droht Pjöngjang mit seinen Nuklearstreitkräften. Auch Russland und China reagieren scharf.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/e3d546742dd8/w5118h2674x0y464o/202612/9730a7bf-c14c-4f1a-a7b2-82c98f69133f/von-solchen-fahrzeugen-kann.webp",
-          "published": "2026-12-15T20:59:47+00:00"
+          "published": "2026-12-16T04:24:23+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "News: EU-Freihandelsabkommen mit Indien, SPD sucht nach Doppelspitze, Bundeswehr soll Frühwarnsatelliten bekommen",
+          "url": "https://www.spiegel.de/politik/deutschland/news-eu-freihandelsabkommen-mit-indien-spd-sucht-nach-doppelspitze-bundeswehr-soll-fruehwarnsatelliten-bekommen-a-be41c798-6b18-4d1a-909b-40fd6c214b7c",
+          "summary": "Die EU unterzeichnet ein Freihandelsabkommen mit Indien. Die SPD sucht weiter nach einer Spitze neben Manuela Schwesig. Und die Bundeswehr soll zwei Satelliten zur Früherkennung von Raketenangriffen bekommen. Das ist die Lage am Mittwochmorgen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/e30fc1bd-d4d7-4c64-94e8-d9fd74500209_w1200_r1.778_fpx45_fpy25.jpg",
+          "published": "2026-12-16T04:30:00+00:00"
+        },
+        {
+          "title": "G20-Gipfel in den USA: Friedrich Merz nennt Wladimir Putins Auftritt schwach",
+          "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-friedrich-merz-nennt-wladimir-putins-auftritt-schwach-a-146f0716-6034-4ad0-800a-d0c5b00a41b1",
+          "summary": "Nach zwei Gipfeltagen in Miami zieht Bundeskanzler Friedrich Merz Bilanz: Er reagiert auf Kritik aus Moskau und relativiert die G20-Erklärung. Außerdem verrät er, was er von Donald Trumps Luxusanwesen Mar-a-Lago hält.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/03ed69a6-0600-4ae0-958b-5293727e1c5d_w1200_r1.778_fpx56_fpy40.jpg",
+          "published": "2026-12-16T01:21:00+00:00"
+        },
         {
           "title": "Minnesota: ICE-Beamter wegen Tötung von Alex Pretti angeklagt",
           "url": "https://www.spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5",
@@ -45,24 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/1be24445-20b9-4fdc-a202-24974de7e1de_w1200_r1.778_fpx30_fpy44.95.jpg",
           "published": "2026-12-15T23:59:00+00:00"
-        },
-        {
-          "title": "Mathias Döpfner: Ex-»Guardian«-Chef kritisiert offensichtliche Interessenkonflikte",
-          "url": "https://www.spiegel.de/kultur/mathias-doepfner-ex-guardian-chef-kritisiert-offensichtliche-interessenkonflikte-a-1f09004c-2e75-4a45-8608-f1ae8bd102b3",
-          "summary": "Der frühere »Guardian«-Chefredakteur Alan Rusbridger hat Mathias Döpfner porträtiert – in epischer Länge. Hier erklärt er, was Medienmogule wie den Axel-Springer-Chef gefährlich macht.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/9885a76f-9af9-46f7-8fb0-30d796ab0043_w1200_r1.778_fpx48.69_fpy54.99.jpg",
-          "published": "2026-12-15T19:52:00+00:00"
-        },
-        {
-          "title": "G20-Gipfel: Friedrich Merz findet klare Worte zu Russlands Angriffskrieg",
-          "url": "https://www.spiegel.de/politik/g20-gipfel-friedrich-merz-findet-klare-worte-zu-russlands-angriffskrieg-a-0be0e8af-125b-4feb-bb73-740f2978a657",
-          "summary": "Rüffel für Russland: In Florida fand der Kanzler Worte, die international auf Anerkennung stießen. Was kann Friedrich Merz vom G20-Gipfel mit nach Hause nehmen? Eindrücke von SPIEGEL-Redakteurin Marina Kormbaki.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/53696494-9b2f-4627-b4dc-eff60b4f58d9_w1200_r1.778_fpx47_fpy41.jpg",
-          "published": "2026-12-15T17:31:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-          "summary": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+          "title": "Sachsen-Anhalt: Worum es beim AfD-Antrag zu Medien geht",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html",
+          "summary": "Die AfD-Fraktion in Sachsen-Anhalt beantragt, dass Ministerpräsident Siegmund sieben medienrechtliche Staatsverträge kündigen soll. Was ist damit gemeint und welche Auswirkungen hätte der Beschluss? Von Frank Bräutigam.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/0d67a1c1-7f94-4122-8b52-299825748dc2/AAABonwntVM/AAABnSSvrFg/16x9-big/kiew-angriffe-bushaltestelle-100.jpg?width=1280",
-          "published": "2026-12-16T00:26:08+00:00"
+          "image": "https://images.tagesschau.de/image/7774b2f1-b0c0-4081-84f3-c1392768d0c1/AAABolATqzI/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-386.jpg?width=1280",
+          "published": "2026-12-16T04:05:40+00:00"
         },
         {
-          "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
-          "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
-          "summary": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
+          "title": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+          "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
+          "summary": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntopp.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/1cc5e4f3-725b-4c59-ae32-2cc4dd4db011/AAABont4vKc/AAABnSSvrFg/16x9-big/g20-gipfel-172.jpg?width=1280",
-          "published": "2026-12-15T21:41:20+00:00"
+          "image": "https://images.tagesschau.de/image/7542c80b-47cc-4442-be75-91b3e5531272/AAABonynEcI/AAABnSSvrFg/16x9-big/alex-pretti-100.jpg?width=1280",
+          "published": "2026-12-16T03:55:34+00:00"
         },
         {
-          "title": "Breite Kritik an Siegmunds Regierungserklärung",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html",
-          "summary": "Mit seiner Regierungserklärung hat Ministerpräsident Siegmund den Kurs der AfD für Sachsen-Anhalt vorgeben. Vor allem an den Plänen zur Migration gibt es breite Kritik. Und auch die Medienpolitik stößt auf heftigen Widerspruch.",
+          "title": "Kuba will mehr als 700 Gefangene begnadigen",
+          "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+          "summary": "Anlässlich des Weihnachtsfestes will Kuba mehr als 700 Menschen vorzeitig aus der Haft entlassen. Offen bleibt, ob politische Gefangene darunter sind. Laut Menschenrechtsorganisationen sitzen Hunderte Menschen aus politischen Gründen in Haft.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/14ca948c-d625-447d-bd9d-36852f556ca0/AAABontq2KE/AAABnSSvrFg/16x9-big/afd-fraktion-magdeburg-100.jpg?width=1280",
-          "published": "2026-12-15T20:31:04+00:00"
+          "image": "https://images.tagesschau.de/image/c57bd53d-e4a9-475a-a1bf-97b02770bd69/AAABony5rS4/AAABnSSvrFg/16x9-big/kuba-kapitol-100.jpg?width=1280",
+          "published": "2026-12-16T02:50:42+00:00"
         }
       ]
     },
@@ -134,6 +134,15 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Wagenknecht bei „Lanz“: Wer ist gefährlicher für Deutschland, Merz oder Putin?",
+          "url": "https://www.sueddeutsche.de/medien/lanz-zdf-oeffentlich-rechtliche-putin-g-20-krieg-bsw-ukraine-afd-sachsen-anhalt-li.3596893",
+          "summary": "Sahra Wagenknecht will sich bei der Frage von Markus Lanz nicht festlegen. Immerhin stellt sie klar: Sie sitze hier nicht für die AfD. Man hätte das manchmal glatt vergessen können.\nSahra Wagenknecht will sich bei der Frage nicht festlegen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/16/a1a7fc68-4ac4-4b08-bcb0-603adb1a78bb.jpg?q=60&fm=webp&width=1200&rect=168%2C199%2C3584%2C2016",
+          "published": "2026-12-16T02:16:21+00:00"
+        },
+        {
           "title": "USA: Kanzler Merz nennt Auftritt von Putin „ziemlich schwach“",
           "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-merz-putin-g20-gipfel-russland-li.3593852",
           "summary": "Bei der Pressekonferenz zum G-20-Gipfel sieht Friedrich Merz Russland weiter isoliert. Der Auftritt des russischen Präsidenten habe einen anderen Eindruck hinterlassen als noch vor zwei, drei Jahren.",
@@ -145,20 +154,11 @@
         {
           "title": "Krieg in der Ukraine: Selenskij bietet Amtsverzicht bei Kriegsende an",
           "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-kaliningrad-litauen-li.3585810",
-          "summary": "Der ukrainische Präsident Wolodimir Selenskij ist nach eigenen Worten bereit, sein Amt abzugeben - falls Russland den Kampf beendet. Litauens Präsident weist Angaben aus Kiew zu russischen Aufrüstungsplänen in Kaliningrad zurück.",
+          "summary": "Der ukrainische Präsident Wolodimir Selenskij ist nach eigenen Worten bereit, sein Amt abzugeben – falls Russland den Kampf beendet. Litauens Präsident weist Angaben aus Kiew zu russischen Aufrüstungsplänen in Kaliningrad zurück.\nDer ukrainische Präsident Wolodimir Selenskij ist …",
           "source": "SZ",
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/15/0eb7af74-9e68-45e7-a36d-04b55251ef58.jpg?q=60&fm=webp&width=1200&rect=0%2C245%2C4000%2C2250",
           "published": "2026-12-15T21:31:40+00:00"
-        },
-        {
-          "title": "Film: „Das geträumte Abenteuer“ auf Oscar-Shortlist",
-          "url": "https://www.sueddeutsche.de/medien/das-getraeumte-abenteuer-valeska-grisebach-oscars-bulgarien-international-feature-film-li.3596950",
-          "summary": "Der Film der in Berlin lebenden Regisseurin Valeska Grisebach spielt in einer bulgarischen Grenzregion.\nDer Film der in Berlin lebenden Regisseurin Valeska Grisebach hat es auf die Oscar-Shortlist geschafft – eingereicht von Bulgarien.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/15/bffb6840-2540-49cb-8914-4ed5c60cb9ee.jpg?q=60&fm=webp&width=1200&rect=0%2C190%2C3648%2C2052",
-          "published": "2026-12-15T19:50:20+00:00"
         }
       ]
     }
