@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:17:16.340233+00:00",
-  "timestamp": "16.12.2026, 22:17:16",
+  "generated": "2026-12-17T01:15:38.022761+00:00",
+  "timestamp": "17.12.2026, 02:15:38",
   "news": [
     {
       "source": "FAZ",
@@ -38,6 +38,24 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Ukraine: Wolodymyr Selenskyj wirft Donald Trump Parteinahme für Russland vor",
+          "url": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-wirft-donald-trump-parteinahme-fuer-russland-vor-a-54baab65-2fd1-4a4c-bf4e-ffd1163494d0",
+          "summary": "Gerade erst hat der US-Präsident der angegriffenen Ukraine den Willen zum Frieden abgesprochen. Das will Wolodymyr Selenskyj so nicht stehen lassen: Er kontert Donald Trumps absurden Vorwurf mit deutlichen Worten.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/519e6ef5-bf2c-4422-9b17-3668af9e64f0_w1200_r1.778_fpx41_fpy46.jpg",
+          "published": "2026-12-17T00:55:00+00:00"
+        },
+        {
+          "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+          "url": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b",
+          "summary": "Weil KI-Funktionen in seine Suchmaschine für Schulen integriert waren, muss Google in den USA eine Rekordstrafe zahlen. Die KI-Technologie als solche war dabei laut US-Regierung gar nicht das Problem.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/70ea4508-4ba1-47dd-a3a7-09bc997847fa_w1200_r1.778_fpx48.66_fpy54.99.jpg",
+          "published": "2026-12-16T23:53:00+00:00"
+        },
+        {
           "title": "SPD: Machtkampf um Hubertus Heil als Co-Parteichef belastet Partei",
           "url": "https://www.spiegel.de/politik/spd-machtkampf-um-hubertus-heil-als-co-parteichef-belastet-partei-a-082530cf-676d-480e-b3dd-d6d91051a62f",
           "summary": "Hubertus Heil hat es geschafft: Die SPD-Gremien schlagen ihn einstimmig als Co-Vorsitzenden an der Seite von Manuela Schwesig vor. Vorausgegangen ist ein erbitterter Machtkampf, der die Partei noch lange beschäftigen wird.",
@@ -45,24 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/5bfa9a8b-a4bd-40d8-81e7-fa6fbcbb4bb1_w1200_r1.778_fpx59_fpy43.jpg",
           "published": "2026-12-16T19:30:00+00:00"
-        },
-        {
-          "title": "Hohe Gaspreise: Müssen ärmere Haushalte die Heizung zurückdrehen?",
-          "url": "https://www.spiegel.de/wirtschaft/soziales/hohe-gaspreise-muessen-aermere-haushalte-die-heizung-zurueckdrehen-a-ca37888d-3ad8-4fc2-b226-f5074d273122",
-          "summary": "Im Fall eines kalten Winters könnte Gas so teuer werden, dass ärmere Kunden den Verbrauch deutlich drosseln müssen. Das hat das Wirtschaftsministerium jetzt eingeräumt.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a0b06b37-3b0c-4b16-865f-160ebdd40b98_w1200_r1.778_fpx44.99_fpy50.jpg",
-          "published": "2026-12-16T19:30:00+00:00"
-        },
-        {
-          "title": "Sachsen-Anhalt: Stehen die Frauenhäuser wegen der Haushaltssperre vor dem Aus?",
-          "url": "https://www.spiegel.de/panorama/sachsen-anhalt-stehen-die-frauenhaeuser-wegen-der-haushaltssperre-vor-dem-aus-a-3b4e89aa-db44-47d3-908b-9fd47feb519e",
-          "summary": "Wegen einer Haushaltssperre sind die 19 Frauenhäuser in Sachsen-Anhalt zum neuen Jahr gefährdet. Nun stellt der AfD-Sozialminister eine Finanzierung in Aussicht, doch die Debatte sorgt für viel Unruhe.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/552e14f5-1bc3-4d70-9dcb-fa386c748376_w1200_r1.778_fpx50_fpy37.jpg",
-          "published": "2026-12-16T18:28:00+00:00"
         }
       ]
     },
@@ -70,37 +70,46 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "UN-Soldaten bei israelischem Beschuss getötet",
-          "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-          "summary": "In Syrien sind zwei UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
+          "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+          "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+          "summary": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/1c79ce08-0812-4b7b-803c-ede9632c2b57/AAABon_3pRU/AAABnSSvrFg/16x9-big/un-golanhoehen-100.jpg?width=1280",
-          "published": "2026-12-16T19:32:00+00:00"
+          "image": "https://images.tagesschau.de/image/5d0436ff-432f-49cc-91e6-5fea85ce10f1/AAABooFj0Pg/AAABnSSvrFg/16x9-big/guterres-372.jpg?width=1280",
+          "published": "2026-12-17T00:40:22+00:00"
         },
         {
-          "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-          "summary": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+          "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+          "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+          "summary": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch die Bestimmung eines Nachfolgers für das höchste Diplomatenamt der Welt will nicht gelingen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/aa8372bc-f274-488a-b869-45822110a775/AAABm2_kr88/AAABnSSvrFg/16x9-big/putin-1432.jpg?width=1280",
-          "published": "2026-12-16T18:37:22+00:00"
+          "image": "https://images.tagesschau.de/image/fe83c0a6-6f83-4751-824f-8513ada7ca81/AAABooFFI1M/AAABnSSvrFg/16x9-big/un-generalsekretaer-120.jpg?width=1280",
+          "published": "2026-12-17T00:12:23+00:00"
         },
         {
-          "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-          "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-          "summary": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
+          "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+          "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+          "summary": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/b7b8fe48-20f4-473b-9662-d5b0dcd1e7ce/AAABon_nhFc/AAABnSSvrFg/16x9-big/kolinka-gedenken-100.jpg?width=1280",
-          "published": "2026-12-16T17:43:45+00:00"
+          "image": "https://images.tagesschau.de/image/73caf244-5f2a-458f-9fd0-9be76a3603d5/AAABohxA2Y0/AAABnSSvrFg/16x9-big/de-cos-106.jpg?width=1280",
+          "published": "2026-12-16T23:29:23+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Wie Künstliche Intelligenz alkoholfreien Drinks den fehlenden Körper zurückgibt",
+          "url": "https://www.telepolis.de/article/Wie-Kuenstliche-Intelligenz-alkoholfreien-Drinks-den-fehlenden-Koerper-zurueckgibt-11563196.html",
+          "summary": "Forscher aus Leuven fanden per KI heraus, was Alkoholfreiem fehlt. Ein Gin Tonic ließ sich kaum noch vom Original unterscheiden. Doch warum scheitert das Bier?",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/7/1/shutterstock_2665355023-65922ba593b2e5ec.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-16T23:00:00+00:00"
+        },
         {
           "title": "Ukraine-Kredit: Deutschland drohen 480 bis 625 Millionen Euro Zinsen im Jahr",
           "url": "https://www.telepolis.de/article/Ukraine-Kredit-Deutschland-drohen-480-bis-625-Millionen-Euro-Zinsen-im-Jahr-11563164.html",
@@ -118,15 +127,6 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/7/7/Ariane_6_upper_stage_on_DLR_P5.2_test_stand_03-7c9c15894017ef85.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-16T13:00:00+00:00"
-        },
-        {
-          "title": "Wohngeld-Nullrunde: Was sie Mieter kostet und was der Staat spart",
-          "url": "https://www.telepolis.de/article/Wohngeld-Nullrunde-Was-sie-Mieter-kostet-und-was-der-Staat-spart-11562801.html",
-          "summary": "Mit dem nächsten Bescheid könnte eine Rentnerin ihr Wohngeld verlieren, obwohl sie kaum mehr Geld als bisher hat. Drei Haushalte im Rechentest.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/6/6/wohngeld-2027-rentnerin-bescheid-2d5605ad8876b407.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-16T11:00:00+00:00"
         }
       ]
     },
