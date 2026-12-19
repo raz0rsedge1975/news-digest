@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T01:16:47.818897+00:00",
-  "timestamp": "19.12.2026, 02:16:47",
+  "generated": "2026-12-19T05:16:29.510435+00:00",
+  "timestamp": "19.12.2026, 06:16:29",
   "news": [
     {
       "source": "FAZ",
@@ -8,11 +8,20 @@
         {
           "title": "Deutsche Bahn: Zwei Menschen sterben bei ICE-Unfall nahe Potsdam",
           "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/zwei-tote-bei-ice-unfall-in-brandenburg-accg-201790912.html",
-          "summary": "Ein ICE der Deutschen Bahn ist an einem Bahnübergang mit einem Auto zusammengestoßen. Zwei Insassen des Wagens wurden getötet.",
+          "summary": "Ein ICE der Deutschen Bahn ist an einem Bahnübergang mit einem Auto zusammengestoßen. Zwei Insassen des Wagens wurden getötet. Die Zugstrecke wurde gesperrt.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/9912b155a92b/w6103h3188x20y122o/202612/f40e0283-ee6c-4813-91b0-dda46f294ef5/ein-ice-faehrt-in-richtung.webp",
-          "published": "2026-12-19T00:34:05+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/bd2df6e27f1a/w2768h1446x0y270o/202612/c32ff557-59c0-4c46-a60d-1a8628fa4997/ein-beschaedigter-ice-nach-dem.webp",
+          "published": "2026-12-19T02:57:44+00:00"
+        },
+        {
+          "title": "Liveblog Ukrainekrieg: Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-schroeder-verlaesst-aufsichtsrat-in-russland-wegen-sanktionen-faz-110683325.html",
+          "summary": "Ein Kapitän wird nach dem Ausbruch eines Feuers vermisst +++ Gerhard Schröder verlässt Aufsichtsrat in Russland wegen Sanktionen +++ Krim-Brücke zwischenzeitlich für Verkehr gesperrt +++ alle Neuigkeiten im Liveblog",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/58e55a5b72bb/w3477h1816x14y70o/202612/02978da0-6474-4065-b8a1-e67ee09b8642/retter-versuchen-einen-brand.webp",
+          "published": "2026-12-19T00:52:43+00:00"
         },
         {
           "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
@@ -22,15 +31,6 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/3c38206cb873/w3000h1567x0y222o/202612/d30a7815-03e6-4099-8197-0cbcad1d62e6/luigi-mangione-bei-einer-der.webp",
           "published": "2026-12-18T21:31:29+00:00"
-        },
-        {
-          "title": "2:0 gegen Bremen: Dem FC Bayern gelingt ein versöhnlicher Jahresabschluss",
-          "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/der-fc-bayern-muenchen-besiegt-werder-bremen-in-der-bundesliga-201723676.html",
-          "summary": "Nach turbulenten Wochen zeigen die Bayern gegen Werder Bremen gerade in der ersten Halbzeit eine starke Reaktion. Ein Stürmer trifft dabei erstmals seit zwei Monaten wieder.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/e8574c339751/w4579h2392x0y293o/202612/e17ebe8a-1ca5-4287-904d-ceece9d927cc/luis-diaz-rechts-eroeffnete.webp",
-          "published": "2026-12-18T21:29:26+00:00"
         }
       ]
     },
@@ -38,13 +38,22 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
-          "url": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05",
-          "summary": "Luigi Mangione erschoss 2024 UnitedHealthcare-Chef Brian Thompson. Nun hat ein Gericht in New York den 28-Jährigen zu einer Gesamtgefängnisstrafe von 425 Monaten verurteilt. Ein Urteil in einem zweiten Prozess steht noch aus.",
+          "title": "News: Zehn Jahre Terroranschlag Breitscheidplatz, Aiwanger-Nachfolge bei Freien Wählern, Alkoholkonsum, Manuela Schwesig",
+          "url": "https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7",
+          "summary": "Der Terroranschlag am Berliner Breitscheidplatz jährt sich zum zehnten Mal. Wer tritt bei den Freien Wählern die Aiwanger-Nachfolge an? Die Deutschen trinken etwas weniger. Das ist die Lage am Samstagmorgen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/8b5ad44c-098c-4f4b-88d9-10d8b57b855b_w1200_r1.778_fpx57_fpy52.jpg",
-          "published": "2026-12-18T21:36:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/dd17189a-707c-4b57-af32-bf59855d3d25_w1200_r1.778_fpx28.09_fpy49.93.png",
+          "published": "2026-12-19T05:03:00+00:00"
+        },
+        {
+          "title": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
+          "url": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3",
+          "summary": "Kaum hat die Schwarz-rote Koalition die Regeln für die Teilkrankschreibung festgelegt, gibt es heftige Kritik von den Hausärzten. Ein Funktionär spricht von »Formular-Wahnsinn«.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/0e77252c-7d35-4710-9689-fa96b4fe5def_w1200_r1.778_fpx58.03_fpy54.98.jpg",
+          "published": "2026-12-19T04:16:00+00:00"
         },
         {
           "title": "Robert Habeck: »Trump und Putin - Holy Shit, das war doch gar nicht vorgesehen«",
@@ -54,21 +63,30 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/02f8367b-68f3-46fc-9f14-1a6754ed82f1_w1200_r1.778_fpx53_fpy41.jpg",
           "published": "2026-12-18T20:30:00+00:00"
-        },
-        {
-          "title": "AfD: Wie bekämpft man Rechtspopulisten? Polen hat es vorgemacht",
-          "url": "https://www.spiegel.de/ausland/afd-wie-bekaempft-man-rechtspopulisten-polen-hat-es-vorgemacht-a-6703906d-7eb8-40d3-8411-8998156c83dd",
-          "summary": "Die Aktivistin Dominika Lasota hat in Polen gegen die rechte PiS-Regierung demonstriert, bis die abgewählt wurde. Hier erklärt sie, was sich bewährt hat – und welche Protestform sie nicht für sinnvoll hält.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b6b1f091-c18f-449c-b3bf-cfdc0648c675_w1200_r1.778_fpx60.1_fpy50.jpg",
-          "published": "2026-12-18T19:14:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+          "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+          "summary": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier, K. Moeck.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/b421c218-3d84-491a-a503-f8a7659bd6fe/AAABooqaN8o/AAABnSSvrFg/16x9-big/breitscheidplatz-156.jpg?width=1280",
+          "published": "2026-12-19T04:00:25+00:00"
+        },
+        {
+          "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+          "summary": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/8573ee3d-d604-4537-9f8d-c76da2250e8c/AAABooxgx0I/AAABnSSvrFg/16x9-big/ice-brandenburg-100.jpg?width=1280",
+          "published": "2026-12-19T03:31:37+00:00"
+        },
         {
           "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
           "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
@@ -77,24 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1280",
           "published": "2026-12-19T01:06:33+00:00"
-        },
-        {
-          "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-          "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/d028ea39-d8a7-4fb5-9eea-e7bcdbec369d/AAABoosGW4s/AAABnSSvrFg/16x9-big/sendungsbild-1845168.jpg?width=1280",
-          "published": "2026-12-18T23:02:23+00:00"
-        },
-        {
-          "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-          "summary": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1280",
-          "published": "2026-12-18T19:25:47+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "FC Bayern in der Einzelkritik: Luis Díaz spielt wieder wie Luis Díaz",
-          "url": "https://www.sueddeutsche.de/sport/bayern-werder-einzelkritik-diaz-upamecano-li.3598726",
-          "summary": "Der Kolumbianer wirkt wie ein Winterzugang, Dayot Upamecano erfüllt seine Kapitänsrolle und Michael Olise sehnt die Weihnachtspause herbei. Die Bayern in der Einzelkritik.",
+          "title": "Krieg in der Ukraine: Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-angriffe-rumaenien-li.3597521",
+          "summary": "Zum wiederholten Mal werden Angriffe im Schwarzen Meer gemeldet. Nun sollen gleich drei Schiffe getroffen worden sein. Das rumänische Außenministerium spricht von einer „unverantwortliche Eskalation“.\nGleich drei Schiffe sollen im Schwarzen Meer getroffen worden sein.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/18/e26047f0-609c-43e4-b1ac-1cdafa88f1a6.jpg?q=60&fm=webp&width=1200&rect=56%2C628%2C3081%2C1733",
-          "published": "2026-12-18T22:06:37+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/19/f0da2727-20cc-44d6-b222-24034265b077.jpg?q=60&fm=webp&width=1200&rect=0%2C417%2C4000%2C2250",
+          "published": "2026-12-19T04:21:50+00:00"
         },
         {
-          "title": "2:0 gegen Bremen: Selten war ein schnöder Sieg wertvoller für den FC Bayern",
-          "url": "https://www.sueddeutsche.de/sport/bayern-bremen-bundesliga-aktuell-li.3598724",
-          "summary": "Nach turbulenten Wochen gelingt den Münchnern gegen Werder Bremen ein versöhnlicher Abschluss. Luis Díaz und Dayot Upamecano entlassen den deutschen Meister halbwegs friedlich in die Weihnachtsferien.",
+          "title": "USA: Trump droht Südkorea mit Truppenabzug",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-epstein-suedkorea-li.3593852",
+          "summary": "Der US-Präsident beklagt bei einem Treffen beider Länder ein Handelsdefizit und hohe Kosten für US-Militärpräsenz in Südkorea. - Oklahoma verklagt als Folge des neuen Epstein-Gesetzes den US-Justizminister.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/18/1576858c-9992-4d25-8788-054b37f514a9.jpg?q=60&fm=webp&width=1200&rect=0%2C103%2C3310%2C1862",
-          "published": "2026-12-18T21:45:59+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/19/b8262373-f312-4d1e-813e-1b96d8cf2e41.jpg?q=60&fm=webp&width=1200&rect=0%2C275%2C4000%2C2250",
+          "published": "2026-12-19T03:44:36+00:00"
         },
         {
-          "title": "Prozess: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-          "url": "https://www.sueddeutsche.de/panorama/mangione-gericht-urteil-new-york-li.3598715",
-          "summary": "Wegen tödlicher Schüsse auf einen US-Versicherungschef verhängt ein New Yorker Gericht eine Gefängnisstrafe von 425 Monaten. Der 28-jährige Mangione bekannte sich zuvor schuldig.\nWegen tödlicher Schüsse auf einen US-Versicherungschef verhängte ein New Yorker Gericht eine …",
+          "title": "Jan Böhmermann: Es ist nicht leicht, ein Komiker zu sein in Deutschland",
+          "url": "https://www.sueddeutsche.de/medien/zdf-magazin-royale-letzte-sendung-boehmermann-kritik-li.3596584",
+          "summary": "Jan Böhmermann wurde über die Jahre überschattet von der Hassfigur, zu der er für so viele wurde. Die letzte Ausgabe des „ZDF Magazin Royale“ zeigt noch einmal seine großen Qualitäten als Entertainer.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/18/43ab70b6-0298-4e88-ace7-f467b37a45ed.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-18T21:41:56+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/18/dba09ee3-5f1e-4c4a-9a38-ccf43af6f7c1.jpg?q=60&fm=webp&width=1200&rect=273%2C447%2C2963%2C1667",
+          "published": "2026-12-19T01:22:18+00:00"
         }
       ]
     }
