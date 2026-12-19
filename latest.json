@@ -1,42 +1,51 @@
 {
-  "generated": "2026-12-18T21:17:19.240737+00:00",
-  "timestamp": "18.12.2026, 22:17:19",
+  "generated": "2026-12-19T01:16:47.818897+00:00",
+  "timestamp": "19.12.2026, 02:16:47",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Bootsmigranten: Was Senegals Jugend nach Europa treibt",
-          "url": "https://www.faz.net/aktuell/politik/ausland/bootsmigranten-was-senegals-jugend-nach-europa-treibt-201767609.html",
-          "summary": "Weder Wind, Wellen und harte Kontrollen halten junge Menschen in Senegal davon ab, Holzboote nach Europa zu besteigen. Viele von ihnen bezahlen mit dem Leben.",
+          "title": "Deutsche Bahn: Zwei Menschen sterben bei ICE-Unfall nahe Potsdam",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/zwei-tote-bei-ice-unfall-in-brandenburg-accg-201790912.html",
+          "summary": "Ein ICE der Deutschen Bahn ist an einem Bahnübergang mit einem Auto zusammengestoßen. Zwei Insassen des Wagens wurden getötet.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/6d34176b829b/w4032h2106x0y256o/202612/40083d5f-3350-4cfa-b787-19e00ca83535/cheikh-ist-auf-einer.webp",
-          "published": "2026-12-18T20:21:29+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/9912b155a92b/w6103h3188x20y122o/202612/f40e0283-ee6c-4813-91b0-dda46f294ef5/ein-ice-faehrt-in-richtung.webp",
+          "published": "2026-12-19T00:34:05+00:00"
         },
         {
-          "title": "Interview zum Advent: „Alle haben die krasseste Sehnsucht danach, dass es besser wird“",
-          "url": "https://www.faz.net/aktuell/gesellschaft/trends-nischen/weihnachten-allein-muss-das-traurig-sein-201773985.html",
-          "summary": "Muss Weihnachten allein traurig sein? Und warum gehört der Baum erst an Heiligabend ins Zimmer? Pfarrer Justus Geilhufe hat Antworten.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/5cc5dcaff6d6/w3000h1567x0y75o/202609/43601.0.2551094746/in-der-kirche-grossschirma.webp",
-          "published": "2026-12-18T19:15:17+00:00"
-        },
-        {
-          "title": "Gasmangel: Warum Irans Universitäten die Studentenwohnheime schließen",
-          "url": "https://www.faz.net/aktuell/politik/ausland/iran-schliesst-wegen-gasmangel-seine-universitaeten-201787970.html",
-          "summary": "Israels Angriff auf iranische Gasanlagen zeigt Folgen. Die Gasknappheit setzt dem Land zu. Teheran schickt Studenten aber noch aus einem anderen Grund nach Hause.",
+          "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
+          "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html",
+          "summary": "Im Dezember 2024 hat Luigi Mangione den US-Versicherungschef Brian Thompson getötet. Die Tat gestand er vor Gericht – und wurde nun dafür verurteilt.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/9e6cc4d3a034/w6144h3210x0y443o/202612/0aaa9f0d-6631-4f0f-88cb-3656f1ec81b6/passanten-in-der-innenstadt.webp",
-          "published": "2026-12-18T19:11:45+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/3c38206cb873/w3000h1567x0y222o/202612/d30a7815-03e6-4099-8197-0cbcad1d62e6/luigi-mangione-bei-einer-der.webp",
+          "published": "2026-12-18T21:31:29+00:00"
+        },
+        {
+          "title": "2:0 gegen Bremen: Dem FC Bayern gelingt ein versöhnlicher Jahresabschluss",
+          "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/der-fc-bayern-muenchen-besiegt-werder-bremen-in-der-bundesliga-201723676.html",
+          "summary": "Nach turbulenten Wochen zeigen die Bayern gegen Werder Bremen gerade in der ersten Halbzeit eine starke Reaktion. Ein Stürmer trifft dabei erstmals seit zwei Monaten wieder.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/e8574c339751/w4579h2392x0y293o/202612/e17ebe8a-1ca5-4287-904d-ceece9d927cc/luis-diaz-rechts-eroeffnete.webp",
+          "published": "2026-12-18T21:29:26+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
+          "url": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05",
+          "summary": "Luigi Mangione erschoss 2024 UnitedHealthcare-Chef Brian Thompson. Nun hat ein Gericht in New York den 28-Jährigen zu einer Gesamtgefängnisstrafe von 425 Monaten verurteilt. Ein Urteil in einem zweiten Prozess steht noch aus.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/8b5ad44c-098c-4f4b-88d9-10d8b57b855b_w1200_r1.778_fpx57_fpy52.jpg",
+          "published": "2026-12-18T21:36:00+00:00"
+        },
         {
           "title": "Robert Habeck: »Trump und Putin - Holy Shit, das war doch gar nicht vorgesehen«",
           "url": "https://www.spiegel.de/politik/robert-habeck-trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-22dfe88a-195b-458c-a8da-ebe9c373bcf7",
@@ -54,21 +63,30 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/b6b1f091-c18f-449c-b3bf-cfdc0648c675_w1200_r1.778_fpx60.1_fpy50.jpg",
           "published": "2026-12-18T19:14:00+00:00"
-        },
-        {
-          "title": "SPD-Spitze: Fünf Norddeutsche sollen die Partei aus der Krise führen",
-          "url": "https://www.spiegel.de/politik/deutschland/spd-spitze-fuenf-norddeutsche-sollen-die-partei-aus-der-krise-fuehren-a-5b288396-7d82-4bd6-a666-83bf4802e141",
-          "summary": "Am Ende einer turbulenten Woche präsentiert sich die künftige SPD-Spitze der Öffentlichkeit. Fünf Norddeutsche sollen die Partei aus der Krise führen. Den Ton gibt eine an.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b23db805-105d-4e6a-b5ca-d4dbd8210f96_w1200_r1.778_fpx54_fpy40.jpg",
-          "published": "2026-12-18T19:13:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+          "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+          "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1280",
+          "published": "2026-12-19T01:06:33+00:00"
+        },
+        {
+          "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+          "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/d028ea39-d8a7-4fb5-9eea-e7bcdbec369d/AAABoosGW4s/AAABnSSvrFg/16x9-big/sendungsbild-1845168.jpg?width=1280",
+          "published": "2026-12-18T23:02:23+00:00"
+        },
         {
           "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
           "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
@@ -77,24 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1280",
           "published": "2026-12-18T19:25:47+00:00"
-        },
-        {
-          "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-          "summary": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/c50f13a5-0f70-4ed9-80ff-db5c97c76b81/AAABooo7aYM/AAABnSSvrFg/16x9-big/aigner-176.jpg?width=1280",
-          "published": "2026-12-18T18:53:05+00:00"
-        },
-        {
-          "title": "Deutsche Handballerinnen erreichen EM-Finale",
-          "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html",
-          "summary": "Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im EM-Finale und haben damit die Silbermedaille sicher. Sie gewannen im Halbfinale gegen Ungarn mit 29:25. Nächster Gegner am Sonntag ist Norwegen oder Frankreich.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/0df634aa-d04d-4fb7-aad1-8701f33691e8/AAABoopo2-8/AAABnSSvrFg/16x9-big/handball-nationalmannschaft-148.jpg?width=1280",
-          "published": "2026-12-18T18:34:45+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Erste Sitzung mit Ulrich Siegmund: „Das ist nicht Normalität!“ – Bundesrat verschärft Kurs gegen AfD",
-          "url": "https://www.sueddeutsche.de/politik/bundesrat-afd-verbotsverfahren-pruefung-bayern-li.3598276",
-          "summary": "Zwölf der sechzehn Bundesländer fordern die Einsetzung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots. Sachsen-Anhalt stimmt dagegen – genauso wie Bayern.",
+          "title": "FC Bayern in der Einzelkritik: Luis Díaz spielt wieder wie Luis Díaz",
+          "url": "https://www.sueddeutsche.de/sport/bayern-werder-einzelkritik-diaz-upamecano-li.3598726",
+          "summary": "Der Kolumbianer wirkt wie ein Winterzugang, Dayot Upamecano erfüllt seine Kapitänsrolle und Michael Olise sehnt die Weihnachtspause herbei. Die Bayern in der Einzelkritik.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/18/62c4fab3-addb-4cfc-984d-667a5d8b114b.jpg?q=60&fm=webp&width=1200&rect=0%2C49%2C4000%2C2250",
-          "published": "2026-12-18T19:13:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/18/e26047f0-609c-43e4-b1ac-1cdafa88f1a6.jpg?q=60&fm=webp&width=1200&rect=56%2C628%2C3081%2C1733",
+          "published": "2026-12-18T22:06:37+00:00"
         },
         {
-          "title": "USA: Trump wirbt für Vance und Rubio als Nachfolger",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-li.3593852",
-          "summary": "Vance und Rubio gelten als Rivalen um die Spitzenkandidatur ihrer Partei, Trump möchte sie gemeinsam antreten lassen. Wer von beiden als Präsident antritt und wer den Vizeposten übernimmt, ließ er offen.\nVance und Rubio gelten als Rivalen um die Spitzenkandidatur ihrer Partei …",
+          "title": "2:0 gegen Bremen: Selten war ein schnöder Sieg wertvoller für den FC Bayern",
+          "url": "https://www.sueddeutsche.de/sport/bayern-bremen-bundesliga-aktuell-li.3598724",
+          "summary": "Nach turbulenten Wochen gelingt den Münchnern gegen Werder Bremen ein versöhnlicher Abschluss. Luis Díaz und Dayot Upamecano entlassen den deutschen Meister halbwegs friedlich in die Weihnachtsferien.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/18/3ae4302e-886c-47af-9fd7-125f2911be32.jpg?q=60&fm=webp&width=1200&rect=0%2C74%2C2813%2C1582",
-          "published": "2026-12-18T16:56:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/18/1576858c-9992-4d25-8788-054b37f514a9.jpg?q=60&fm=webp&width=1200&rect=0%2C103%2C3310%2C1862",
+          "published": "2026-12-18T21:45:59+00:00"
         },
         {
-          "title": "Sozialdemokraten: Die SPD sendet Friedensbotschaften in alle Richtungen",
-          "url": "https://www.sueddeutsche.de/politik/spd-schwesig-heil-li.3598243",
-          "summary": "Kann Manuela Schwesig mit Friedrich Merz? Und kann Lars Klingbeil mit Hubertus Heil? Nach einer turbulenten Woche stellt sich die künftige Führungsriege der Partei vor.",
+          "title": "Prozess: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+          "url": "https://www.sueddeutsche.de/panorama/mangione-gericht-urteil-new-york-li.3598715",
+          "summary": "Wegen tödlicher Schüsse auf einen US-Versicherungschef verhängt ein New Yorker Gericht eine Gefängnisstrafe von 425 Monaten. Der 28-jährige Mangione bekannte sich zuvor schuldig.\nWegen tödlicher Schüsse auf einen US-Versicherungschef verhängte ein New Yorker Gericht eine …",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/18/0910a845-1034-4fd5-8869-d0e17411f835.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-18T16:46:40+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/18/43ab70b6-0298-4e88-ace7-f467b37a45ed.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-18T21:41:56+00:00"
         }
       ]
     }
