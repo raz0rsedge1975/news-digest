@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:16:51.063009+00:00",
-  "timestamp": "19.12.2026, 22:16:51",
+  "generated": "2026-12-20T01:16:17.383829+00:00",
+  "timestamp": "20.12.2026, 02:16:17",
   "news": [
     {
       "source": "FAZ",
@@ -28,7 +28,7 @@
           "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-steinmeier-staat-war-nicht-ausreichend-auf-terror-vorbereitet-faz-110093143.html",
           "summary": "Bundespräsident gedenkt Opfern des Anschlags auf dem Breitscheidplatz +++ SPD-Gremien nominieren erweiterte Parteiführung +++ Dobrindt will Arbeitsgruppe zu AfD-Verbot nicht einberufen +++ alle Entwicklungen im Liveblog\nBundespräsident gedenkt Opfern des Anschlags auf dem …",
           "source": "FAZ",
-          "paywall": true,
+          "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/4bed54e93022/w7361h3846x0y530o/202612/45a7971b-bd88-421f-baac-c489964a9991/bundespraesident-frank-walter.webp",
           "published": "2026-12-19T18:18:10+00:00"
         }
@@ -37,6 +37,15 @@
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "Breitscheidplatz Berlin: Politiker und Hinterbliebene gedenken Opfern des Anschlags",
+          "url": "https://www.spiegel.de/panorama/breitscheidplatz-berlin-politiker-und-hinterbliebene-gedenken-opfern-des-anschlags-a-4db88011-9166-4aed-b861-fe493e0afd43",
+          "summary": "Beim Anschlag auf einen Weihnachtsmarkt in Berlin waren 2016 13 Menschen gestorben. Am zehnten Jahrestag hat Bundespräsident Steinmeier an den »unersetzlichen Verlust« erinnert – wenige Stunden nach der Festnahme eines islamistischen Gefährders.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/857c0de5-be7d-442b-b38a-a2cba5d9f76f_w1200_r1.778_fpx48.67_fpy51.jpg",
+          "published": "2026-12-19T21:01:00+00:00"
+        },
         {
           "title": "Donald Trump liebäugelt mit einem Schlag gegen Kuba – so gefährlich wäre ein Angriff",
           "url": "https://www.spiegel.de/ausland/donald-trump-liebaeugelt-mit-einem-schlag-gegen-kuba-so-gefaehrlich-waere-ein-angriff-a-a5b93afc-a2a0-4d54-aca3-aa7a992b8511",
@@ -54,21 +63,21 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/a9e6210f-0866-4c7a-bd74-fb9bbb832ee1_w1200_r1.778_fpx49.33_fpy50.jpg",
           "published": "2026-12-19T19:29:00+00:00"
-        },
-        {
-          "title": "Nationalsozialismus: Braucht es wirklich noch mehr Nazi-Archive? Ja, unbedingt! - Essay",
-          "url": "https://www.spiegel.de/geschichte/nationalsozialismus-braucht-es-wirklich-noch-mehr-nazi-archive-ja-unbedingt-essay-a-dec14a45-b1c6-45e0-8f01-67000e16cd2e",
-          "summary": "Einige Leserinnen und Leser haben genug von den NS-Recherchetools auf SPIEGEL.de. Warum wir die Aufarbeitung trotzdem fortsetzen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/206fac09-a7e9-432c-8172-f32314c3911e_w1200_r1.778_fpx46_fpy30.jpg",
-          "published": "2026-12-19T18:47:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+          "summary": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/8d8f51a3-ba26-4d62-b11f-81a222fccc90/AAABopD-C10/AAABnSSvrFg/16x9-big/serbien-298.jpg?width=1280",
+          "published": "2026-12-20T01:08:18+00:00"
+        },
         {
           "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
           "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
@@ -81,20 +90,11 @@
         {
           "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
           "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-          "summary": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner heute berührende Worte gefunden. Der Bundespräsident kritisiert den damaligen Mangel an Hilfsangeboten.",
+          "summary": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1280",
           "published": "2026-12-19T20:06:45+00:00"
-        },
-        {
-          "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
-          "summary": "Wegen eines Brandes an Bord hat ein ICE kurz vor Bielefeld auf offener Strecke gehalten. Es kam zu zahlreichen Verspätungen und Ausfällen im Bahnverkehr.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/2ef5d4af-8550-4c84-9dcb-a5ebea70da03/AAABoo9wijw/AAABnSSvrFg/16x9-big/wdr-feuerwehr-bielefeld-evakuiert-ice-nach-kabelbrand-100.jpg?width=1280",
-          "published": "2026-12-19T18:11:38+00:00"
         }
       ]
     },
