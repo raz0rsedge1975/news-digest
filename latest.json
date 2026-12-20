@@ -1,10 +1,28 @@
 {
-  "generated": "2026-12-20T01:16:17.383829+00:00",
-  "timestamp": "20.12.2026, 02:16:17",
+  "generated": "2026-12-20T05:16:38.980582+00:00",
+  "timestamp": "20.12.2026, 06:16:38",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Deutschland Liveblog: AfD-Verbotsprüfung: SPD erwartet Unterstützung von Dobrindt",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-afd-verbotspruefung-spd-erwartet-unterstuetzung-von-dobrindt-faz-110093143.html",
+          "summary": "SPD-Generalsekretär Klüssendorf dringt auf Prüfung von AfD-Verbotsverfahren +++ Steinmeier: Staat war nicht ausreichend auf Terror vorbereitet +++ Dobrindt will Arbeitsgruppe zu AfD-Verbot nicht einberufen +++ alle Entwicklungen im Liveblog",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/7b6d2f2bba2a/w5888h3076x0y650o/202612/d141d883-ac85-47d3-8c52-df8ba6fcd5d3/spd-generalsekretaer-tim.webp",
+          "published": "2026-12-20T05:04:00+00:00"
+        },
+        {
+          "title": "Liveblog Nahost: Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zum-regierungssturz-auf-gewaltsame-proteste-faz-200583539.html",
+          "summary": "Ausschreitungen bei Protesten gegen neue israelische Regierung +++ US-Regierung genehmigt Waffenlieferung an Israel +++ Deutschland und andere Länder bereit für Gespräche mit Iran +++ alle Entwicklungen im Liveblog",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/f405d7eb3a62/w6000h3135x0y445o/202612/9e9c16b0-5172-4acb-8439-6b994a07b0d3/demonstranten-protestieren.webp",
+          "published": "2026-12-20T04:12:00+00:00"
+        },
         {
           "title": "Teure Elektrizität: Warum der Strompreis steigt",
           "url": "https://www.faz.net/aktuell/finanzen/strompreise-steigen-wegen-des-irankriegs-so-sparen-sie-bis-zu-330-euro-201781516.html",
@@ -13,30 +31,21 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/d9d41285ef6b/w8192h4280x0y926o/v/2026/12/17/km-bU3Xf/ein-netzuebergabepunkt-steht.webp",
           "published": "2026-12-19T20:00:09+00:00"
-        },
-        {
-          "title": "Laut Bericht: US-Dienste vermuten Moskau hinter Explosionen in serbischer Sprengstofffabrik",
-          "url": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html",
-          "summary": "Nach den Explosionen in einer Sprengstofffabrik äußern sich die serbischen Behörden bislang nicht zur Ursache. US-Geheimdienste sehen laut „New York Times“ nun Russland in der Verantwortung.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/d2b89c0b1e23/w3992h2085x0y288o/202612/5bfbf7a4-76dc-43fa-ac38-0dcbfb6ccaeb/ruinen-und-flammen-auf-dem.webp",
-          "published": "2026-12-19T19:02:08+00:00"
-        },
-        {
-          "title": "Deutschland Liveblog: Steinmeier: Staat war nicht ausreichend auf Terror vorbereitet",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-steinmeier-staat-war-nicht-ausreichend-auf-terror-vorbereitet-faz-110093143.html",
-          "summary": "Bundespräsident gedenkt Opfern des Anschlags auf dem Breitscheidplatz +++ SPD-Gremien nominieren erweiterte Parteiführung +++ Dobrindt will Arbeitsgruppe zu AfD-Verbot nicht einberufen +++ alle Entwicklungen im Liveblog\nBundespräsident gedenkt Opfern des Anschlags auf dem …",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/4bed54e93022/w7361h3846x0y530o/202612/45a7971b-bd88-421f-baac-c489964a9991/bundespraesident-frank-walter.webp",
-          "published": "2026-12-19T18:18:10+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "AfD-Verbotsverfahren: Cem Özdemir drängt auf Bund-Länder-Kooperation",
+          "url": "https://www.spiegel.de/politik/afd-verbotsverfahren-cem-oezdemir-draengt-auf-bund-laender-kooperation-a-3d5e97e7-8b75-4245-8555-a4d10b79f7d1",
+          "summary": "Zwölf Länder haben vorgespurt, der Innenminister bremst. Nun versucht Cem Özdemir zu vermitteln: Der Grüne hält Dobrindts Bedenken für lösbar. Auch die SPD fordert Unterstützung vom Bund.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/7e445766-c915-4944-bfb3-ba056f6270d6_w1200_r1.778_fpx58.04_fpy49.99.jpg",
+          "published": "2026-12-20T02:23:00+00:00"
+        },
         {
           "title": "Breitscheidplatz Berlin: Politiker und Hinterbliebene gedenken Opfern des Anschlags",
           "url": "https://www.spiegel.de/panorama/breitscheidplatz-berlin-politiker-und-hinterbliebene-gedenken-opfern-des-anschlags-a-4db88011-9166-4aed-b861-fe493e0afd43",
@@ -54,21 +63,30 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/d326f5e0-bfd4-4e4f-8438-13182e0dd0f9_w1200_r1.778_fpx48_fpy38.jpg",
           "published": "2026-12-19T20:29:00+00:00"
-        },
-        {
-          "title": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
-          "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8",
-          "summary": "16 Tote, 1700 Verletzte, ein zerstörter Ort – vor einer Woche explodierte in Serbien eine Sprengstofffabrik. Laut »New York Times« haben amerikanische Geheimdienste jetzt die Drahtzieher ausgemacht.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a9e6210f-0866-4c7a-bd74-fb9bbb832ee1_w1200_r1.778_fpx49.33_fpy50.jpg",
-          "published": "2026-12-19T19:29:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+          "summary": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/4b3cf55b-794a-498e-b14a-be3a6d9ee9a6/AAABopGLlcQ/AAABnSSvrFg/16x9-big/oezdemir-304.jpg?width=1280",
+          "published": "2026-12-20T04:40:12+00:00"
+        },
+        {
+          "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+          "summary": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1280",
+          "published": "2026-12-20T02:36:21+00:00"
+        },
         {
           "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
           "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
@@ -77,24 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/8d8f51a3-ba26-4d62-b11f-81a222fccc90/AAABopD-C10/AAABnSSvrFg/16x9-big/serbien-298.jpg?width=1280",
           "published": "2026-12-20T01:08:18+00:00"
-        },
-        {
-          "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
-          "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
-          "summary": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1280",
-          "published": "2026-12-19T20:11:20+00:00"
-        },
-        {
-          "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-          "summary": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1280",
-          "published": "2026-12-19T20:06:45+00:00"
         }
       ]
     },
@@ -134,6 +134,15 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Bundespolitik: AfD-Verbotsverfahren: Özdemir appelliert an Bund und Länder",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-li.3587609",
+          "summary": "Eine Mehrheit der 16 Länder hat zugestimmt zu prüfen, ob ein AfD-Verbotsantrag Aussicht auf Erfolg hat. Innenminister Dobrindt hat Bedenken – Özdemir fordert zu Kompromissbereitschaft auf.\nEine Mehrheit der 16 Länder hat zugestimmt, zu prüfen, ob ein AfD-Verbotsantrag Aussicht …",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/20/40d117c7-3cc8-48c5-96b8-7f381e1ff11a.jpg?q=60&fm=webp&width=1200&rect=0%2C152%2C4000%2C2250",
+          "published": "2026-12-20T02:26:51+00:00"
+        },
+        {
           "title": "Newsblog zu Sachsen-Anhalt: AfD ändert Vorgaben zur Verfassungstreue neuer Beamter",
           "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-beamte-verfassung-li.3591920",
           "summary": "Anwärter mussten seit November offenbaren, ob sie einer verfassungsfeindlichen Organisation angehört haben.",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/19/e1a0c17e-1f7d-4e04-be36-2f4a02617194.jpg?q=60&fm=webp&width=1200&rect=0%2C216%2C3944%2C2218",
           "published": "2026-12-19T19:47:29+00:00"
-        },
-        {
-          "title": "14. Spieltag der Bundesliga: Leverkusen ist Wintermeister, Augsburg feiert Gouweleeuw",
-          "url": "https://www.sueddeutsche.de/sport/bundesliga-ueberblick-14-spieltag-li.3598218",
-          "summary": "Mit einem 4:1 gegen Frankfurt setzt sich Bayer an die Tabellenspitze. In Augsburg gibt es Spektakel und einen Abschied. Und Mainz verpasst den Sieg gegen Köln. Die Höhepunkte des Spieltags.\nMit einem 2:0 gegen Frankfurt setzt sich Bayer 04 an die Tabellenspitze.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/19/46e897b5-2e87-4871-af04-37c79014af99.jpg?q=60&fm=webp&width=1200&rect=0%2C187%2C4000%2C2250",
-          "published": "2026-12-19T16:52:00+00:00"
         }
       ]
     }
