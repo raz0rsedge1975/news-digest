@@ -1,10 +1,19 @@
 {
-  "generated": "2026-12-20T21:16:45.827152+00:00",
-  "timestamp": "20.12.2026, 22:16:45",
+  "generated": "2026-12-21T01:17:04.276689+00:00",
+  "timestamp": "21.12.2026, 02:17:04",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Problem am Boden: SpaceX verschiebt geplanten Starship-Testflug",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-bricht-starship-testflug-wegen-treibstoffleck-ab-accg-201794414.html",
+          "summary": "Elon Musk will den Mars erschließen. Die Starship-Rakete seines Unternehmens SpaceX sollte deshalb abermals zu einem Testflug aufbrechen – doch dazu kam es nicht.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/29fd53c3cd5c/w4833h2525x0y203o/202612/5529f4c1-57c5-4a7e-b7f4-b5b538d35a5e/gekuehltes-fluessiges-methan.webp",
+          "published": "2026-12-21T00:41:13+00:00"
+        },
         {
           "title": "Tennis-Star und Ski-ASs: Zverev und Aicher sind Sportler des Jahres",
           "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-und-emma-aicher-sind-deutschlands-sportler-des-jahres-201794315.html",
@@ -22,21 +31,21 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/aaffb28d5ca1/w4456h2328x0y319o/202612/d29796e9-dbc5-4f09-aa35-b343373a7e6f/fahrenheit-oder-celsius-in.webp",
           "published": "2026-12-20T20:02:27+00:00"
-        },
-        {
-          "title": "Todd Blanche: Er handelt ganz in Trumps Sinne",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/todd-blanche-und-die-epstein-akten-trumps-treuer-justizminister-201791693.html",
-          "summary": "Der amerikanische Justizminister will vor allem den Willen seines Präsidenten erfüllen. Das gilt auch und erst recht für die Epstein-Affäre.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/b9a87cb1f1c2/w7270h3798x0y223o/202611/af8969c9-ce7e-4a68-a9ce-d3e916758a1e/todd-blanche-und-donald-trump.webp",
-          "published": "2026-12-20T19:42:08+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "Donald Trump: US-Präsident rechnet auf Truth Social mit Parteikollegen ab",
+          "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8",
+          "summary": "Die Risse bei den US-Republikanern werden tiefer: Auf Truth Social rechnet Donald Trump mit Mitgliedern der eigenen Partei ab – die Liste ist lang. Übel nimmt er ihnen einen Vorgang, der schon Jahre zurückliegt.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/fa05092d-e4ba-4d8f-8d72-92c1a6fa0fbf_w1200_r1.778_fpx31_fpy41.jpg",
+          "published": "2026-12-21T00:17:00+00:00"
+        },
         {
           "title": "Weihnachten in Heim oder Pflegefamilie: »Familie ist für mich ein irrationales Konzept«",
           "url": "https://www.spiegel.de/familie/weihnachten-in-heim-oder-pflegefamilie-familie-ist-fuer-mich-ein-irrationales-konzept-a-334c7fa5-5ffa-42ab-be8a-a7662baef24a",
@@ -45,15 +54,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/d7bafbfc-c1ee-43a2-a759-e3866b052121_w1200_r1.778_fpx68_fpy41.jpg",
           "published": "2026-12-20T20:29:00+00:00"
-        },
-        {
-          "title": "Zineb Bentahila: Wer ist Marokkos neue Frau in Israel?",
-          "url": "https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel-a-88fd6c8d-a757-4506-8944-dc8b333e0c7e",
-          "summary": "Zineb Bentahila ist die erste arabische Botschafterin in Israel. Washington feiert ihre Entsendung als einen Schritt zur Annäherung, ein Großteil der Marokkaner lehnt die Geste ab. Wer ist die Diplomatin?",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b537f35d-9aca-424f-96ce-de793fbbad18_w1200_r1.778_fpx66.63_fpy49.98.jpg",
-          "published": "2026-12-20T17:43:00+00:00"
         },
         {
           "title": "Frankreich: David Lisnard und Jean-Luc Mélenchon laut Umfrage fast gleichauf – hinter Marine Le Pen",
@@ -70,6 +70,24 @@
       "source": "Tagesschau",
       "headlines": [
         {
+          "title": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+          "summary": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meier.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/c57c7d25-f5fb-4dec-8485-9c62dd60600d/AAABopXKQCg/AAABnSSvrFg/16x9-big/nova-104.jpg?width=1280",
+          "published": "2026-12-21T01:15:00+00:00"
+        },
+        {
+          "title": "Brisante Wende im griechischen Abhörskandal",
+          "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+          "summary": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Max Pompl.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/72de333d-c45d-4e96-8883-3f8c64ed8f65/AAABm34Zn24/AAABnSSvrFg/16x9-big/handy-laptop-100.jpg?width=1280",
+          "published": "2026-12-21T00:58:49+00:00"
+        },
+        {
           "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
           "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
           "summary": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
@@ -77,30 +95,30 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/f3f4c9c9-e3fb-471d-9ae9-2a3ec0e5862b/AAABopPtS_M/AAABnSSvrFg/16x9-big/libanon-proteste-128.jpg?width=1280",
           "published": "2026-12-20T20:43:17+00:00"
-        },
-        {
-          "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-          "summary": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/1631399e-0b3b-4c1b-959b-d075d59a8c7f/AAABopRcJfQ/AAABnSSvrFg/16x9-big/serbien-fabrik-explosion-satellitenfoto-100.jpg?width=1280",
-          "published": "2026-12-20T17:01:32+00:00"
-        },
-        {
-          "title": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
-          "summary": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/aec76f93-0524-4174-864b-f6ce1d1d6c6c/AAABopPUZq8/AAABnSSvrFg/16x9-big/knobloch-108.jpg?width=1280",
-          "published": "2026-12-20T14:15:49+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Mythische Helden: Warum Ödipus, Arthus und Maui einander ähneln",
+          "url": "https://www.telepolis.de/article/Mythische-Helden-Warum-Oedipus-Arthus-und-Maui-einander-aehneln-11563276.html",
+          "summary": "Eine Studie des MIT wertet 36 Sagengestalten mit psychometrischen Methoden aus: Das Heldenmuster breitete sich offenbar vom östlichen Mittelmeerraum aus.\nEine Studie des MIT wertet 36 Sagengestalten mit psychometrischen Methoden aus:  Das Heldenmuster breitete sich offenbar vom …",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/1/1/shutterstock_2665880493-453e78faa2f293e3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-20T23:00:00+00:00"
+        },
+        {
+          "title": "Sprengstofffabrik Barič: US-Dienste vermuten Russland hinter Explosion",
+          "url": "https://www.telepolis.de/article/Sprengstofffabrik-Bari-US-Dienste-vermuten-Russland-hinter-Explosion-11567400.html",
+          "summary": "US-Medien nennen den russischen Militärgeheimdienst als Verdächtigen. Serbiens Ermittler prüfen auch Sabotage und Lagerfehler.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/9/8/4/shutterstock_4267034333-9ec744ea3ce5a733.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-20T21:27:00+00:00"
+        },
         {
           "title": "Analoge Datenspeicherung: Langzeitarchivierung ohne Bedrohung durch Hacker",
           "url": "https://www.telepolis.de/article/Analoge-Datenspeicherung-Langzeitarchivierung-ohne-Bedrohung-durch-Hacker-11565970.html",
@@ -109,30 +127,21 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/6/6/Barbarastollen_jm02803_cropped_-9be8fee2477ce222.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-20T15:00:00+00:00"
-        },
-        {
-          "title": "CO2: Fossile Emissionen sinken – 2026 dennoch mit neuem globalem Rekord",
-          "url": "https://www.telepolis.de/article/CO2-Fossile-Emissionen-sinken-2026-dennoch-mit-neuem-globalem-Rekord-11566446.html",
-          "summary": "Die CO2-Emissionen aus den Fossilen sinken weltweit um 0,4 Prozent. Doch zunehmende Entwaldung und Torfbrände treiben den globalen CO2-Ausstoß auf neue Höhen.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/5/0/8/ataurrahmanstudio__cropped_-493826967df9b7f8.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-20T13:00:00+00:00"
-        },
-        {
-          "title": "Warren Buffett oder die Kunst, sich Dummheiten zu leisten",
-          "url": "https://www.telepolis.de/article/Warren-Buffett-oder-die-Kunst-sich-Dummheiten-zu-leisten-11566866.html",
-          "summary": "Die Milliardäre Warren Buffett und Charlie Munger hinterlassen einen Schatz an Lebensweisheiten. Manche davon muss man sich allerdings leisten können.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/7/1/7/Master_rathmann2-7947488e0a5cea06.jpg?func=bound&height=1200&org_if_sml=1&q=85&wat=1&wat_gravity=northeast&wat_scale=12&wat_url=https%3A%2F%2Fwww.heise.de%2Ficons%2Fai-label-dark-de.png&width=1200",
-          "published": "2026-12-20T11:00:00+00:00"
         }
       ]
     },
     {
       "source": "SZ",
       "headlines": [
+        {
+          "title": "Lateinamerika: Wie Kuba auf Trumps Drohungen reagiert",
+          "url": "https://www.sueddeutsche.de/politik/kuba-trump-invasion-li.3599265",
+          "summary": "Die Planspiele für einen Sturz des sozialistischen Regimes werden wohl immer konkreter. Auf Kuba kontert man die Drohungen des US-Präsidenten mit kriegerischer Durchhalterhetorik.\nDie Planspiele für einen Sturz des sozialistischen Regimes werden wohl immer konkreter.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/20/f4c48473-83cd-47ff-835c-8b61db545bcd.jpg?q=60&fm=webp&width=1200&rect=0%2C417%2C4000%2C2250",
+          "published": "2026-12-20T22:20:28+00:00"
+        },
         {
           "title": "Gespaltene Republikaner: Die Trump-Koalition zerfällt unter Buhrufen",
           "url": "https://www.sueddeutsche.de/politik/vance-republikaner-turning-point-usa-li.3599137",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/20/7a0e5eec-fd92-43fc-9d86-e71b46971c38.jpg?q=60&fm=webp&width=1200&rect=166%2C210%2C3733%2C2100",
           "published": "2026-12-20T14:55:18+00:00"
-        },
-        {
-          "title": "Podcast: „Auf den Punkt“: US-Vizepräsident J. D. Vance ausgebuht: Zerfällt die Maga-Bewegung?",
-          "url": "https://www.sueddeutsche.de/politik/j-d-vance-maga-bewegung-donald-trump-usa-auf-den-punkt-podcast-li.3599115",
-          "summary": "US-Vizepräsident J. D. Vance wird auf einer rechts-religiösen Konferenz ausgebuht. Wer kann die Maga-Bewegung nach Trump zusammenhalten?\nUS-Vizepräsident J. D. Vance wird auf rechts-religiöser Konferenz ausgebuht. Wer kann die Maga-Bewegung nach Trump zusammenhalten?",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2025/03/12/4d031366-ad93-4b81-89dc-aa57357f2531.png?q=60&fm=webp&width=1200&rect=0%2C0%2C3200%2C1800",
-          "published": "2026-12-20T14:54:20+00:00"
         }
       ]
     }
