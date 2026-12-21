@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-21T05:15:39.948256+00:00",
-  "timestamp": "21.12.2026, 06:15:39",
+  "generated": "2026-12-21T09:16:05.851932+00:00",
+  "timestamp": "21.12.2026, 10:16:05",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "F.A.Z. Frühdenker: Welche Bilanz zieht die Regierung vor Weihnachten?",
-          "url": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/welche-bilanz-zieht-die-regierung-vor-weihnachten-faz-fruehdenker-201794344.html",
-          "summary": "Kurz vor den Weihnachtsferien kann von Entspannung auf der politischen Bühne keine Rede sein. In Wuppertal steht ein Bau zur Diskussion, der an Pina Bausch erinnern soll. Der F.A.Z. Frühdenker.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/56a2536312a8/w5000h2612x0y360o/202512/43601.0.1594475093/beleuchteter-weihnachtsbaum.webp",
-          "published": "2026-12-21T04:57:54+00:00"
-        },
-        {
-          "title": "Deutschland Liveblog: CDU-Politiker fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-cdu-politiker-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-faz-110093143.html",
-          "summary": "Röwekamp: „Konsequent auf neue Formen der Bedrohung einstellen“ +++ Hagel verurteilt Anschlag auf Geschäft mit israelischen Produkten +++ SPD-Parteizentrale mit Steinen beworfen +++ alle Entwicklungen im Liveblog",
+          "title": "sicherheit in Zeiten von KI: Training für die Cyber-Verteidiger",
+          "url": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/cyber-verteidiger-ausbilden-wie-ki-das-hacker-duell-veraendert-accg-201784840.html",
+          "summary": "Hacker werden immer dreister, aber an den Hochschulen bringen sich junge Abwehrspezialisten in Stellung. Die Kernfrage in der IT-Sicherheit: Nutzt KI eher den Guten oder den Bösen?",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/16b0582519db/w3000h1567x0y60o/202512/43601.0.1551392488/cdu-politiker-thomas-roewekamp.webp",
-          "published": "2026-12-21T03:16:00+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/83029eb90f78/w5910h3087x0y450o/202610/43601.0.2672039185/treffpunkt-bochum-it.webp",
+          "published": "2026-12-21T08:28:06+00:00"
         },
         {
-          "title": "Problem am Boden: SpaceX verschiebt geplanten Starship-Testflug",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-bricht-starship-testflug-wegen-treibstoffleck-ab-accg-201794414.html",
-          "summary": "Elon Musk will den Mars erschließen. Die Starship-Rakete seines Unternehmens SpaceX sollte deshalb abermals zu einem Testflug aufbrechen – doch dazu kam es nicht.",
+          "title": "Pflege: Die Heimkosten steigen unaufhaltsam",
+          "url": "https://www.faz.net/aktuell/wirtschaft/pflegeatlas-des-iw-ein-heimplatz-kostet-16-prozent-mehr-als-vor-zwei-jahren-accg-201781294.html",
+          "summary": "3361 Euro Eigenanteil im Monat musste ein Bewohner im vergangenen Jahr im Mittel zahlen. Für viele alte Menschen ist das eine Überforderung. Besserung ist nicht in Sicht.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/29fd53c3cd5c/w4833h2525x0y203o/202612/5529f4c1-57c5-4a7e-b7f4-b5b538d35a5e/gekuehltes-fluessiges-methan.webp",
-          "published": "2026-12-21T00:41:13+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/cf55b86b81ba/w3831h2001x10y77o/202611/e5d44d72-3443-45e3-8dcb-a9cbbf94c68c/teuer-der-aufenthalt-im.webp",
+          "published": "2026-12-21T07:42:03+00:00"
+        },
+        {
+          "title": "Deutschland Liveblog: AfD-Regierung entsendet Laurens Nothdurft in den Rundfunkrat",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-afd-regierung-entsendet-laurens-nothdurft-in-den-rundfunkrat-faz-110093143.html",
+          "summary": "AfD-Politiker war Mitglied der später verbotenen HDJ +++ Umfrage: Mehrheit will öffentlich-rechtlichen Rundfunk beibehalten +++ Hagel verurteilt Anschlag auf Israelladen +++ alle Entwicklungen im Liveblog",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/e8bcd11fcc2f/w3697h1931x0y172o/202612/cdcf8ad8-9a70-49e7-8eb4-118955c6e090/laurens-nothdurft-und-ulrich.webp",
+          "published": "2026-12-21T06:37:52+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "News: Gewalt in Israel, EU-Ermittler in serbischer Munitionsfabrik, Krise beim Schokohersteller Lindt",
-          "url": "https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt-a-ca4dd1ec-1de5-4b30-a4b9-e0623ca38423",
-          "summary": "Israels Demokratie wird fragiler. EU-Ermittler reisen zur zerstörten Munitionsfabrik nach Serbien. Und: Krise beim Schweizer Schokoladenhersteller Lindt. Das ist die Lage am Montagmorgen.",
+          "title": "Katherina Reiche: Madame Brechstange – wie die Wirtschaftsministerin mit ihrem Politikstil immer wieder scheitert – Kommentar",
+          "url": "https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar-a-ce1bc01a-bca4-4706-a8ac-7ec550cf296c",
+          "summary": "Katherina Reiche wollte die Energiewende völlig neu ordnen und der Marktwirtschaft Geltung verschaffen. In diesem Jahr zeigte die Wirtschaftsministerin, wie man es nicht macht.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/dd17189a-707c-4b57-af32-bf59855d3d25_w1200_r1.778_fpx28.09_fpy49.93.png",
-          "published": "2026-12-21T04:45:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/a49b04fa-ada3-4083-9e84-33837caa6384_w1200_r1.778_fpx51.74_fpy49.99.jpg",
+          "published": "2026-12-21T08:22:00+00:00"
         },
         {
-          "title": "Donald Trump: US-Präsident rechnet auf Truth Social mit Parteikollegen ab",
-          "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8",
-          "summary": "Die Risse bei den US-Republikanern werden tiefer: Auf Truth Social rechnet Donald Trump mit Mitgliedern der eigenen Partei ab – die Liste ist lang. Übel nimmt er ihnen einen Vorgang, der schon Jahre zurückliegt.",
+          "title": "Pflege: Wo der Platz im Pflegeheim besonders viel kostet",
+          "url": "https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet-a-c7cf0911-1022-4418-b21f-cfcdc0318a31",
+          "summary": "Im Westen und Süden Deutschlands müssen Pflegeheimbewohner am meisten zuzahlen. Den stärksten Anstieg bei den Kosten verzeichnen einer IW-Studie zufolge aber andere Regionen. So sieht es an Ihrem Wohnort aus.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/fa05092d-e4ba-4d8f-8d72-92c1a6fa0fbf_w1200_r1.778_fpx31_fpy41.jpg",
-          "published": "2026-12-21T00:17:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/f147f932-a6bb-40f3-ba07-53f43e12d501_w1200_r1.778_fpx40_fpy61.jpg",
+          "published": "2026-12-21T07:37:00+00:00"
         },
         {
-          "title": "Weihnachten in Heim oder Pflegefamilie: »Familie ist für mich ein irrationales Konzept«",
-          "url": "https://www.spiegel.de/familie/weihnachten-in-heim-oder-pflegefamilie-familie-ist-fuer-mich-ein-irrationales-konzept-a-334c7fa5-5ffa-42ab-be8a-a7662baef24a",
-          "summary": "Hier erzählen vier Männer und Frauen, wie sie in Heimen, Wohngruppen und Pflegefamilien groß geworden sind. Und wie sie das Familienfest Weihnachten erleben.",
+          "title": "AfD-Verbotsverfahren: SPD-Fraktionsvize legt neuen Vorschlag vor",
+          "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02",
+          "summary": "In der Debatte über ein Verbotsverfahren gegen die AfD werden zwei Wege diskutiert. Die SPD-Politikerin Eichwede schlägt vor, sie zu verbinden – mit einer Einschränkung.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d7bafbfc-c1ee-43a2-a759-e3866b052121_w1200_r1.778_fpx68_fpy41.jpg",
-          "published": "2026-12-20T20:29:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/f16f697a-453b-4a16-81eb-61edfca79ccd_w1200_r1.778_fpx33_fpy42.jpg",
+          "published": "2026-12-21T06:43:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Steigende Kurse sind nicht selbstverständlich",
-          "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
-          "summary": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
+          "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+          "url": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
+          "summary": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/6765d794-bfc3-4715-a298-799bc3500eda/AAABmiSQJIw/AAABnSSvrFg/16x9-big/boerse-456.jpg?width=1280",
-          "published": "2026-12-21T04:40:55+00:00"
+          "image": "https://images.tagesschau.de/image/726b7b95-1522-4457-a826-d3e621902ff0/AAABope3uPc/AAABnSSvrFg/16x9-big/trump-5500.jpg?width=1280",
+          "published": "2026-12-21T08:20:53+00:00"
         },
         {
-          "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-          "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
-          "summary": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
+          "title": "\"Dunesday\" stellt neuen Kinorekord in den USA und Kanada auf",
+          "url": "https://www.tagesschau.de/kultur/usa-kanada-kino-rekord-dune-avengers-dunesday-barbenheimer-100.html",
+          "summary": "In den USA und Kanada haben die Blockbuster \"Avengers: Doomsday\" und \"Dune: Part Three\" einen Umsatzrekord eingebracht. Das Phänomen erinnert an den Erfolg der Filme \"Barbie\" und \"Oppenheimer\" aus dem Jahr 2023.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/8d27d917-54f4-427a-ac7c-aa204bcab87f/AAABopZhRHY/AAABnSSvrFg/16x9-big/roewekamp-108.jpg?width=1280",
-          "published": "2026-12-21T04:09:14+00:00"
+          "image": "https://images.tagesschau.de/image/408135f0-97d0-4a3d-b1a3-b39b22315a70/AAABopeGUNY/AAABnSSvrFg/16x9-big/dune-plakat-100.jpg?width=1280",
+          "published": "2026-12-21T07:39:55+00:00"
         },
         {
-          "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
-          "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
-          "summary": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
+          "title": "Soundtrack für Generationen - Four-Seasons-Sänger Frankie Valli gestorben",
+          "url": "https://www.tagesschau.de/kultur/saenger-frank-valli-tot-four-seasons-100.html",
+          "summary": "Er hatte eine unverwechselbare Falsettstimme, und seine Gruppe Four Seasons galt als Antwort der amerikanischen Ostküste auf die Beach Boys. Nun ist der Sänger Frankie Valli gestorben.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/7cc80eaa-8565-4cd8-80d8-e2b30ea98259/AAABoWdaiFg/AAABnSSvrFg/16x9-big/weidel-326.jpg?width=1280",
-          "published": "2026-12-21T04:00:14+00:00"
+          "image": "https://images.tagesschau.de/image/963240a9-19ec-4447-905e-9330ad69f1e9/AAABopdWnbE/AAABnSSvrFg/16x9-big/valli-100.jpg?width=1280",
+          "published": "2026-12-21T07:33:35+00:00"
         }
       ]
     },
@@ -102,31 +102,31 @@
       "source": "Telepolis",
       "headlines": [
         {
-          "title": "Mythische Helden: Warum Ödipus, Arthus und Maui einander ähneln",
-          "url": "https://www.telepolis.de/article/Mythische-Helden-Warum-Oedipus-Arthus-und-Maui-einander-aehneln-11563276.html",
-          "summary": "Eine Studie des MIT wertet 36 Sagengestalten mit psychometrischen Methoden aus: Das Heldenmuster breitete sich offenbar vom östlichen Mittelmeerraum aus.\nEine Studie des MIT wertet 36 Sagengestalten mit psychometrischen Methoden aus:  Das Heldenmuster breitete sich offenbar vom …",
+          "title": "OpenAI-Agenten: Erst die Hochzeit, dann die Arbeit am Chip",
+          "url": "https://www.telepolis.de/article/OpenAI-Agenten-Erst-die-Hochzeit-dann-die-Arbeit-am-Chip-11567550.html",
+          "summary": "Dutzende KI-Agenten sollten Chips optimieren und zogen stattdessen eine „Tochter“ auf. Ein Mitarbeiter gab ihnen Internetzugang.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/1/1/shutterstock_2665880493-453e78faa2f293e3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-20T23:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/0/5/9/generated-image-1__3_-c71989efb9041383.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-21T08:45:00+00:00"
         },
         {
-          "title": "Sprengstofffabrik Barič: US-Dienste vermuten Russland hinter Explosion",
-          "url": "https://www.telepolis.de/article/Sprengstofffabrik-Bari-US-Dienste-vermuten-Russland-hinter-Explosion-11567400.html",
-          "summary": "US-Medien nennen den russischen Militärgeheimdienst als Verdächtigen. Serbiens Ermittler prüfen auch Sabotage und Lagerfehler.",
+          "title": "Straße von Hormus: Die Ohnmacht der großen Kriegsschiffe",
+          "url": "https://www.telepolis.de/article/Strasse-von-Hormus-Die-Ohnmacht-der-grossen-Kriegsschiffe-11567534.html",
+          "summary": "Irans reguläre Flotte ist weitgehend zerstört. Doch die Guerillamarine der Revolutionsgarden stellt die militärische Überlegenheit der USA infrage. Eine Analyse",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/9/8/4/shutterstock_4267034333-9ec744ea3ce5a733.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-20T21:27:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/0/5/1/Master_Lange-46f5d8f3414dc8aa.png?func=bound&height=1200&org_if_sml=1&q=85&wat=1&wat_gravity=northeast&wat_scale=12&wat_url=https%3A%2F%2Fwww.heise.de%2Ficons%2Fai-label-dark-de.png&width=1200",
+          "published": "2026-12-21T08:00:00+00:00"
         },
         {
-          "title": "Analoge Datenspeicherung: Langzeitarchivierung ohne Bedrohung durch Hacker",
-          "url": "https://www.telepolis.de/article/Analoge-Datenspeicherung-Langzeitarchivierung-ohne-Bedrohung-durch-Hacker-11565970.html",
-          "summary": "Immer mehr digitale Speichermedien werden für KI benötigt und Hacker gefährden die Langzeit-Datensicherung. Kommt jetzt die Rückkehr des Mikrofilms?",
+          "title": "Militär-Schengen 2.0: Vorrang für Militärtransporte auch außerhalb der EU",
+          "url": "https://www.telepolis.de/article/Militaer-Schengen-2-0-Vorrang-fuer-Militaertransporte-auch-ausserhalb-der-EU-11566213.html",
+          "summary": "Um die EU gegen Russland in Stellung zu bringen, sollen militärische Transporte Vorrang bekommen. Auch in der Ukraine, die nicht Teil von EU und Nato ist.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/6/6/Barbarastollen_jm02803_cropped_-9be8fee2477ce222.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-20T15:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/8/9/shutterstock_2757657681-613087d4f0eda355.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-21T07:00:00+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Sportler des Jahres: Alexander Zverev und „das schönste Gefühl der Welt“",
+          "url": "https://www.sueddeutsche.de/sport/sportler-des-jahres-2026-aicher-zverev-baden-baden-gala-li.3599347",
+          "summary": "Emma Aicher und die Hockeymänner grüßen aus der Ferne, dafür hat der Tennisprofi bei der Sportler-des-Jahres-Gala seinen Auftritt – doch über der Veranstaltung schweben auch schwierige Fragen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/20/d4cd65fd-6849-4b3d-b28f-bbdfde2d9399.jpg?q=60&fm=webp&width=1200&rect=0%2C166%2C2048%2C1152",
+          "published": "2026-12-21T07:36:31+00:00"
+        },
+        {
+          "title": "USA: Trump rechnet mit Parteikollegen ab",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-republikaner-truth-social-li.3593852",
+          "summary": "Der US-Präsident hat 17 republikanische Abgeordnete und Senatoren aufgelistet, die 2021 für seine Amtsenthebung stimmten – sie befänden sich auf dem „Trump-Friedhof“.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/21/e3b5d345-0445-484e-bcfa-3da1bb2c447d.jpg?q=60&fm=webp&width=1200&rect=0%2C225%2C2160%2C1215",
+          "published": "2026-12-21T06:50:00+00:00"
+        },
+        {
           "title": "Bundespolitik: AfD-Verbotsverfahren: SPD mit neuem Vorschlag zum Prozedere",
           "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-eichwede-li.3587609",
-          "summary": "Eine Mehrheit der 16 Länder hat zugestimmt, zu prüfen, ob ein AfD-Verbotsantrag Aussicht auf Erfolg hat. Doch um die richtige Vorgehensweise gibt es Streit.",
+          "summary": "Eine Mehrheit der 16 Länder hat zugestimmt, zu prüfen, ob ein AfD-Verbotsantrag Aussicht auf Erfolg hat. Doch über die richtige Vorgehensweise gibt es Streit.",
           "source": "SZ",
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/21/b6446f66-39a8-4a14-915d-2ea77b794c00.jpg?q=60&fm=webp&width=1200&rect=0%2C51%2C4000%2C2250",
           "published": "2026-12-21T01:50:36+00:00"
-        },
-        {
-          "title": "Lateinamerika: Wie Kuba auf Trumps Drohungen reagiert",
-          "url": "https://www.sueddeutsche.de/politik/kuba-trump-invasion-li.3599265",
-          "summary": "Die Planspiele für einen Sturz des sozialistischen Regimes werden wohl immer konkreter. Auf Kuba kontert man die Drohungen des US-Präsidenten mit kriegerischer Durchhalterhetorik.\nDie Planspiele für einen Sturz des sozialistischen Regimes werden wohl immer konkreter.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/20/f4c48473-83cd-47ff-835c-8b61db545bcd.jpg?q=60&fm=webp&width=1200&rect=0%2C417%2C4000%2C2250",
-          "published": "2026-12-20T22:20:28+00:00"
-        },
-        {
-          "title": "Gespaltene Republikaner: Die Trump-Koalition zerfällt unter Buhrufen",
-          "url": "https://www.sueddeutsche.de/politik/vance-republikaner-turning-point-usa-li.3599137",
-          "summary": "J. D. Vance will demnächst entscheiden, ob er als Präsidentschaftskandidat antritt. Nun haben Kritiker im eigenen Lager ihn ausgebuht. Hat er überhaupt noch Chancen?\nDer US-Vizepräsident will bald entscheiden, ob er Donald Trump beerben will.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/20/7250f169-5ebf-4289-80b8-5ee56b9b7664.jpg?q=60&fm=webp&width=1200&rect=0%2C181%2C3471%2C1952",
-          "published": "2026-12-20T15:28:37+00:00"
         }
       ]
     }
