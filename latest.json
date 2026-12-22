@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T21:16:45.843307+00:00",
-  "timestamp": "21.12.2026, 22:16:45",
+  "generated": "2026-12-22T01:15:40.168196+00:00",
+  "timestamp": "22.12.2026, 02:15:40",
   "news": [
     {
       "source": "FAZ",
@@ -12,10 +12,10 @@
           "source": "FAZ",
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/4e184faaccbc/w3444h1799x0y615o/202612/15d78148-f821-4934-a60c-35f1347bf1df/die-diplomatin-catherine.webp",
-          "published": "2026-12-21T21:05:49+00:00"
+          "published": "2026-12-21T21:09:59+00:00"
         },
         {
-          "title": "Mädchen in Iran: Wenn eine Umarmung zum Akt des Widerstands wird",
+          "title": "Mädchen in Iran: Wie ein Mädchen mit blauem Schal zur Ikone wurde",
           "url": "https://www.faz.net/aktuell/politik/ausland/maedchen-in-iran-umarmt-fussballspieler-und-wird-abgefuehrt-201795418.html",
           "summary": "Eine junge Iranerin stürmt während eines Fußball-Erstliga-Spiels zu ihrem Lieblingsspieler aufs Feld – und wird damit zur neuen Heldin der Frauenbewegung.",
           "source": "FAZ",
@@ -38,6 +38,24 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Nvidia-Skandal: US-Kongress erschwert Export von KI-Chips",
+          "url": "https://www.spiegel.de/ausland/nvidia-skandal-us-kongress-erschwert-export-von-ki-chips-a-4487fde0-0c87-487d-8216-b1d5c2712e80",
+          "summary": "Die USA wollen die illegale Ausfuhr von KI-Chips mit strengeren Vorschriften verhindern. Chinas Regierung protestierte umgehend, auch in Europa sorgt die Neuregelung für Frust.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/0b3a653e-6497-40fe-948f-6f8ec74b1c14_w1200_r1.778_fpx30_fpy46.97.jpg",
+          "published": "2026-12-21T23:47:00+00:00"
+        },
+        {
+          "title": "Uno-Sicherheitsrat nominiert erstmals vorläufige Generalsekretärin",
+          "url": "https://www.spiegel.de/ausland/uno-sicherheitsrat-nominiert-erstmals-vorlaeufige-generalsekretaerin-a-23ed0b30-39ea-4a7b-bc21-b7b50fd8f078",
+          "summary": "Nach einer monatelangen Hängepartie um die Nachfolge von António Guterres hat der Sicherheitsrat eine Übergangsleitung bestimmt. Denn der war bislang nicht in der Lage, den Chefposten zu besetzen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/f9904982-3ce5-4367-8b2e-f1f1595a61ee_w1200_r1.778_fpx54_fpy40.jpg",
+          "published": "2026-12-21T21:56:00+00:00"
+        },
+        {
           "title": "Israel: Wie Benjamin Netanyahu eine Generation radikalisierter Regierungsgegner prägte",
           "url": "https://www.spiegel.de/ausland/israel-wie-benjamin-netanyahu-eine-generation-radikalisierter-regierungsgegner-praegte-a-fbd98279-e36a-4f9f-bb8a-be3c7f994a6e",
           "summary": "Offiziell mahnt Benjamin Netanyahu zu Gewaltverzicht, doch seine Anhänger sind verantwortlich für Ausschreitungen. Der Ex-Premier hat eine ganze Generation geprägt – die in der neuen Regierung nun ein Unrechtsregime sieht.",
@@ -45,30 +63,21 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/b27f563a-54f3-49f6-9254-176e7ffc5225_w1200_r1.778_fpx37_fpy41.jpg",
           "published": "2026-12-21T19:56:00+00:00"
-        },
-        {
-          "title": "Diskriminierung bei der Jobsuche: Was das neue Gesetz gegen Scheinbewerber wirklich bewirkt",
-          "url": "https://www.spiegel.de/karriere/diskriminierung-bei-der-jobsuche-was-das-neue-gesetz-gegen-scheinbewerber-wirklich-bewirkt-a-b7519abd-403e-4281-8567-3f37cc556150",
-          "summary": "Wer sich nur bewirbt, um für die Absage Geld zu kassieren, soll leer ausgehen. Das schreibt der Bundestag nun ins Gleichbehandlungsgesetz. Und lässt eine entscheidende Lücke bestehen, sagt Arbeitsrechtler Michael Fuhlrott.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/97cc55b8-e344-4802-9d20-d576b6ed8575_w1200_r1.778_fpx69_fpy54.jpg",
-          "published": "2026-12-21T19:56:00+00:00"
-        },
-        {
-          "title": "Christina Block: Warum Ermittler Tonaufnahmen der »Zeit« nicht beschlagnahmen durften",
-          "url": "https://www.spiegel.de/panorama/justiz/block-prozess-warum-ermittler-tonaufnahmen-der-zeit-nicht-beschlagnahmen-durften-a-30317904-a7e1-431f-9a60-e66dcd6bbb62",
-          "summary": "Im Entführungsfall Block nimmt eine Journalistin Interviews auf. Dann werden die Dateien beschlagnahmt. Nun hat das Hamburger Oberlandesgericht entschieden: Das Vorgehen der Justiz war rechtswidrig. Die Hintergründe.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/482d60f0-c7ed-4681-8ac1-1b6e8c0ca41c_w1200_r1.778_fpx33.35_fpy49.99.jpg",
-          "published": "2026-12-21T18:11:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+          "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+          "summary": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/acd3c38e-55c6-45a5-b3b0-a82cd8f1bae5/AAABopp-fPc/AAABnSSvrFg/16x9-big/catherine-pollard-100.jpg?width=1280",
+          "published": "2026-12-21T21:55:27+00:00"
+        },
         {
           "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
           "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
@@ -86,21 +95,21 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/de052622-283e-4e1f-8943-4652e8c6c6cc/AAABoplgxFQ/AAABnSSvrFg/16x9-big/gaza-weihnachten-gottesdienst-100.jpg?width=1280",
           "published": "2026-12-21T19:20:02+00:00"
-        },
-        {
-          "title": "Marktbericht: Klares Plus zum Wochenstart",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
-          "summary": "Pünktlich zur Weihnachtswoche hat der Wind an der Börse wieder gedreht. Der DAX verbuchte seinen dritten Gewinntag in Folge. Auch Nachrichten deutscher Unternehmen weckten neue KI-Fantasie.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/b862f6fb-2e65-42e0-97a3-4a1c9ab57d4f/AAABm8CJNHQ/AAABnSSvrFg/16x9-big/boerse-476.jpg?width=1280",
-          "published": "2026-12-21T17:33:03+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Modell Mélenchon: Rezept gegen Rechts oder riskante Medizin?",
+          "url": "https://www.telepolis.de/article/Modell-Melenchon-Rezept-gegen-Rechts-oder-riskante-Medizin-11568273.html",
+          "summary": "Wut und Wahlen: Frankreichs Linkspopulisten punkten mit Realpolitik im Alltag und Rebellion im Ton – doch nicht ohne Sorgenfalten. Eine Analyse.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/4/3/1/shutterstock_2487229009_ausschnitt-d58249159a07d510.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-21T23:00:00+00:00"
+        },
         {
           "title": "USA: Wenn die Bevölkerungsuhr rückwärts läuft",
           "url": "https://www.telepolis.de/article/USA-Wenn-die-Bevoelkerungsuhr-rueckwaerts-laeuft-11568213.html",
@@ -118,15 +127,6 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/3/3/5/shutterstock_2767161427-090de2b63a768c5d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-21T13:00:00+00:00"
-        },
-        {
-          "title": "Hypergamie in Indien: Warum Bauern in Maharashtra keine Frau finden",
-          "url": "https://www.telepolis.de/article/Hypergamie-in-Indien-Warum-Bauern-in-Maharashtra-keine-Frau-finden-11567406.html",
-          "summary": "Im Dorf heißt es: Wir wollen keinen Bauern als Mann. Schuld seien junge Frauen. Ein Forscher sieht eher Väter und Brüder am Zug. (Teil 3 und Schluss)",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/9/8/7/shutterstock_2828052133-796829a5b669bd70.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-21T11:00:00+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "USA: US-Konflikt um Grönland: Regierungschef fürchtete Entführung",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-groenland-jens-frederik-nielsen-entfuehrung-li.3593852",
-          "summary": "Als Trump damit drohte, die Arktisinsel zu übernehmen, bereitete sich Jens-Frederik Nielsen auch auf eine mögliche Entführung seiner Person vor. Das sagt er in einem Interview des dänischen Rundfunks.",
+          "title": "Kommissarische UN-Generalsekretärin: Sie soll als erste Frau an der Spitze der Vereinten Nationen stehen",
+          "url": "https://www.sueddeutsche.de/politik/catherine-pollard-un-kommissarische-generalsekretaerin-portraet-sicherheitsrat-vereinte-nationen-li.3599756",
+          "summary": "Catherine Pollard arbeitet seit mehr als drei Jahrzehnten für die UN. Wer ist die Kandidatin, auf die sich der Sicherheitsrat für eine Übergangsphase einigen konnte?\nWer ist die Kandidatin, auf die sich der UN-Sicherheitsrat für eine Übergangsphase einigen konnte?",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/21/d5c2dfd8-9728-4089-9a8e-c6b9e012cd16.jpg?q=60&fm=webp&width=1200&rect=0%2C60%2C4000%2C2250",
-          "published": "2026-12-21T16:55:45+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/21/474bdcfb-1af3-4390-b97c-fe374acb4a8e.jpg?q=60&fm=webp&width=1200&rect=0%2C73%2C4000%2C2250",
+          "published": "2026-12-21T22:55:42+00:00"
         },
         {
-          "title": "Kanzler Merz: „Die Politik hat die Bürger, die sie verdient“",
-          "url": "https://www.sueddeutsche.de/kultur/interview-friedrich-merz-thorsten-faas-politologe-kommunikation-li.3595679",
-          "summary": "Der Berliner Politologe Thorsten Faas über das wandelnde Kommunikationsdesaster Friedrich Merz – und die eine notorisch vernachlässigte Bedingung wirklich guter Politik.",
+          "title": "Guterres-Nachfolge: Catherine Pollard soll kommissarische UN-Generalsekretärin werden",
+          "url": "https://www.sueddeutsche.de/politik/un-catherine-pollard-generalsekretaerin-kommissarisch-antonio-guterres-streit-sicherheitsrat-li.3599689",
+          "summary": "Der zerstrittene Sicherheitsrat hat sich zumindest auf eine Übergangslösung geeinigt: Zwei Monate soll die 66-Jährige aus Guyana an der UN-Spitze stehen.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/18/119b9002-9c59-4290-be43-476f93cd65b2.jpg?q=60&fm=webp&width=1200&rect=0%2C960%2C2667%2C1500",
-          "published": "2026-12-21T15:06:27+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/21/58a89bf8-e0dd-440c-9d06-8be2969d76d8.jpg?q=60&fm=webp&width=1200&rect=0%2C292%2C4000%2C2250",
+          "published": "2026-12-21T22:36:50+00:00"
         },
         {
-          "title": "Bayerische Staatsoper: Ein Gespenst mit schlechtem Gewissen",
-          "url": "https://www.sueddeutsche.de/kultur/donizetti-maria-stuarda-bayerische-staatsoper-li.3597270",
-          "summary": "Die Regie taugt wenig, aber am Ende ist das egal: Donizettis „Maria Stuarda“ an der Bayerischen Staatsoper ist musikalisch und sängerisch bester Belcanto.\nDie Regie taugt nicht viel, die Musik umso mehr: \"Maria Stuarda\" an er Bayerischen Staatsoper",
+          "title": "Bundespolitik: CSU-Landesgruppenchef schlägt Ländern AfD-Prüfung ohne den Bund vor",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-csu-landesgruppenchef-li.3587609",
+          "summary": "„Der Bund ist nicht die Problemhalde der Länder“, sagt Alexander Hoffmann. Diese hätten selbst die Möglichkeit, ein Verbotsverfahren einzuleiten und auch eine Arbeitsgruppe einzusetzen.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/21/b73a1841-598e-482f-838e-6bbd8b08f139.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-21T15:05:50+00:00"
+          "image": "https://www.sueddeutsche.de/2026/11/11/c1e32c81-d3d8-4243-bddf-cb96e75ca65d.jpg?q=60&fm=webp&width=1200&rect=11%2C679%2C3430%2C1929",
+          "published": "2026-12-21T22:09:32+00:00"
         }
       ]
     }
