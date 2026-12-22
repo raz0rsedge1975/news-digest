@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-22T09:15:55.165290+00:00",
-  "timestamp": "22.12.2026, 10:15:55",
+  "generated": "2026-12-22T13:17:22.782687+00:00",
+  "timestamp": "22.12.2026, 14:17:22",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Zum Rückzug bereit: Commerzbank-Vorstand um Bettina Orlopp knickt vor der UniCredit ein",
-          "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/commerzbank-gegen-unicredit-vier-vorstaende-stimmen-rueckzug-gegen-millionenabfindungen-zu-accg-201798168.html",
-          "summary": "Gegen Abfindungen in Millionenhöhe würden vier Vorstandsmitglieder der Commerzbank den Führungswechsel zulassen. Damit deeskaliert der Konflikt mit der UniCredit. Wer bleibt dauerhaft – und warum?",
+          "title": "US-Exportkontrollen: Das ist ein Angriff auf Europa",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
+          "summary": "Die Vereinigten Staaten wollen ihre scharfen Exportkontrollen gegenüber China auch ihren Verbündeten aufzwingen. Brüssel muss ins Handeln kommen – und zwar schnell.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/f051ad86b2ca/w2304h1203x0y218o/202609/43601.0.2527121180/hochrelevante-technik-zur.webp",
+          "published": "2026-12-22T12:32:07+00:00"
+        },
+        {
+          "title": "Trumpf: An diesem deutschen Unternehmen hängt die KI-Welt",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/trumpf-warum-deutschlands-ki-chips-von-einem-schwaben-abhaengen-accg-201712044.html",
+          "summary": "Ohne den schwäbischen Maschinenbauer Trumpf gäbe es die stärksten Chips für die Künstliche Intelligenz nicht. Das bringt das Unternehmen in eine geopolitisch brisante Lage – wie auch die neuen US-Exportkontrollen zeigen.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/a95cc171e212/w8256h4313x0y711o/202612/46c1ffff-5873-4fa0-9497-9dc2306a082d/ein-trumpf-mitarbeiter-im.webp",
+          "published": "2026-12-22T12:31:38+00:00"
+        },
+        {
+          "title": "Stephan Lessenich: „Wir erleben eine autoritäre Umstrukturierung der Universität von innen“",
+          "url": "https://www.faz.net/aktuell/feuilleton/debatten/soziologe-stephan-lessenich-ueber-die-bedrohung-der-hochschulfreiheit-accg-201760089.html",
+          "summary": "Die Universitäten stehen unter enormem politischen und finanziellem Druck. Ein Gespräch mit Stephan Lessenich, dem Direktor des Frankfurter Instituts für Sozialforschung, über innere und äußere Bedrohungen der Wissenschaftsfreiheit.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/0cd6c9af575c/w6367h3326x573y987o/202605/43601.0.2103407417/nur-christiane-vorspel-it.webp",
-          "published": "2026-12-22T07:59:19+00:00"
-        },
-        {
-          "title": "Unsicherer als erhofft: „Robotaxis tun ziemlich oft Dinge, wegen derer ein Fahrer seinen Führerschein verlieren würde“",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/waymo-und-das-autonome-fahren-zweifel-an-den-robotaxis-waechst-accg-201792233.html",
-          "summary": "Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/1db1f0a657a7/w6000h3135x0y433o/202605/43601.0.2038103446/zuletzt-oefter-in-brenzligen.webp",
-          "published": "2026-12-22T05:22:34+00:00"
-        },
-        {
-          "title": "Debatte um Verbot: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-          "url": "https://www.faz.net/aktuell/politik/inland/merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage-accg-201797807.html",
-          "summary": "Im Streit um die Prüfung eines AfD-Verbotsantrags legt sich der Kanzler mit der Mehrheit der Ministerpräsidenten der Länder an – und mit der designierten SPD-Vorsitzenden. Ihren Vorschlag dazu blockt er ab.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/9bf629b4573b/w6000h3135x0y540o/202612/19a46045-cd90-4297-90e3-c04e303c6d89/bundeskanzler-friedrich-merz.webp",
-          "published": "2026-12-22T03:20:54+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/df51e0113b7f/w5782h3021x0y594o/202612/60e06f41-8722-4cc2-9a80-0b8ba75f4168/von-sachzwaengen-umstellt.webp",
+          "published": "2026-12-22T12:26:43+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Florian Fritsch: Internationale Ermittlergruppe soll deutschen Investor jagen",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen-a-1456b2a0-300a-4e17-8e4d-85b8c0ba0f7d",
-          "summary": "In Wien laufen Ermittlungen gegen den deutschen Unternehmer Florian Fritsch. Nun könnte eine internationale Fahndergruppe den Fall aufrollen – wenn Liechtenstein denn mitmacht.",
+          "title": "Friedrich Merz: SPD-Ministerpräsidenten werfen Kanzler beim AfD-Umgang Blockade vor",
+          "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-spd-ministerpraesidenten-werfen-kanzler-beim-afd-umgang-blockade-vor-a-abd0d9d2-9528-46ec-885d-8c96d27fa8b2",
+          "summary": "Die Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD, doch der Kanzler stellt sich quer. Die Empörung in den Landeshauptstädten ist groß, über Parteigrenzen hinweg.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a996fafd-baa3-473e-be93-7fea3f913bcb_w1200_r1.778_fpx65.26_fpy44.99.jpg",
-          "published": "2026-12-22T08:33:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/a75c31fc-a413-4b31-9ee2-19c8893e2e5d_w1200_r1.778_fpx50_fpy47.jpg",
+          "published": "2026-12-22T11:34:00+00:00"
         },
         {
-          "title": "Ukraine: Kyjiws Truppen gaukeln Russlands Drohnen vor, plötzlich über Lima zu sein",
-          "url": "https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27",
-          "summary": "Mit GPS-Störern versucht die Ukraine, Luftangriffe aus Russland abzuwehren – mit einigem Erfolg. Allerdings verfahren sich in Kyjiw jetzt öfter die Taxis.",
+          "title": "Westjordanland: Israel räumt Siedler-Außenposten",
+          "url": "https://www.spiegel.de/ausland/westjordanland-israel-raeumt-siedler-aussenposten-a-85f1307f-d9d8-444b-a7f1-1034ded4e7a7",
+          "summary": "Israels neue Regierung geht gegen radikale Siedler vor: Sicherheitskräfte haben einen Siedler-Außenposten im besetzten Westjordanland geräumt. Es gab mehrere Festnahmen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/55cebfaf-774f-4ca2-b57b-e1903c65548d_w1200_r1.778_fpx51.33_fpy55.jpg",
-          "published": "2026-12-22T08:18:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/dc10ab0d-087f-4542-8291-98dd96191c8e_w1200_r1.778_fpx45_fpy60.jpg",
+          "published": "2026-12-22T11:03:00+00:00"
         },
         {
-          "title": "Umwelthilfe wirft Städten »Ramsch« vor und fordert deutlich höhere Parkgebühren",
-          "url": "https://www.spiegel.de/wirtschaft/service/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd",
-          "summary": "In mehr als jeder zweiten großen Stadt in Deutschland kostet eine Stunde Parken höchstens einen Euro. Das hat die Umwelthilfe erhoben – und appelliert an die Kommunen, die Preise anzuheben.",
+          "title": "Löhne und Gehälter in Deutschland: Akademiker erzielen wieder höchste Zuwächse",
+          "url": "https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse-a-b4019e98-944f-48f6-97fa-d215c2d89a7d",
+          "summary": "Ein Studium lohnt sich doch: Nach mageren Jahren legen die Löhne von Uniabsolventen wieder kräftiger zu. Auch für andere Beschäftigte stiegen die Gehälter stärker als die Preise – mit einer Ausnahme.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/42bb5bd4-74ae-4879-b409-0845a9696b38_w1200_r1.778_fpx42.84_fpy44.98.jpg",
-          "published": "2026-12-22T07:27:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/3586501f-89e3-4ce2-afac-56de381da912_w1200_r1.778_fpx50_fpy52.jpg",
+          "published": "2026-12-22T10:44:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-          "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-          "summary": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+          "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
+          "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
+          "summary": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/35cfb3fd-21f2-4583-bab7-e50d7d61a3f3/AAABopz_Puk/AAABnSSvrFg/16x9-big/moskau-436.jpg?width=1280",
-          "published": "2026-12-22T09:05:03+00:00"
+          "image": "https://images.tagesschau.de/image/81f0d294-a4e6-400b-97ed-e0fc6140d85e/AAABmThgBpQ/AAABnSSvrFg/16x9-big/ekrem-imamoglu-110.jpg?width=1280",
+          "published": "2026-12-22T12:28:56+00:00"
         },
         {
-          "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-          "summary": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+          "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+          "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+          "summary": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/ba26179d-2848-4711-999c-e9717f687202/AAABoc9s7Gc/AAABnSSvrFg/16x9-big/boerse-574.jpg?width=1280",
-          "published": "2026-12-22T09:02:41+00:00"
+          "image": "https://images.tagesschau.de/image/c82fcaa2-58cf-4590-baab-bd1771fa421c/AAABop2ThT0/AAABnSSvrFg/16x9-big/gadi-eisenkot-124.jpg?width=1280",
+          "published": "2026-12-22T11:47:00+00:00"
         },
         {
-          "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-          "summary": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
+          "title": "Aus für telefonische Krankschreibung - oder nicht?",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
+          "summary": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisieren das.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABopu9hRM/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1280",
-          "published": "2026-12-22T08:59:05+00:00"
+          "image": "https://images.tagesschau.de/image/d5da7b21-7255-4f90-86cc-6249fb5e3055/AAABk6rx57g/AAABnSSvrFg/16x9-big/telefonische-krankschreibung-114.jpg?width=1280",
+          "published": "2026-12-22T11:14:52+00:00"
         }
       ]
     },
@@ -102,31 +102,31 @@
       "source": "Telepolis",
       "headlines": [
         {
-          "title": "Markus Lanz: Dafür lohnen sich die Fernseh-Gebühren",
-          "url": "https://www.telepolis.de/article/Markus-Lanz-Dafuer-lohnen-sich-die-Fernseh-Gebuehren-11569010.html",
-          "summary": "Zum Jahresabschluss gelingt dem Moderator etwas Bemerkenswertes: Er lässt kontroverse Debatten über Europas Zukunft und den Ukraine-Krieg zu. Eine Kritik.",
+          "title": "US-Demokraten: Krieg gegen Kuba wäre „Einladung zur Katastrophe“",
+          "url": "https://www.telepolis.de/article/US-Demokraten-Krieg-gegen-Kuba-waere-Einladung-zur-Katastrophe-11569309.html",
+          "summary": "Ein Krieg gegen die Insel würde teuer und langwierig, fürchtet der designierte Ausschusschef Reed. Peking kündigte nach neuen Sanktionen Gegenmaßnahmen an.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/8/0/4/Master_2_Lanz-7f1c2937a64658d4.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-22T08:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/9/5/7/shutterstock_2142117495_ausschnitt-3d17bd8d5111452a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-22T13:00:00+00:00"
         },
         {
-          "title": "Wildbret zum Festmahl – unbedenklich oder gesundheitsgefährdend?",
-          "url": "https://www.telepolis.de/article/Wildbret-zum-Festmahl-unbedenklich-oder-gesundheitsgefaehrdend-11567684.html",
-          "summary": "Fleisch von Wildtieren gilt als gesund, doch es kann auch mit Keimen und Giften belastet sein. Worauf beim Kauf und bei der Verarbeitung zu achten ist.",
+          "title": "25 Jahre Euro: Nur 1,4 % Inflation – warum sich der Teuro trotzdem echt anfühlte",
+          "url": "https://www.telepolis.de/article/25-Jahre-Euro-Nur-1-4-Inflation-warum-sich-der-Teuro-trotzdem-echt-anfuehlte-11569044.html",
+          "summary": "Destatis zeigt: Die Inflation lag 2002 bei nur 1,4 Prozent. Trotzdem fühlte sich der Euro für viele wie ein Teuro an – ein Schweizer Ökonom erklärt, warum.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/2/6/wild2_Zeichenfla__che_1-4d0c4fb4632ca134.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-22T07:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/8/2/1/shutterstock_2619380565_ausschnitt-6f0695ced4cbbac0.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-22T12:00:00+00:00"
         },
         {
-          "title": "Modell Mélenchon: Rezept gegen Rechts oder riskante Medizin?",
-          "url": "https://www.telepolis.de/article/Modell-Melenchon-Rezept-gegen-Rechts-oder-riskante-Medizin-11568273.html",
-          "summary": "Wut und Wahlen: Frankreichs Linkspopulisten punkten mit Realpolitik im Alltag und Rebellion im Ton – doch nicht ohne Sorgenfalten. Eine Analyse.",
+          "title": "Steuern runter, Beiträge rauf: Was 2027 wirklich auf dem Konto ankommt",
+          "url": "https://www.telepolis.de/article/Steuern-runter-Beitraege-rauf-Was-2027-wirklich-auf-dem-Konto-ankommt-11567948.html",
+          "summary": "Die Steuerreform verspricht 10 Milliarden Entlastung. Doch wer keine Kinder hat und gut verdient, verliert durch höhere Beiträge bis zu 709 Euro im Jahr.",
           "source": "Telepolis",
           "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/4/3/1/shutterstock_2487229009_ausschnitt-d58249159a07d510.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-21T23:00:00+00:00"
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/2/6/2/shutterstock_4220220381-527e430c2861debd.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-22T10:00:00+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Newsblog zu Sachsen-Anhalt: Sternsinger meiden Magdeburger Staatskanzlei",
-          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-siegmund-sternsinger-kirche-li.3591920",
-          "summary": "Grund ist die Regierungsübernahme der AfD. Völkischer Nationalismus und Christentum seien nicht vereinbar, erklärt das Bistum Magdeburg.\nDas Bistum Magdeburg begründet die Absage damit, dass völkischer Nationalismus und Christentum nicht vereinbar seien.",
+          "title": "Kathleen Krüger beim Hamburger SV: Ihre erste Entlassung",
+          "url": "https://www.sueddeutsche.de/sport/krueger-cardoso-hsv-entlassung-frauen-li.3600060",
+          "summary": "Seit Sommer ist Kathleen Krüger Sportchefin beim HSV – jetzt hat sie erstmals einen Trainer entlassen. Es trifft Rodolfo Cardoso, den Coach des Frauenteams.\nSeit Sommer ist Kathleen Krüger Sportchefin beim HSV – nun hat sie erstmals einen Trainer entlassen.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2025/11/12/f8a94cff-a03e-46c5-a359-3fa5f95b4515.jpg?q=60&fm=webp&width=1200&rect=0%2C27%2C3000%2C1687",
-          "published": "2026-12-22T07:36:11+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/22/94779ac4-87f8-4861-a1e4-dee4d1e3475c.jpg?q=60&fm=webp&width=1200&rect=118%2C297%2C3801%2C2138",
+          "published": "2026-12-22T12:26:17+00:00"
         },
         {
-          "title": "Bundespolitik: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-          "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-cdu-kanzler-friedrich-merz-li.3587609",
-          "summary": "Zwölf von 16 Bundesländern haben die Bundesregierung aufgefordert, eine Bund-Länder-Arbeitsgruppe zur AfD einzurichten. Kanzler Merz sagt nun: Die wird es nicht geben.",
+          "title": "Leute: Wollen wir zusammen spielen?",
+          "url": "https://www.sueddeutsche.de/panorama/scarlett-johansson-robert-pattinson-batman-rolle-promis-li.3600043",
+          "summary": "Scarlett Johansson bittet Robert Pattinson um eine Rolle, Daniel Radcliffe lässt sich im Publikum nicht gerne anglotzen und David Letterman möchte das Ende der Menschheit von einem guten Platz aus verfolgen.\nDaniel Radcliffe will nicht wieder Harry Potter spielen.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/22/e0890123-9149-4f73-9f7e-eebcb9e57650.jpg?q=60&fm=webp&width=1200&rect=0%2C93%2C4000%2C2250",
-          "published": "2026-12-22T03:49:33+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/22/1ac37054-dd1a-4c1b-a6e1-b9d4434dc6b8.jpg?q=60&fm=webp&width=1200&rect=139%2C90%2C3495%2C1966",
+          "published": "2026-12-22T12:24:21+00:00"
         },
         {
-          "title": "USA: US-Kongress beschließt Gesetze zu Chiplieferungen nach China",
-          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-jensen-huang-nvidia-china-ki-kuenstliche-intelligenz-kongress-senat-repraesentantenhaus-chips-li.3593852",
-          "summary": "Die amerikanischen Gesetzgeber wollen leistungsstarke KI-Chips aus den USA von China fernhalten. Doch von den neuen Regeln könnten teilweise auch europäische Zulieferer betroffen sein.\nDrei neue Gesetze sollen leistungsstarke KI-Chips aus den USA von China fernhalten.",
+          "title": "Bundesregierung: Warum Merz in der AfD-Debatte neuen Streit riskiert",
+          "url": "https://www.sueddeutsche.de/politik/afd-verbot-friedrich-merz-bundesrat-bund-laender-arbeitsgruppe-dobrindt-li.3600037",
+          "summary": "Der Kanzler erteilt einer gemeinsamen Arbeitsgruppe mit dem Auftrag, ein Verbotsverfahren zu prüfen, eine scharfe Absage. Gleichzeitig warnt er vor „ethnischen Säuberungen“ in Sachsen-Anhalt.\nMerz erteilt der von zwölf Ländern geforderten Prüfgruppe eine Absage – und stellt sich …",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/22/cbeb3771-8994-430a-a1e4-0e05a10d3952.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-22T03:04:38+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/22/b4037c39-27aa-41b2-a632-05e76d9beafd.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
+          "published": "2026-12-22T11:22:24+00:00"
         }
       ]
     }
