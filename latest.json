@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-23T09:17:36.411299+00:00",
-  "timestamp": "23.12.2026, 10:17:36",
+  "generated": "2026-12-23T13:16:28.532459+00:00",
+  "timestamp": "23.12.2026, 14:16:28",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Zum Tod von Eastwood: Der Mann, der die Kamera in den Hinterhalt lockte",
-          "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/clint-eastwood-ist-tot-nachruf-auf-den-schauspieler-und-regisseur-accg-201801280.html",
-          "summary": "Zu säuerlich, der Adamsapfel zu auffällig: Die Kinostudios wollten Clint Eastwood nicht als Helden. Dann kamen drei Italowestern und „Dirty Harry“. Über die Anfänge eines Stars, der jetzt mit 96 Jahren gestorben ist.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/fdc385e97477/w3000h1567x0y407o/202211/43601.0.1101908264/sein-urteil-steht-schon-fest.webp",
-          "published": "2026-12-23T08:31:03+00:00"
-        },
-        {
-          "title": "Gauck im Interview: „Nicht so tun, als stünde der Faschismus vor der Tür“",
-          "url": "https://www.faz.net/aktuell/politik/inland/joachim-gauck-ueber-friedrich-merz-der-wille-zu-fuehren-ist-erkennbar-das-vermoegen-bislang-nicht-accg-201781030.html",
-          "summary": "Der frühere Bundespräsident sieht die erste AfD-Regierung „nicht als Katastrophe“. Beim Kanzler vermisst Joachim Gauck die Führungsqualitäten von Gerhard Schröder.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/86b2e86ce8d2/w5563h2906x0y401o/87027381-b983-42f0-b8c8-f3161bd606af-261214_PIL_Gauck_24.jpg/joachim-gauck-bundespraesident.webp",
-          "published": "2026-12-23T06:45:37+00:00"
-        },
-        {
-          "title": "Deutschland Liveblog: Siegmund macht früheren Personenschützer Haseloffs zum persönlichen Referenten",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmund-macht-frueheren-personenschuetzer-haseloffs-zum-persoenlichen-referenten-faz-110093143.html",
-          "summary": "Bericht: Staatskanzleichef Nothdurft war Jugendschutzbeauftragter von rechtsextremem Verlag +++ Siegmund: Kündigung der Medienstaatsverträge auf den Weg gebracht +++ alle Entwicklungen im Liveblog",
+          "title": "Landesbischof Kramer: „Es wird mit Lug, Trug und Verrat gearbeitet“",
+          "url": "https://www.faz.net/aktuell/politik/inland/landesbischof-friedrich-kramer-warnt-vor-der-afd-accg-201796918.html",
+          "summary": "Landesbischof Friedrich Kramer spricht über die Stimmung in Sachsen-Anhalt und erklärt, warum der Faschismusdiskurs mit der Erfahrung vieler Leute nicht zusammenpasst.",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/2f8401c1c957/w6144h3210x0y443o/202612/39ee2608-0a45-4734-b514-e9784034be27/bekommt-persoenliche.webp",
-          "published": "2026-12-23T06:09:00+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/276223ae46f5/w2052h1072x55y91o/v/2026/12/23/6Mdy1Pgc/der-landesbischof-der.webp",
+          "published": "2026-12-23T12:47:12+00:00"
+        },
+        {
+          "title": "Sicherheitspolitik: Hier löste die Regierung ihre Reformversprechen ein",
+          "url": "https://www.faz.net/aktuell/politik/inland/in-der-sicherheitspolitik-loeste-die-regierung-ihre-reformversprechen-ein-accg-201798605.html",
+          "summary": "Innerhalb eines Jahres hat die Koalition nahezu alle Sicherheitsbehörden reformiert. Wie das funktioniert hat – und wo es trotzdem hakt.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/25742426d0a0/w1662h868x390y466o/202606/43601.0.2224271880/einweihung-des-gemeinsamen.webp",
+          "published": "2026-12-23T11:37:52+00:00"
+        },
+        {
+          "title": "Regierung Siegmund: Neonazis, Gewalttäter – in Sachsen-Anhalt machen sie Karriere",
+          "url": "https://www.faz.net/aktuell/politik/inland/afd-regierung-in-sachsen-anhalt-neonazis-und-gewalttaeter-machen-karriere-201801564.html",
+          "summary": "Alle paar Tage gibt es Berichte über die problematische Vergangenheit des AfD-Regierungspersonals in Sachsen-Anhalt. Man sollte darüber nicht abstumpfen.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/c2cbfc8df8d3/w5000h2612x0y361o/202612/d9ac0423-1ca9-49cf-a1c2-d9d14ed72ee6/sollte-fuer-recht-und-ordnung.webp",
+          "published": "2026-12-23T10:45:18+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Joachim Gauck: Früherer Bundespräsident stellt Führungsfähigkeit von Friedrich Merz infrage",
-          "url": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f",
-          "summary": "Joachim Gauck äußert sich ungewöhnlich kritisch über den Kanzler. Bei Friedrich Merz sei zwar der Wille erkennbar, das Land aus der Krise zu führen, aber »das Vermögen bislang nicht«.",
+          "title": "Sondervermögen: Millionen Euro für Kitas – aber nur 372.000 Euro sind abgeflossen",
+          "url": "https://www.spiegel.de/politik/deutschland/sondervermoegen-millionen-euro-fuer-kitas-aber-nur-372-000-euro-sind-abgeflossen-a-79f3d400-bef4-4391-b567-bdc2ab5bc3ef",
+          "summary": "Schulen und Kitas sollen massiv vom Sondervermögen profitieren. Doch die Antwort auf eine Kleine Anfrage der Linken zeigt: Die vorgesehenen Mittel für 2026 wurden bisher kaum angetastet.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/077bbe71-0a22-44ee-89a6-d76d4b564cc3_w1200_r1.778_fpx52.66_fpy55.jpg",
-          "published": "2026-12-23T08:47:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/12237050-c590-4a16-a347-8aaf316e46ee_w1200_r1.778_fpx34_fpy49.jpg",
+          "published": "2026-12-23T12:15:00+00:00"
         },
         {
-          "title": "AfD-Verbotsverfahren: CDU-Regierungschefs hoffen auf weitere Gespräche mit dem Bund",
-          "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-cdu-regierungschefs-hoffen-auf-weitere-gespraeche-mit-dem-bund-a-5481e8bb-d612-411e-816f-71024851788c",
-          "summary": "Eine Mehrheit der Bundesländer will eine Arbeitsgruppe zur Prüfung eines AfD-Verbots, Bundeskanzler Friedrich Merz ist dagegen. Nun versuchen mehrere CDU-Ministerpräsidenten, die Wogen zu glätten.",
+          "title": "Drogen und Abhängigkeit: Warum sollten wir Kokain legalisieren, Heino Stöver?",
+          "url": "https://www.spiegel.de/gesundheit/drogen-und-abhaengigkeit-warum-sollten-wir-kokain-legalisieren-heino-stoever-a-e9d7de09-862b-4652-a9e6-0d665c3cde43",
+          "summary": "In der Schweiz sollen Crack-Süchtige Kokain zum Inhalieren bekommen. Einer der renommiertesten Suchtforscher erklärt, warum Verbote kaum etwas bringen – und wieso viele Kokainkonsumenten nie abhängig werden.\nIn der Schweiz sollen Cracksüchtige Kokain zum Inhalieren bekommen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d61889b4-4854-425f-ac02-bd092e03e99b_w1200_r1.778_fpx51.32_fpy55.jpg",
-          "published": "2026-12-23T08:25:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/e12e8446-e4b6-40c8-afe5-c8384bda5333_w1200_r1.778_fpx45_fpy53.jpg",
+          "published": "2026-12-23T12:14:00+00:00"
         },
         {
-          "title": "Gadi Eisenkot trifft Donald Trump in Mar-A-Lago: Neue Freunde, alte Probleme",
-          "url": "https://www.spiegel.de/ausland/gadi-eisenkot-trifft-donald-trump-in-mar-a-lago-neue-freunde-alte-probleme-a-efbc2720-9942-4aa9-b09d-ec674d385bfb",
-          "summary": "Israels neuer Premier Gadi Eisenkot hat sich erstmals mit US-Präsident Donald Trump getroffen. Er bekam nicht alles, was er wollte.",
+          "title": "Ukraine: An diesem Zug lässt sich ablesen, wie es dem Land wirklich geht",
+          "url": "https://www.spiegel.de/ausland/ukraine-an-diesem-zug-laesst-sich-ablesen-wie-es-dem-land-wirklich-geht-a-eb91ef61-fd6e-4e62-b29f-a97c95abbf30",
+          "summary": "1116 Kilometer fährt Zug 021 von der Ostfront bis an die Westgrenze der Ukraine. An Bord: Soldaten, Familien, Schaffnerinnen, ein Arzt, eine Bettlerin. Allen stellt sich die Frage: flüchten oder standhalten?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/52d1feaf-10cf-4a2c-b9c3-19ec6cd1aedc_w1200_r1.778_fpx53_fpy44.jpg",
-          "published": "2026-12-23T08:19:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/4d281d27-b5e0-4d5e-8bf5-a4bf4cd6fb73_w1200_r1.778_fpx50_fpy50.jpg",
+          "published": "2026-12-23T11:19:00+00:00"
         }
       ]
     },
@@ -70,37 +70,55 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
-          "summary": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
+          "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
+          "summary": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/73febd33-5438-4992-a9bd-94ba5a4e7a0a/AAABoqHpxyM/AAABnSSvrFg/16x9-big/dejan-soskic-100.jpg?width=1280",
-          "published": "2026-12-23T09:12:13+00:00"
+          "image": "https://images.tagesschau.de/image/80960678-b67e-4c16-bf90-19bb52854c30/AAABoqMHgzY/AAABnSSvrFg/16x9-big/spende-spendentafel-100.jpg?width=1280",
+          "published": "2026-12-23T13:11:48+00:00"
         },
         {
-          "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-          "url": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
-          "summary": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
+          "title": "Wetter an Weihnachten wird windig und grau",
+          "url": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
+          "summary": "Die Wetteraussichten für die kommenden Weihnachtsfeiertage laden dazu ein, es sich zuhause gemütlich zu machen: Laut Deutschem Wetterdienst wird es wechselhaft und windig. Nur in den Höhenlagen kann es schneien.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/1fff4f04-5756-489e-8b6e-77c506ef3891/AAABojW3byI/AAABnSSvrFg/16x9-big/anthropic-162.jpg?width=1280",
-          "published": "2026-12-23T08:53:41+00:00"
+          "image": "https://images.tagesschau.de/image/7e736b57-082d-4d74-bdeb-9e4c91762cf5/AAABoqLPNq8/AAABnSSvrFg/16x9-big/regen-weihnachtsbaum-100.jpg?width=1280",
+          "published": "2026-12-23T13:06:54+00:00"
         },
         {
-          "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
-          "summary": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+          "title": "Marktbericht: Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
+          "summary": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/756bcbc2-6ef0-4b28-9de6-2098c343ead6/AAABoqHW61I/AAABnSSvrFg/16x9-big/usa-trump-eisenkot-102.jpg?width=1280",
-          "published": "2026-12-23T07:39:06+00:00"
+          "image": "https://images.tagesschau.de/image/458fa77a-b8db-40cb-989d-e4966feb0d7f/AAABoqKBU3I/AAABnSSvrFg/16x9-big/tankstelle-440.jpg?width=1280",
+          "published": "2026-12-23T13:00:29+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "EU gibt der Ukraine Milliarden – und halbiert ihre Stahlquoten",
+          "url": "https://www.telepolis.de/article/EU-gibt-der-Ukraine-Milliarden-und-halbiert-ihre-Stahlquoten-11570143.html",
+          "summary": "Brüssel verspricht Kiew Vorrang beim Stahlhandel. Mehr Kontingente bekommen ab Januar aber Japan und Vietnam – die Ukraine geht leer aus.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/3/7/8/Stahlwerk-436fdcbb86cd1d2e.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-23T10:41:00+00:00"
+        },
+        {
+          "title": "Ein Nachdenker weniger",
+          "url": "https://www.telepolis.de/article/Ein-Nachdenker-weniger-11570413.html",
+          "summary": "Kritischer Journalist und Publizist: Jens Berger ist am 13. Dezember im Alter von 54 Jahren verstorben. Ein Nachruf.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/4/9/1/Mus__e_Rodin_1__1__ausschnitt-c16fb23e612c9ccf.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-23T09:15:00+00:00"
+        },
         {
           "title": "Medienjahr 2026: Die Konzerne wachsen, der Tag hat weiter 24 Stunden",
           "url": "https://www.telepolis.de/article/Medienjahr-2026-Die-Konzerne-wachsen-der-Tag-hat-weiter-24-Stunden-11569520.html",
@@ -109,24 +127,6 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/0/6/4/Master_Bartels-8df17d28f33153b9.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-23T08:00:00+00:00"
-        },
-        {
-          "title": "BMV-Reform: Autonome Busse und Lkw sollen schneller auf die Straße",
-          "url": "https://www.telepolis.de/article/BMV-Reform-Autonome-Busse-und-Lkw-sollen-schneller-auf-die-Strasse-11567612.html",
-          "summary": "Noch nicht vollautonom, aber schon im Einsatz: Das BMV will autonome Fahrzeuge im ÖPNV und in der Logistik per Eckpunktepapier beschleunigen.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/0/9/0/LKW-Front-autonom_Zeichenfla__che_1-5975c6f6b6bf1028.gif?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-23T07:00:00+00:00"
-        },
-        {
-          "title": "Marxistische Theorie neu gelesen: Ingar Soltys 36-Bände-Projekt",
-          "url": "https://www.telepolis.de/article/Marxistische-Theorie-neu-gelesen-Ingar-Soltys-36-Baende-Projekt-11568369.html",
-          "summary": "Ingar Solty legt 200 Jahre Systemkritik neu auf. Dabei überrascht ihn ein vergessener Denker. Wer ist der Mann, der heutige Krisen schon vorausahnte?",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/4/7/9/sprechblasen-2_ho-dffcdeeb34decfe1.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-22T23:00:00+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Vollmondnacht: Weihnachten bringt den größten Supermond des Jahres",
-          "url": "https://www.sueddeutsche.de/panorama/supermond-heiligabend-weihnachten-vollmond-li.3600574",
-          "summary": "In der kommenden Nacht zu Heiligabend kommt der voll zu sehende Mond der Erde so nah wie kein anderer Vollmond in diesem Jahr.",
+          "title": "Krieg in der Ukraine: Ukraine: Mindestens 14 Tote bei russischen Angriffen vor Weihnachtswaffenruhe",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-saporischschja-angriffe-tote-russland-li.3597521",
+          "summary": "Die Ukraine meldet Attacken mit Drohnen, Raketen und Marschflugkörpern. Mehrere Landesteile sind betroffen.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/23/89e6aa22-2d6c-4562-9406-758d9522f974.jpg?q=60&fm=webp&width=1200&rect=0%2C136%2C2063%2C1160",
-          "published": "2026-12-23T08:37:10+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/23/de82c644-c383-44e5-aceb-9a1e5a01926d.jpg?q=60&fm=webp&width=1200&rect=0%2C217%2C4000%2C2250",
+          "published": "2026-12-23T12:23:03+00:00"
         },
         {
-          "title": "Newsblog zu Sachsen-Anhalt: Berichte: Verurteilter Gewalttäter wird Büroleiter des Justizministers",
-          "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-bueroleiter-justizminister-li.3591920",
-          "summary": "Minister Bennet Brämer holt laut „Spiegel“ und MDR Felix Cassel, den ehemaligen NRW-Landeschef der AfD-Jugendorganisation Junge Alternative, in sein Büro. Cassel war den Berichten zufolge 2024 zu sieben Monaten Haftstrafe auf Bewährung verurteilt worden.",
+          "title": "TV- und Streamingtipps: Clint Eastwoods beste Filme",
+          "url": "https://www.sueddeutsche.de/medien/clint-eastwood-filme-fernsehen-tipps-li.3600581",
+          "summary": "„Cry Macho“, „Erbarmungslos“ oder „Die Letzten beißen die Hunde“: Zum Tod von Hollywoodlegende Clint Eastwood aktuelle TV- und Streamingempfehlungen.\nZum Tod von Hollywoodlegende Clint Eastwood: aktuelle TV- und Streamingempfehlungen.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/23/e86edb1f-7a24-48fd-aaae-9358736f524a.png?q=60&fm=webp&width=1200&rect=0%2C169%2C1816%2C1021",
-          "published": "2026-12-23T07:30:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/23/8741ff61-6eb4-41f5-8bb0-e36444491bf4.jpg?q=60&fm=webp&width=1200&rect=0%2C164%2C3000%2C1687",
+          "published": "2026-12-23T11:31:49+00:00"
         },
         {
-          "title": "Krieg in der Ukraine: Ballistische Raketen tauchen Kiew in Finsternis",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-russland-li.3597521",
-          "summary": "Eine Nacht vor einer geplanten Waffenruhe hat die russische Armee die Hauptstadt unter Beschuss genommen. Mehrere Stadtteile sind ohne Strom und Wasser.",
+          "title": "Israel: Selbst Trump fällt ein bitteres Urteil über Netanjahu",
+          "url": "https://www.sueddeutsche.de/meinung/israel-usa-trump-eisenkot-netanjahu-gewalt-kommentar-li.3600560",
+          "summary": "Der US-Präsident sagt über den abgewählten Regierungschef, dieser versuche „mit Sicherheit, die neue Regierung zu sabotieren“. Man könnte aber auch sagen: Dieser stachelt zu Hass und Gewalt auf.\nDer US-Präsident sagt über den abgewählten Regierungschef, dieser versuche „mit …",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/23/baf1bf78-34ba-4ecd-a0d8-39c77e531868.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-23T07:06:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/23/90c9f1e8-3aa3-4901-b90b-4cde67e9f6e5.jpg?q=60&fm=webp&width=1200&rect=0%2C421%2C4000%2C2250",
+          "published": "2026-12-23T11:27:57+00:00"
         }
       ]
     }
