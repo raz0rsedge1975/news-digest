@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:16:24.411866+00:00",
-  "timestamp": "24.12.2026, 18:16:24",
+  "generated": "2026-12-24T21:15:46.106122+00:00",
+  "timestamp": "24.12.2026, 22:15:46",
   "news": [
     {
       "source": "FAZ",
@@ -15,15 +15,6 @@
           "published": "2026-12-24T16:49:23+00:00"
         },
         {
-          "title": "Ökonomin Schnitzer: Chefin der Wirtschaftsweisen für schärfere Pflegereform: „Haus-Verkauf ist zumutbar“",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chefin-der-wirtschaftsweisen-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-accg-201804549.html",
-          "summary": "Die Pflegeversicherung sei „kein Programm zum Erbenschutz“, sagt die Münchner Ökonomin Monika Schnitzer. Ihr Rat: Wer sein Haus im Alter schonen will, könne eine Zusatzversicherung abschließen.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/54cd1facfe19/w6000h3135x0y433o/202612/84d28361-7e3c-4c58-aec8-b857b34bb8f3/monika-schnitzer-am-11.webp",
-          "published": "2026-12-24T15:13:53+00:00"
-        },
-        {
           "title": "Von Gans bis Glockenklang: Ohne diese Rituale ist für uns nicht Weihnachten",
           "url": "https://www.faz.net/aktuell/feuilleton/debatten/weihnachtsrituale-von-gans-und-kartoffelsalat-bis-bescherung-accg-201802456.html",
           "summary": "Rund dreißig Prozent der Deutschen essen an Heiligabend Kartoffelsalat, andere schwören auf die Gans. Eine Verteidigung der Weihnachtsrituale, vom Gänseschmalz bis zur angesengten Pyramide.",
@@ -31,6 +22,15 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/cf2baaeee337/w6720h3511x0y531o/202612/845cc0d1-75fb-40f6-9a4c-f826228b7e80/zerstoerende-befreiung-beim.webp",
           "published": "2026-12-24T14:29:33+00:00"
+        },
+        {
+          "title": "Übernahmekampf: Das Ende der Commerzbank nach 156 wilden Jahren",
+          "url": "https://www.faz.net/aktuell/finanzen/das-ende-der-commerzbank-wie-es-zur-uebernahme-durch-die-unicredit-kam-accg-201795789.html",
+          "summary": "Die Commerzbank verliert ihre Eigenständigkeit. Die Probleme begannen schon vor Jahrzehnten.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/1bc3a64d6b7d/w5915h3090x0y118o/7b06027e-90f8-41ff-99a8-0b4bb564d626-201641114_Innenstadt_Nebel_023.jpg/die-zentrale-der-commerzbank.webp",
+          "published": "2026-12-24T14:02:50+00:00"
         }
       ]
     },
@@ -38,37 +38,55 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-          "url": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f",
-          "summary": "Dreimal sollen über die Weihnachts- und Neujahrstage die Waffen in der Ukraine schweigen. Trotz erster Verstöße dagegen beschwichtigt Präsident Selenskyj.",
+          "title": "Zuversicht in Krisenzeiten: Die Welt ist schlecht. Na und?",
+          "url": "https://www.spiegel.de/psychologie/zuversicht-in-krisenzeiten-die-welt-ist-schlecht-na-und-a-c3e102c0-550d-45a1-ad1b-72ab6683f62f",
+          "summary": "Falls Sie sich fragen, wie man angesichts der Lage zuversichtlich bleiben kann: Ich habe dafür eine Formel erfunden – Scheiße plus X. Es lohnt sich, nach dem X zu suchen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/5079e3c9-7397-4248-9efb-436efb4469d3_w1200_r1.778_fpx60.86_fpy50.jpg",
-          "published": "2026-12-24T16:18:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/dc00226c-5eed-4d85-9ad2-3ac6a3375798_w1141_r1.778_fpx50_fpy65.jpg",
+          "published": "2026-12-24T19:29:00+00:00"
         },
         {
-          "title": "Parentifizierung: Wie man sich mit der eigenen Kindheit versöhnen kann",
-          "url": "https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann-a-67286b74-ec94-4ca8-aad1-791a7f4a58ae",
-          "summary": "Wer in jungen Jahren viel Verantwortung tragen musste, denkt später mitunter: Ich habe meine Kindheit verloren. Wie wir uns mit der eigenen Geschichte versöhnen – und mit den Eltern.",
+          "title": "Israel: Jüdin dokumentiert zunehmende Gewalt gegen Christen",
+          "url": "https://www.spiegel.de/ausland/israel-reisefuehrerin-dokumentiert-zunehmende-gewalt-gegen-christen-a-c20470d9-1fed-4661-88b1-7e5aa43c9cdb",
+          "summary": "Ein verwüstetes Kloster, bespuckte Geistliche, beschmierte Kirchen: Die Reiseführerin Yisca Harani dokumentiert die Gewalt jüdischer Extremisten. Unterwegs mit einer Frau, die sich für die Täter schämt.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/ba4a5c32-81d4-47f9-ad52-f60ec6edcadf_w1200_r1.778_fpx46_fpy53.jpg",
-          "published": "2026-12-24T16:05:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/8acf6bee-0f08-45c0-99ef-7da7c30521ee_w1200_r1.778_fpx51_fpy55.jpg",
+          "published": "2026-12-24T18:12:00+00:00"
         },
         {
-          "title": "Jacky Liang: Der Koch, die Teenager und die 15 Sekunden, die New York erschüttern",
-          "url": "https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0",
-          "summary": "Jacky Liang war nach langer Schicht auf dem Heimweg, als Jugendliche ihn in der U-Bahn erst verhöhnten, dann ins Koma prügelten. Warum der Tod des Einwanderers Zehntausende auf die Straße treibt – und in den USA Wunden aufreißt.",
+          "title": "Bundeswehr: Sie wollen den Kriegsdienst verweigern, bevor es ernst wird – hier lassen sich Männer beraten",
+          "url": "https://www.spiegel.de/politik/deutschland/bundeswehr-viele-junge-maenner-wollen-vorsorglich-den-kriegsdienst-verweigern-wie-das-geht-a-41368635-91a8-4c2d-ad06-3de7a1644c38",
+          "summary": "Bislang genügt es, der Bundeswehr kein Interesse zu erklären. Falls sich das ändern sollte, wollen viele vorsorglich den Dienst aus Gewissensgründen ablehnen. Beratungsstellen zeigen, wie es geht.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/c405a945-66dd-4b4d-a928-ea930acac469_w1200_r1.778_fpx34.65_fpy49.99.jpg",
-          "published": "2026-12-24T14:46:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/6e9fd3b2-e065-4386-be42-22e4ad695a4e_w1200_r1.778_fpx33.34_fpy50.jpg",
+          "published": "2026-12-24T18:08:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+          "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+          "summary": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1280",
+          "published": "2026-12-24T20:11:33+00:00"
+        },
+        {
+          "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+          "summary": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. Kellermann.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/3450cad6-49a4-4d66-a8e7-e2923aba552d/AAABoqk2REU/AAABnSSvrFg/16x9-big/iwan-filipow-100.jpg?width=1280",
+          "published": "2026-12-24T18:00:35+00:00"
+        },
         {
           "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
           "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
@@ -77,24 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/a827c0b1-6158-4ef5-ae0d-fc9c0335d9f6/AAABoqiWGhs/AAABnSSvrFg/16x9-big/ukraine-russland-waffenruhe-verstoesse-100.jpg?width=1280",
           "published": "2026-12-24T16:31:03+00:00"
-        },
-        {
-          "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-          "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-          "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/929979b0-c22a-4cb8-9746-6b9663199272/AAABoqjYOKc/AAABnSSvrFg/16x9-big/paraguay-unwetter-100.jpg?width=1280",
-          "published": "2026-12-24T16:17:52+00:00"
-        },
-        {
-          "title": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
-          "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
-          "summary": "Hopfen reagiert empfindlich auf die Erderwärmung. Die Branche setzt deshalb stärker auf hitzeresistente Neuzüchtungen. Für die Brauereien bedeutet das eine Umstellung. Hat das auch Auswirkungen auf den Geschmack? Von Simon Plentinger.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/4d42f891-2ae6-4af1-b1de-e21aabcf33b1/AAABop4JRNo/AAABnSSvrFg/16x9-big/bier-454.jpg?width=1280",
-          "published": "2026-12-24T14:46:07+00:00"
         }
       ]
     },
@@ -134,6 +134,15 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-weihnachten-kiew-russland-li.3597521",
+          "summary": "Zum ersten Mal seit Langem ruhen an den meisten Frontabschnitten die Waffen – vereinbart sind 48 Stunden. Selenskij spricht von einer Feuerpause, die Leben rettet, und will sie bis in die erste Januarwoche verlängern.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/24/d638a8c2-56e6-4d15-ad83-531f83c2f249.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-24T18:50:00+00:00"
+        },
+        {
           "title": "Münchner Flughafen: Das Mädchen hinter dem Stacheldraht soll nun doch zu seinem Vater dürfen",
           "url": "https://www.sueddeutsche.de/muenchen/muenchen-transit-mutter-tochter-syrien-li.3601016",
           "summary": "Seit mehr als fünf Wochen sitzt eine Syrerin mit ihrer vierjährigen Tochter am Münchner Flughafen fest. Nun macht der UN-Kinderrechtsausschuss den Weg für ein Wiedersehen mit dem Vater frei.",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/22/ef487906-f46b-44a2-8e58-67b7c1fa4c98.jpg?q=60&fm=webp&width=1200&rect=0%2C188%2C3600%2C2025",
           "published": "2026-12-24T08:01:36+00:00"
-        },
-        {
-          "title": "SZ-Podcast „Deutsch-Amerikanische Freundschaft“: „Dieses Amerika wird verschwinden - und das andere wird bleiben“",
-          "url": "https://www.sueddeutsche.de/politik/sz-podcast-deutsch-amerikanische-freundschaft-dieses-amerika-wird-verschwinden-und-das-andere-wird-bleiben-li.3600437",
-          "summary": "In Berlin herrscht Winter und in New York hat es derweil 50 Grad. Wie dort Altholz zu Musik wird? Und warum unsere Hosts nach Schuhgrößen gefragt haben? Die neue Folge des Podcasts zwischen Berlin und New York.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/22/e75398c9-8027-4fc2-9663-ee250380121c.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C2398%2C1349",
-          "published": "2026-12-24T06:40:00+00:00"
         }
       ]
     }
