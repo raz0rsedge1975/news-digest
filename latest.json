@@ -1,10 +1,28 @@
 {
-  "generated": "2026-12-23T21:16:56.195757+00:00",
-  "timestamp": "23.12.2026, 22:16:56",
+  "generated": "2026-12-24T01:16:24.122893+00:00",
+  "timestamp": "24.12.2026, 02:16:24",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Sam Altman: Seine KI revolutionierte die Welt – nun will er eine Behörde zur Regulierung",
+          "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-sam-altman-fordert-behoerde-zur-ki-regulierung-accg-201803687.html",
+          "summary": "Der Chef des KI-Riesen OpenAI schlägt eine Behörde vor, die auch seinen ChatGPT-Entwicklern Grenzen setzt. Doch die US-Regierung schenkt Warnungen, die Technologie könne außer Kontrolle geraten, bislang wenig Gehör.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/dfd833794012/w5117h2673x0y166o/202612/8bf3cb2b-24f1-4af2-a733-c4e6b39edbe7/sam-altman-spricht-mitte.webp",
+          "published": "2026-12-24T00:42:59+00:00"
+        },
+        {
+          "title": "Weihnachtsansprache: Steinmeier: Dankbarkeit ist das Gegenmittel zu Hass und Wut",
+          "url": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html",
+          "summary": "Der Bundespräsident geht in seiner letzten Weihnachtsansprache auf Dinge ein, für die „wir selbst nichts können“, die „uns geschenkt werden“. Das Weihnachtsfest sei eine „wohltuende Atempause“ in einer dunklen Zeit.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/8582839d2bf9/w6144h3210x0y369o/202612/85965028-2d2a-4b5f-ab6a-90b4d0e9c87c/frank-walter-steinmeier-in.webp",
+          "published": "2026-12-23T23:01:00+00:00"
+        },
         {
           "title": "Liveblog Ukrainekrieg: Luftangriff trifft Rotes Kreuz in Kiew",
           "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-luftangriff-trifft-rotes-kreuz-in-kiew-faz-110683325.html",
@@ -13,24 +31,6 @@
           "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/b40b31bb1c43/w6048h3160x0y192o/202612/af3a4fc6-9692-4ca9-a80c-662b3d17fe0f/feuerwehrleute-bekaempfen-nach.webp",
           "published": "2026-12-23T20:27:36+00:00"
-        },
-        {
-          "title": "„Emily in Paris“: Wird es am Ende doch der Koch?",
-          "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/emily-in-paris-letzte-staffel-auf-netflix-das-grosse-finale-naht-201801677.html",
-          "summary": "Es ist, was es ist: Die sechste und letzte Staffel von „Emily in Paris“ spart wieder nicht an Ressourcen, um die Irrungen und Wirrungen erregter Herzen in Szene zu setzen. Doch nur die Ruhe, es kommt alles, wie es kommen soll.",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/9400f7f7798e/w3086h1612x473y655o/202612/c5a51116-628f-4e2c-a15b-62ddd72b7344/der-naechste-mann-zum-troesten.webp",
-          "published": "2026-12-23T20:01:16+00:00"
-        },
-        {
-          "title": "Einwanderungspolitik: So wird Trump Amerika nicht great again machen",
-          "url": "https://www.faz.net/aktuell/wirtschaft/donald-trump-laesst-amerika-schrumpfen-201782323.html",
-          "summary": "Eigentlich wollte Donald Trump Amerika wieder groß machen. Das klappt nicht so richtig. Trump lässt Amerika schrumpfen: demographisch und moralisch.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/a7ce3afacb51/w2789h1457x108y56o/202411/43601.0.694643360/donald-trump-bei-einem-besuch.webp",
-          "published": "2026-12-23T19:43:17+00:00"
         }
       ]
     },
@@ -38,13 +38,13 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
-          "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e",
-          "summary": "Unmittelbar vor der zweitägigen Waffenruhe überzieht Russland die ukrainische Hauptstadt mit Angriffen und trifft dabei auch eine humanitäre Einrichtung. Die Kriegsparteien warnen einander vor Verstößen gegen die Feuerpause.",
+          "title": "SpaceX hebt Tempolimit für Starlink in Ukraine teilweise auf",
+          "url": "https://www.spiegel.de/politik/spacex-hebt-tempolimit-fuer-starlink-in-ukraine-teilweise-auf-a-bd2b04ac-ad62-40f1-9954-ffb105b353c2",
+          "summary": "Einschränkungen der Internetnutzung über Starlink sorgten für Aufruhr in der Ukraine. Elon Musks Betreiberfirma SpaceX begründet die Maßnahmen nun ausführlich – und verkündet eine wichtige Anpassung.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/009879e2-efa5-4605-b6f7-240a6825d678_w1200_r1.778_fpx66.67_fpy50.jpg",
-          "published": "2026-12-23T21:11:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/0dd5ceaa-7158-42d9-9d85-425fa1de4669_w1200_r1.778_fpx66.65_fpy49.99.jpg",
+          "published": "2026-12-24T00:19:00+00:00"
         },
         {
           "title": "Donald Trump: Er will schon wieder ein neues Haus",
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-          "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
-          "summary": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
+          "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+          "url": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+          "summary": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/903c9e12-ea11-427e-9135-c30dced659c7/AAABoqSuIk8/AAABnSSvrFg/16x9-big/paraguay-142.jpg?width=1280",
-          "published": "2026-12-23T20:53:25+00:00"
+          "image": "https://images.tagesschau.de/image/1900185c-cf8d-4773-bc22-efe760e1919a/AAABoqVKlHc/AAABnSSvrFg/16x9-big/trump-5502.jpg?width=1280",
+          "published": "2026-12-24T00:57:06+00:00"
         },
         {
-          "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-          "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-          "summary": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
+          "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+          "summary": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - \"ganz gleich, wer regiert\".",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/1d960a1d-3d21-49cb-8f05-0cc840c5aa58/AAABoqPJppE/AAABnSSvrFg/16x9-big/grenzuebergang-brandenburg-100.jpg?width=1280",
-          "published": "2026-12-23T17:38:26+00:00"
+          "image": "https://images.tagesschau.de/image/373a105e-fc47-49e0-be9f-517c47176d15/AAABoqUjNCU/AAABnSSvrFg/16x9-big/steinmeier-1532.jpg?width=1280",
+          "published": "2026-12-23T23:01:20+00:00"
         },
         {
-          "title": "Präsidentschaftswahl in Frankreich vorverlegt",
-          "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
-          "summary": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
+          "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+          "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+          "summary": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/bd1258db-f99d-4a84-801a-2510683d48e4/AAABoqO2_90/AAABnSSvrFg/16x9-big/elysee-palast-112.jpg?width=1280",
-          "published": "2026-12-23T17:11:52+00:00"
+          "image": "https://images.tagesschau.de/image/719f3785-078e-4736-b09d-5ff839c3c6ce/AAABoqUU6A8/AAABnSSvrFg/16x9-big/ukraine-rotes-kreuz-102.jpg?width=1280",
+          "published": "2026-12-23T22:45:50+00:00"
         }
       ]
     },
@@ -134,13 +134,13 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Krieg in der Ukraine: SpaceX: Drohnen in der Ukraine nutzen Starlink unerlaubt",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-li.3597521",
-          "summary": "Dafür würden größtenteils im Einzelhandel gekaufte Starlink-„Minis“ genutzt, statt der vertraglich genehmigten Terminals. Der Streit über die militärische Nutzung von Starlink geht damit weiter.",
+          "title": "Krieg in der Ukraine: Erste Weihnachts-Waffenruhe in Kraft",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521",
+          "summary": "Drei kurze Feuerpausen sollen Weihnachten und den Jahreswechsel sichern. Kiew wollte stattdessen eine längere Waffenruhe, der Kreml lehnte ab.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/01/92593f22-f10a-43ce-a455-48d06d94e357.jpg?q=60&fm=webp&width=1200&rect=0%2C183%2C3500%2C1969",
-          "published": "2026-12-23T20:25:00+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/23/d1b47d1d-c7da-4157-ae13-ce1596cd4e15.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-23T23:59:02+00:00"
         },
         {
           "title": "Wie lässt sich der Familienkrach an Weihnachten verhindern?: „Konflikte, die wir zu lange vermeiden, können plötzlich hochploppen“",
