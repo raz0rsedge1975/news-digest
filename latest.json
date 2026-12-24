@@ -1,42 +1,60 @@
 {
-  "generated": "2026-12-24T09:16:44.711205+00:00",
-  "timestamp": "24.12.2026, 10:16:44",
+  "generated": "2026-12-24T13:17:27.907723+00:00",
+  "timestamp": "24.12.2026, 14:17:27",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Bedrohte Christen: Wo Weihnachten besonders gefährlich ist",
-          "url": "https://www.faz.net/aktuell/politik/ausland/wo-christen-besonders-gefaehrliche-weihachten-feiern-accg-201798627.html",
-          "summary": "In Nigeria sammeln Katholiken mit Kollekten Geld für Wachpersonal, das ihre Weihnachtsgottesdienste schützt. In Myanmar drohen an den Festtagen Drohnenangriffe.",
+          "title": "Weihnachtsstadt Wien: Vier Engel in dunkler Nacht",
+          "url": "https://www.faz.net/aktuell/reise/weihnachten-in-wien-accg-201779233.html",
+          "summary": "Von weit gereisten Fichten, goldenen Flügeln, einer roten Schleife auf Abwegen und seltsamen Tänzen rund um einen geschmückten Christbaum: Weihnachtsgeschichten aus Wien.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/22897faf7093/w3781h1975x96y748o/202607/43601.0.2329653738/glaeubige-beim-gebet-in-lagos.webp",
-          "published": "2026-12-24T09:01:02+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/c45ebf12d3ea/w6739h3521x0y438o/202612/2f043d26-0e9f-40e5-983f-93e3698742e0/ein-31-meter-hohes.webp",
+          "published": "2026-12-24T11:25:46+00:00"
         },
         {
-          "title": "Dienst an den Feiertagen: Wer an Heiligabend noch arbeiten muss",
-          "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/heiligabend-jeder-zehnte-erwerbstaetige-ist-noch-nach-14-uhr-im-dienst-accg-201796743.html",
-          "summary": "Besinnliche Tage? An Heiligabend ist etwa jeder zehnte Erwerbstätige im Dienst, während andere es sich gut gehen lassen.",
+          "title": "Trotz Popularität: Die Kirche spart ausgerechnet an der Musik",
+          "url": "https://www.faz.net/aktuell/politik/inland/kirchenmusik-sparplaene-bedrohen-ausbildung-von-musikern-accg-201778110.html",
+          "summary": "Bachs Weihnachtsoratorium zieht auch Menschen in die Kirche, die mit Gottesdiensten fremdeln. Doch ausgerechnet bei der Ausbildung von Kirchenmusikern wird gespart.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/04ad6a5cfc7d/w4500h2351x0y90o/202611/98d05199-2b2b-49e5-b927-10a688393157/im-einsatz-nicht-nur.webp",
-          "published": "2026-12-24T08:10:13+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/258cd9487ff5/w5465h2855x0y677o/202412/43601.0.749461569/der-thomanerchor-in-einer.webp",
+          "published": "2026-12-24T11:15:00+00:00"
         },
         {
-          "title": "regeln im Verkehr: Sie Weihnachtsmann",
-          "url": "https://www.faz.net/aktuell/technik-motor/motor/weihnachtsmann-am-steuer-was-autofahrer-an-heiligabend-wissen-muessen-accg-201773818.html",
-          "summary": "Ist „Sie Weihnachtsmann“ eine billigere Beleidigung als „Du Weihnachtsmann“? Darf der Weihnachtsmann Auto fahren? Und welche Regeln ändern sich für alle? Ein Ratgeber am Heiligabend am Steuer.",
+          "title": "Russische Stagnation: Putin spart, aber nicht am Krieg",
+          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/russlands-wirtschaft-stagniert-putin-spart-nicht-am-krieg-accg-201795107.html",
+          "summary": "In Moskaus Zentrum glitzert die Neujahrsdekoration, doch viele Schaufenster bleiben dunkel. Russlands Wirtschaft stagniert, doch am Krieg will Putin nicht sparen.",
           "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/fbad4be215cb/w6144h3210x0y443o/202612/dabe4382-2f79-46b2-894a-805f54eb79a4/packender-schlussspurt-der.webp",
-          "published": "2026-12-24T08:00:00+00:00"
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/3b90316f083e/w6144h3210x0y632o/202612/025483b1-291d-4e08-98f3-81ada689e79c/auf-dem-roten-platz-glitzert.webp",
+          "published": "2026-12-24T11:00:01+00:00"
         }
       ]
     },
     {
       "source": "Spiegel",
       "headlines": [
+        {
+          "title": "Rente: Beamte in die Rentenversicherung – hohe Hürden, Nutzen für spätere Generationen",
+          "url": "https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792",
+          "summary": "Die Bundesregierung will neue Beamte in die gesetzliche Rentenversicherung einzahlen lassen. Die Hürden sind hoch, profitieren würden erst spätere Generationen. Kein Grund, es nicht zu tun.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/da927e46-a926-4339-82ff-76fce98d75df_w1200_r1.778_fpx40_fpy40.jpg",
+          "published": "2026-12-24T11:45:00+00:00"
+        },
+        {
+          "title": "World Liberty Financial: Emirate steigen aus Donald Trumps Krypto-Firma aus",
+          "url": "https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844",
+          "summary": "Kurz vor dem Machtwechsel im US-Kongress steigt ein einflussreicher Scheich bei Trumps Kryptofirma World Liberty Financial aus. Die Anteile gehen an eine Stiftung für wohltätige Zwecke.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/0b54de68-7a67-4965-83c3-b5ec8227575c_w1200_r1.778_fpx53.34_fpy50.jpg",
+          "published": "2026-12-24T11:29:00+00:00"
+        },
         {
           "title": "»Breaking Bad«, »Fargo« und Co.: Das sind die besten Serien des 21. Jahrhunderts",
           "url": "https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac",
@@ -45,24 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/6ed6108f-9848-4def-83c0-eb8bb4b589f0_w720_r1.778_fpx50_fpy50.jpg",
           "published": "2026-12-24T08:59:00+00:00"
-        },
-        {
-          "title": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung",
-          "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e",
-          "summary": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d97d1a7c-f27d-411e-a346-c3df8e899844_w1200_r1.778_fpx52_fpy29.jpg",
-          "published": "2026-12-24T08:19:00+00:00"
-        },
-        {
-          "title": "SUV: Kraftfahrt-Bundesamt registriert 2026 mehr als eine Million Neuwagen",
-          "url": "https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c",
-          "summary": "Immer mehr neue Autos tragen eine SUV-Karosserie. 2026 markiert einen besonderen Rekord für diese Fahrzeugkategorie. Im Bestand alter Pkw liegt noch eine andere vorn – aber wohl nicht mehr lang.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/ffe8831e-1e81-4ede-95e0-4aa02097cfc3_w1200_r1.778_fpx53_fpy75.jpg",
-          "published": "2026-12-24T07:38:00+00:00"
         }
       ]
     },
@@ -70,37 +70,55 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-          "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
-          "summary": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
+          "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+          "summary": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/67cccc65-0d86-4e1d-9fe2-228ef8ce58a2/AAABoqc8cSk/AAABnSSvrFg/16x9-big/deutsche-bahn-angriffe-mitarbieter-100.jpg?width=1280",
-          "published": "2026-12-24T08:48:06+00:00"
+          "image": "https://images.tagesschau.de/image/72d58663-83d3-4170-9673-2a298b90227a/AAABoqeazIg/AAABnSSvrFg/16x9-big/ukraine-krieg-trauer-gedenken-gefallene-100.jpg?width=1280",
+          "published": "2026-12-24T13:02:08+00:00"
         },
         {
-          "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-          "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
-          "summary": "Mehr als 30 Bergleute wurden in Bolivien infolge einer Sturzflut in einer Goldmine eingeschlossen. Einsatzkräfte konnten bisher mindestens 25 Kumpel retten. Das Unglück wird auf die Auswirkungen von El Niño zurückgeführt.",
+          "title": "Hisbollah kündigt Protestpause über Weihnachten an",
+          "url": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
+          "summary": "Seit Wochen mobilisiert die Hisbollah-Miliz im Libanon ihre Anhänger für Proteste und Blockadeaktionen und sorgt vor allem in Beirut für Chaos. Hintergrund ist ein Machtkampf mit der Regierung. Jetzt soll es zwei Tage ruhig bleiben.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/0cf40d98-d021-4ed6-a973-0cf572a283c7/AAABoqcaBV8/AAABnSSvrFg/16x9-big/sendungsbild-1847352.jpg?width=1280",
-          "published": "2026-12-24T08:03:46+00:00"
+          "image": "https://images.tagesschau.de/image/bc961306-8903-4a30-9075-2009c3c61374/AAABoqf6QSI/AAABnSSvrFg/16x9-big/hisbollah-beirut-100.jpg?width=1280",
+          "published": "2026-12-24T12:20:31+00:00"
         },
         {
-          "title": "Warum Weihnachten kein Dickmacher sein muss",
-          "url": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html",
-          "summary": "Die Feiertage sind häufig auch ein Fest der Kalorien. Doch ist Weihnachten wirklich ein Dickmacher? Und was hat die kalte Jahreszeit mit Winterspeck zu tun? Antworten auf wichtige Fragen. Von Doris Tromballa.",
+          "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+          "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+          "summary": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/1c7fd8c9-f39f-419a-978f-a05535652650/AAABoqcNi7M/AAABnSSvrFg/16x9-big/plaetzchen-weihnachten-102.jpg?width=1280",
-          "published": "2026-12-24T07:56:53+00:00"
+          "image": "https://images.tagesschau.de/image/3f370b62-6d1a-4cfc-aaca-a3db6784dddf/AAABoqfj6lk/AAABnSSvrFg/16x9-big/pakistan-selbstmordanschlag-trauerfeier-102.jpg?width=1280",
+          "published": "2026-12-24T11:51:01+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Ausschuss nach dem Wochenende: Was KI erkennt – und was nur Menschen wissen",
+          "url": "https://www.telepolis.de/article/Ausschuss-nach-dem-Wochenende-Was-KI-erkennt-und-was-nur-Menschen-wissen-11568054.html",
+          "summary": "Eine Schichtleiterin löst, woran KI scheitert: die Ursache für Ausschuss nach dem Wochenende. Doch mit dem Ruhestand droht solches Wissen verloren zu gehen.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/3/1/6/yesno-a6b714b85624a688.gif?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-24T13:00:00+00:00"
+        },
+        {
+          "title": "Weihnachten: Von der Kunst, sich die Welt schöner zu erzählen",
+          "url": "https://www.telepolis.de/article/Weihnachten-Von-der-Kunst-sich-die-Welt-schoener-zu-erzaehlen-11569677.html",
+          "summary": "Die Welt ist nicht heil. Aber die menschliche Vorstellungskraft ist noch intakt. Über eine widerständige Kraft.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/1/4/4/Master_Weihnachten_rathmann-e9259d4d8f6cb92e.jpg?func=bound&height=1200&org_if_sml=1&q=85&wat=1&wat_gravity=northeast&wat_scale=12&wat_url=https%3A%2F%2Fwww.heise.de%2Ficons%2Fai-label-dark-de.png&width=1200",
+          "published": "2026-12-24T11:00:00+00:00"
+        },
         {
           "title": "Asteroid Bennu: Erstmals DNA-Bausteine in außerirdischem Material entdeckt",
           "url": "https://www.telepolis.de/article/Asteroid-Bennu-Erstmals-DNA-Bausteine-in-ausserirdischem-Material-entdeckt-11563409.html",
@@ -109,30 +127,21 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/7/8/shutterstock_1300047958-36aa5afcbfc7ebbf.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-24T09:00:00+00:00"
-        },
-        {
-          "title": "Frontex und die doppelte Logik der EU-Grenzpolitik",
-          "url": "https://www.telepolis.de/article/Frontex-und-die-doppelte-Logik-der-EU-Grenzpolitik-11553617.html",
-          "summary": "Auf einer unbewohnten Ägäisinsel stranden 36 Menschen und verschwinden spurlos. Ein EU-finanziertes Schiff gerät ins Visier der Recherche. Wer steckt dahinter?",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/0/2/6/shutterstock_4226238359-eface06a6edb73cf.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-24T07:00:00+00:00"
-        },
-        {
-          "title": "Robotaxis: Hamburg spricht mit Tesla, Berlin peilt Ende 2027 an",
-          "url": "https://www.telepolis.de/article/Robotaxis-Hamburg-spricht-mit-Tesla-Berlin-peilt-Ende-2027-an-11571137.html",
-          "summary": "Noch hat kein autonomes Auto in Deutschland eine Genehmigung für den Regelbetrieb. Verkehrsminister Bilger will eine Zwischenstufe mit Aufpasser.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/8/5/2/shutterstock_2711322679-5739fb2eece029ff.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-23T17:35:00+00:00"
         }
       ]
     },
     {
       "source": "SZ",
       "headlines": [
+        {
+          "title": "Münchner Flughafen: Das Mädchen hinter dem Stacheldraht soll nun doch zu seinem Vater dürfen",
+          "url": "https://www.sueddeutsche.de/muenchen/muenchen-transit-mutter-tochter-syrien-li.3601016",
+          "summary": "Seit mehr als fünf Wochen sitzt eine Syrerin mit ihrer vierjährigen Tochter am Münchner Flughafen fest. Nun macht der UN-Kinderrechtsausschuss den Weg für ein Wiedersehen mit dem Vater frei.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/21/e60880ab-ef46-4148-aa97-60ed6a4b2608.jpg?q=60&fm=webp&width=1200&rect=0%2C194%2C4000%2C2250",
+          "published": "2026-12-24T12:51:21+00:00"
+        },
         {
           "title": "Streaming: Emily kommt, um zu zerstören",
           "url": "https://www.sueddeutsche.de/medien/emily-in-paris-sechste-letzte-staffel-philosophie-kritik-li.3587467",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/24/775d765d-c095-4936-818e-fbacc672bd7e.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
           "published": "2026-12-24T06:09:50+00:00"
-        },
-        {
-          "title": "Krieg in der Ukraine: Weihnachtliche Waffenruhe in Kraft",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521",
-          "summary": "Drei kurze Feuerpausen sollen Weihnachten und den Jahreswechsel sichern. Kiew wollte eigentlich eine längere Waffenruhe, aber der Kreml lehnte ab.\nDrei kurze Feuerpausen sollen Weihnachten und den Jahreswechsel sichern.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/23/d1b47d1d-c7da-4157-ae13-ce1596cd4e15.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-23T23:59:02+00:00"
         }
       ]
     }
