@@ -1,10 +1,28 @@
 {
-  "generated": "2026-12-24T01:16:24.122893+00:00",
-  "timestamp": "24.12.2026, 02:16:24",
+  "generated": "2026-12-24T05:17:39.490787+00:00",
+  "timestamp": "24.12.2026, 06:17:39",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Neuzulassungen: Mehr als eine Million neue SUVs auf deutschen Straßen",
+          "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/suv-boom-in-deutschland-erstmals-ueber-eine-million-neuzulassungen-accg-201803775.html",
+          "summary": "Breit, schwer – und oft elektrisch angetrieben: Mehr als jeder dritte neu zugelassene Wagen war 2026 ein SUV. Der Trend dürfte anhalten.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/2124b02ba327/w5593h2922x296y112o/202612/47b8c449-eccc-43c0-8abd-9fa94514300b/autos-stehen-bei-stuttgart-im.webp",
+          "published": "2026-12-24T03:32:27+00:00"
+        },
+        {
+          "title": "EU-Haushalt: Weber: Von Merz geforderte Kürzungen wären gefährlich für EU",
+          "url": "https://www.faz.net/aktuell/politik/ausland/manfred-weber-warnt-weitere-eu-haushaltskuerzungen-waeren-gefaehrlich-accg-201803703.html",
+          "summary": "Die EU streitet seit Monaten. Noch gibt es keinen Vorschlag für den mehrjährigen Haushalt. Der einflussreichste deutsche Europaparlamentarier warnt vor Einschnitten, wie sie auch der Bundeskanzler will.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/2c1b1c4fe001/w3665h1914x0y265o/202612/db46f155-48ef-43f5-ab06-5e0e23d510b7/manfred-weber-csu-spricht.webp",
+          "published": "2026-12-24T02:33:40+00:00"
+        },
         {
           "title": "Sam Altman: Seine KI revolutionierte die Welt – nun will er eine Behörde zur Regulierung",
           "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-sam-altman-fordert-behoerde-zur-ki-regulierung-accg-201803687.html",
@@ -13,24 +31,6 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/dfd833794012/w5117h2673x0y166o/202612/8bf3cb2b-24f1-4af2-a733-c4e6b39edbe7/sam-altman-spricht-mitte.webp",
           "published": "2026-12-24T00:42:59+00:00"
-        },
-        {
-          "title": "Weihnachtsansprache: Steinmeier: Dankbarkeit ist das Gegenmittel zu Hass und Wut",
-          "url": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html",
-          "summary": "Der Bundespräsident geht in seiner letzten Weihnachtsansprache auf Dinge ein, für die „wir selbst nichts können“, die „uns geschenkt werden“. Das Weihnachtsfest sei eine „wohltuende Atempause“ in einer dunklen Zeit.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/8582839d2bf9/w6144h3210x0y369o/202612/85965028-2d2a-4b5f-ab6a-90b4d0e9c87c/frank-walter-steinmeier-in.webp",
-          "published": "2026-12-23T23:01:00+00:00"
-        },
-        {
-          "title": "Liveblog Ukrainekrieg: Luftangriff trifft Rotes Kreuz in Kiew",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-luftangriff-trifft-rotes-kreuz-in-kiew-faz-110683325.html",
-          "summary": "IKRK verurteilt den Angriff +++ Weihnachts-Waffenruhe soll am Abend in Kraft treten +++ Finnland meldet Drohnenabschuss +++ Selenskyj billigt Rekord-Verteidigungsbudget +++ alle Neuigkeiten im Liveblog",
-          "source": "FAZ",
-          "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/b40b31bb1c43/w6048h3160x0y192o/202612/af3a4fc6-9692-4ca9-a80c-662b3d17fe0f/feuerwehrleute-bekaempfen-nach.webp",
-          "published": "2026-12-23T20:27:36+00:00"
         }
       ]
     },
@@ -38,13 +38,13 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "SpaceX hebt Tempolimit für Starlink in Ukraine teilweise auf",
-          "url": "https://www.spiegel.de/politik/spacex-hebt-tempolimit-fuer-starlink-in-ukraine-teilweise-auf-a-bd2b04ac-ad62-40f1-9954-ffb105b353c2",
-          "summary": "Einschränkungen der Internetnutzung über Starlink sorgten für Aufruhr in der Ukraine. Elon Musks Betreiberfirma SpaceX begründet die Maßnahmen nun ausführlich – und verkündet eine wichtige Anpassung.",
+          "title": "Anrufe von Krankenkassen: Hausärzte kritisieren wachsenden Druck auf kranke Patienten",
+          "url": "https://www.spiegel.de/wirtschaft/anrufe-von-krankenkassen-hausaerzte-kritisieren-wachsenden-druck-auf-kranke-patienten-a-3619ce0b-c60f-487c-be91-8e5c9e5500c1",
+          "summary": "Krebs? Depressionen? Wer wegen langwieriger Erkrankungen Krankengeld bezieht, könnte bald häufiger Anrufe der Krankenkasse bekommen. Hausärzte warnen vor massiver Verunsicherung.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/0dd5ceaa-7158-42d9-9d85-425fa1de4669_w1200_r1.778_fpx66.65_fpy49.99.jpg",
-          "published": "2026-12-24T00:19:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/684c0c0d-a46e-4cf0-96e7-73ba6f0cfd7d_w1200_r1.778_fpx67.75_fpy44.99.jpg",
+          "published": "2026-12-24T01:38:00+00:00"
         },
         {
           "title": "Donald Trump: Er will schon wieder ein neues Haus",
@@ -70,8 +70,17 @@
       "source": "Tagesschau",
       "headlines": [
         {
+          "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+          "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
+          "summary": "Die UN-Vollversammlung hat die Diplomatin Pollard als kommissarische Generalsekretärin der Vereinten Nationen bestätigt. Vom 1. Januar an hat sie das Amt zwei Monate lang inne.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/26d7d266-0e0c-4bf9-ade8-0abb6699bbfe/AAABoqYCKYs/AAABnSSvrFg/16x9-big/pollard-118.jpg?width=1280",
+          "published": "2026-12-24T04:05:52+00:00"
+        },
+        {
           "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
-          "url": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
           "summary": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
           "source": "Tagesschau",
           "paywall": false,
@@ -86,15 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/373a105e-fc47-49e0-be9f-517c47176d15/AAABoqUjNCU/AAABnSSvrFg/16x9-big/steinmeier-1532.jpg?width=1280",
           "published": "2026-12-23T23:01:20+00:00"
-        },
-        {
-          "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-          "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-          "summary": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/719f3785-078e-4736-b09d-5ff839c3c6ce/AAABoqUU6A8/AAABnSSvrFg/16x9-big/ukraine-rotes-kreuz-102.jpg?width=1280",
-          "published": "2026-12-23T22:45:50+00:00"
         }
       ]
     },
@@ -134,7 +134,7 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Krieg in der Ukraine: Erste Weihnachts-Waffenruhe in Kraft",
+          "title": "Krieg in der Ukraine: Weihnachts-Waffenruhe in Kraft",
           "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521",
           "summary": "Drei kurze Feuerpausen sollen Weihnachten und den Jahreswechsel sichern. Kiew wollte stattdessen eine längere Waffenruhe, der Kreml lehnte ab.",
           "source": "SZ",
