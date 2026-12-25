@@ -1,10 +1,28 @@
 {
-  "generated": "2026-12-25T01:16:26.694108+00:00",
-  "timestamp": "25.12.2026, 02:16:26",
+  "generated": "2026-12-25T05:16:26.560417+00:00",
+  "timestamp": "25.12.2026, 06:16:26",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Liveblog Ukrainekrieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine-faz-110683325.html",
+          "summary": "Russland wirft Ukraine einzelne Verstöße gegen die Waffenruhe vor +++ Ukraine und Russland übergeben einander Gefallene +++ SpaceX gesteht Drosselung des ukrainischen Satelliteninternets ein +++ alle Neuigkeiten im Liveblog",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/f8fa4251eaa6/w6144h3210x0y443o/202612/763f2dfd-4a10-4198-9dcf-c1a5810e3427/kiew-ein-mann-traegt.webp",
+          "published": "2026-12-25T04:56:00+00:00"
+        },
+        {
+          "title": "Kolumne „NIne To Five“: Höher, schneller, heller",
+          "url": "https://www.faz.net/aktuell/karriere-hochschule/nine-to-five/kolumne-nine-to-five-weihnachtssprueche-bei-der-arbeit-accg-201741734.html",
+          "summary": "Frotzeleien mit Weihnachtsbezug machen nicht nur Kinder froh, sie sind auch unter Erwachsenen beliebt. Doch gerade wenn darin Superlative gefordert werden, sollte man sie mitunter anders interpretieren.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/8aa56373b315/w3000h1567x0y231o/202501/43601.0.774348635/hell-und-heller-am-ende-geht.webp",
+          "published": "2026-12-24T17:36:35+00:00"
+        },
         {
           "title": "Weihnachten: Lasset das Zagen, verbannet die Klage",
           "url": "https://www.faz.net/aktuell/politik/inland/weihnachten-und-politik-warum-erloesung-nicht-vom-staat-kommt-201759579.html",
@@ -13,24 +31,6 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/fb9a3c65ba02/w3000h1567x0y117o/202012/43600.0.61258802/ein-weihnachtsbaum-leuchtet.webp",
           "published": "2026-12-24T16:49:23+00:00"
-        },
-        {
-          "title": "Von Gans bis Glockenklang: Ohne diese Rituale ist für uns nicht Weihnachten",
-          "url": "https://www.faz.net/aktuell/feuilleton/debatten/weihnachtsrituale-von-gans-und-kartoffelsalat-bis-bescherung-accg-201802456.html",
-          "summary": "Rund dreißig Prozent der Deutschen essen an Heiligabend Kartoffelsalat, andere schwören auf die Gans. Eine Verteidigung der Weihnachtsrituale, vom Gänseschmalz bis zur angesengten Pyramide.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/cf2baaeee337/w6720h3511x0y531o/202612/845cc0d1-75fb-40f6-9a4c-f826228b7e80/zerstoerende-befreiung-beim.webp",
-          "published": "2026-12-24T14:29:33+00:00"
-        },
-        {
-          "title": "Übernahmekampf: Das Ende der Commerzbank nach 156 wilden Jahren",
-          "url": "https://www.faz.net/aktuell/finanzen/das-ende-der-commerzbank-wie-es-zur-uebernahme-durch-die-unicredit-kam-accg-201795789.html",
-          "summary": "Die Commerzbank verliert ihre Eigenständigkeit. Die Probleme begannen schon vor Jahrzehnten.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/1bc3a64d6b7d/w5915h3090x0y118o/7b06027e-90f8-41ff-99a8-0b4bb564d626-201641114_Innenstadt_Nebel_023.jpg/die-zentrale-der-commerzbank.webp",
-          "published": "2026-12-24T14:02:50+00:00"
         }
       ]
     },
@@ -70,6 +70,15 @@
       "source": "Tagesschau",
       "headlines": [
         {
+          "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+          "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+          "summary": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/44afc9f8-6971-498c-b204-4d024175793a/AAABoqtDeUA/AAABnSSvrFg/16x9-big/kiew-ukraine-144.jpg?width=1280",
+          "published": "2026-12-25T04:05:58+00:00"
+        },
+        {
           "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
           "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
           "summary": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
@@ -86,15 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/929979b0-c22a-4cb8-9746-6b9663199272/AAABoqjYOKc/AAABnSSvrFg/16x9-big/paraguay-unwetter-100.jpg?width=1280",
           "published": "2026-12-25T00:40:22+00:00"
-        },
-        {
-          "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-          "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
-          "summary": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1280",
-          "published": "2026-12-24T20:11:33+00:00"
         }
       ]
     },
@@ -134,9 +134,18 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Krieg in der Ukraine: Weihnachts-Waffenruhe in der Ukraine hält weitgehend",
+          "title": "USA: USA erhöhen den Druck auf Kuba",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-kuba-li.3593852",
+          "summary": "Präsident Trump schließt ein Eingreifen auf der Insel nicht explizit aus und betont, das Land dürfe keine Waffen besitzen, die den USA schaden könnten. Außenminister Rubio sei im Gespräch mit Havanna.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/25/179b7a7c-8aee-4ca9-ad70-02e4586c482e.jpg?q=60&fm=webp&width=1200&rect=336%2C648%2C3590%2C2019",
+          "published": "2026-12-25T03:30:16+00:00"
+        },
+        {
+          "title": "Krieg in der Ukraine: Vereinzelt Luftalarm trotz Waffenruhe",
           "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-weihnachten-kiew-russland-li.3597521",
-          "summary": "Erstmals seit Langem ruhen an den meisten Frontabschnitten die Waffen – vereinbart sind 48 Stunden. Präsident Selenskij spricht von einer Feuerpause, die Leben rettet, und will sie bis in die erste Januarwoche verlängern.\nZum ersten Mal seit Langem ruhen an den meisten …",
+          "summary": "Kremlchef Putin und der ukrainische Präsident Selenskij sprechen am ersten Tag der zweitägigen Feuerpause von einer weitgehend ruhigen Lage. Einzelne Verstöße gegen die Vereinbarung habe es dennoch gegeben.\nKremlchef Putin und der ukrainische Präsident Selenskij sprechen am …",
           "source": "SZ",
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/24/d638a8c2-56e6-4d15-ad83-531f83c2f249.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/21/e60880ab-ef46-4148-aa97-60ed6a4b2608.jpg?q=60&fm=webp&width=1200&rect=0%2C194%2C4000%2C2250",
           "published": "2026-12-24T12:51:21+00:00"
-        },
-        {
-          "title": "Streaming: Emily kommt, um zu zerstören",
-          "url": "https://www.sueddeutsche.de/medien/emily-in-paris-sechste-letzte-staffel-philosophie-kritik-li.3587467",
-          "summary": "Die Netflix-Serie „Emily in Paris“ ist verschrien als Kitsch und Eskapismus. Aber sie hat einiges zu sagen über Spätkapitalismus und postmoderne Theorie.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/22/ef487906-f46b-44a2-8e58-67b7c1fa4c98.jpg?q=60&fm=webp&width=1200&rect=0%2C188%2C3600%2C2025",
-          "published": "2026-12-24T08:01:36+00:00"
         }
       ]
     }
