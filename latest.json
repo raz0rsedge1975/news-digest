@@ -1,10 +1,19 @@
 {
-  "generated": "2026-12-25T17:16:34.599960+00:00",
-  "timestamp": "25.12.2026, 18:16:34",
+  "generated": "2026-12-25T21:17:42.918579+00:00",
+  "timestamp": "25.12.2026, 22:17:42",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "Huthi-Beschuss: Angriffe auf die Zukunft Saudi-Arabiens",
+          "url": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
+          "summary": "Kronprinz Muhammad Bin Salman will Saudi-Arabiens Wirtschaft unabhängig von Öl-Einnahmen machen. Der Konflikt mit dem Jemen fügt dem ambitionierten Zukunftsprojekt großen Schaden zu.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/56f36b132cbd/w4032h2106x0y299o/202612/7af5c38c-3db7-43a9-be09-5b92c9d7a70e/blick-ueber-riad-auch-der.webp",
+          "published": "2026-12-25T19:54:25+00:00"
+        },
         {
           "title": "Liveblog Ukrainekrieg: Ukraine beklagt mehr als 100 Angriffe an der Front",
           "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-stubb-ukraine-beklagt-mehr-als-100-angriffe-an-der-front-faz-110683325.html",
@@ -22,15 +31,6 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/7200c8ac6cb2/w2599h1357x0y189o/202612/e31546c7-2000-48b6-b227-c335a3d5d781/von-f-18-kampfflugzeugen.webp",
           "published": "2026-12-25T16:24:41+00:00"
-        },
-        {
-          "title": "Was kommt 2027?: Trump baut Washington zum zweiten Mar-a-Lago um",
-          "url": "https://www.faz.net/aktuell/feuilleton/debatten/trumps-bauprojekte-2027-ballsaal-triumphbogen-kennedy-center-accg-201790220.html",
-          "summary": "Donald Trump will sich mit Ballsaal, Triumphbogen und weißen Säulen am Kennedy Center in der Hauptstadt verewigen. 2027 dürften ihm Gerichte und die Demokraten im Kongress öfter Grenzen setzen.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/a4c6f17ec80d/w4873h2546x0y351o/202607/43601.0.2283385755/dem-mond-so-nah-die.webp",
-          "published": "2026-12-25T15:31:30+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Johann Lafer kämpft gegen den Krebs – und gegen sich selbst",
-          "url": "https://www.spiegel.de/wirtschaft/johann-lafer-kaempft-gegen-den-krebs-und-gegen-sich-selbst-a-d02aaa4c-eb4b-4343-9f8b-8c40ceb0cb9c",
-          "summary": "Obwohl Johann Lafer schwer krank ist, reduziert er sein Pensum als Koch und TV-Unterhalter nicht. Er glaubt, dass ihn seine Arbeit am Leben hält.",
+          "title": "Ozempic verändert Ernährungsgewohnheiten - mit wirtschaftlichen und sozialen Folgen",
+          "url": "https://www.spiegel.de/gesundheit/ernaehrung/ozempic-veraendert-ernaehrungsgewohnheiten-mit-wirtschaftlichen-und-sozialen-folgen-a-4e62d0af-1c4b-421a-841b-f933b913897f",
+          "summary": "Warum wir eine völlig neue Debatte über die Abnehmspritze brauchen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/e41774ad-72f6-4d88-a3ff-ba04fb148082_w1200_r1.778_fpx51_fpy48.jpg",
-          "published": "2026-12-25T16:34:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/ca39a02a-14e7-4d60-b3d6-1fd045067896_w1200_r1.778_fpx53.12_fpy50.jpg",
+          "published": "2026-12-25T20:25:00+00:00"
         },
         {
-          "title": "Corona-Masken: Hersteller geben auf – Vorwürfe gegen Branchenpionier",
-          "url": "https://www.spiegel.de/panorama/corona-masken-hersteller-geben-auf-vorwuerfe-gegen-branchenpionier-a-4f36b84a-7025-451d-9011-72d9aafa04a0",
-          "summary": "Fast alle deutschen Maskenhersteller haben nach der Pandemie aufgegeben. Ein Pionier machte weiter – und muss sich den Vorwurf gefallen lassen, Schrott verkauft zu haben.",
+          "title": "Rutger Bregman: »Wir sollten moralisch gierig sein. Und dabei wie Banker und Berater vorgehen«",
+          "url": "https://www.spiegel.de/wirtschaft/rutger-bregman-wir-sollten-moralisch-gierig-sein-und-dabei-wie-banker-und-berater-vorgehen-a-b8bc2095-d7d1-43a0-9def-e4be8148950c",
+          "summary": "Ein Viertel der Angestellten in westlichen Ländern hält den eigenen Job für sinnlos. Bestsellerautor Rutger Bregman wirbt Toptalente bei Banken und Kanzleien ab – und lässt sie für Tierwohl und Tabakverbote kämpfen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/3d28876d-1ded-45a4-b108-d08b5ff9959c_w1200_r1.778_fpx46.68_fpy50.jpg",
-          "published": "2026-12-25T16:31:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/ee984c38-2023-4efe-a00a-7e3648ba16b1_w1200_r1.778_fpx58.66_fpy50.jpg",
+          "published": "2026-12-25T19:05:00+00:00"
         },
         {
-          "title": "Ukraine: Zweitägige Waffenruhe bringt Familien in Charkiw kurze Atempause",
-          "url": "https://www.spiegel.de/ausland/ukraine-zweitaegige-waffenruhe-bringt-familien-in-charkiw-kurze-atempause-a-998bece8-9a1f-4f51-9852-71c9ee9aaac1",
-          "summary": "Weihnachten ohne Luftalarm: Für Svitlana Borkovas und ihre Familie aus Charkiw bedeutet die zweitägige Feuerpause eine dringend benötigte Auszeit. Doch nicht überall schweigen die Waffen.",
+          "title": "Israel: Gadi Eisenkot trifft Benjamin Netanyahu – regelmäßige Gespräche angekündigt",
+          "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-trifft-benjamin-netanyahu-regelmaessige-gespraeche-angekuendigt-a-e6bd215a-0859-4a75-83ca-55e0abac0c8c",
+          "summary": "Seit dem Machtwechsel gibt es in Israel massive innenpolitische Spannungen, Ex-Regierungschef Netanyahu ruft zu Demonstrantionen gegen seinen Nachfolger Eisenkot auf. Der neue Amtsinhaber bemüht sich um Deeskalation.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/86774ba9-68a2-4593-8e93-f110683b5a21_w1080_r1.778_fpx50_fpy33.34.jpg",
-          "published": "2026-12-25T15:11:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/b96c189f-5d3d-4deb-a00b-ed04872d6ddd_w1200_r1.778_fpx50_fpy50.jpg",
+          "published": "2026-12-25T19:04:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Kirchen rufen zu mehr Mitgefühl auf",
-          "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
-          "summary": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
+          "title": "EU: Sorgenvoller Blick auf viele Wahlen",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+          "summary": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/85741db4-86d6-4b6f-ae1d-137c96b5a7d3/AAABoq3LCV4/AAABnSSvrFg/16x9-big/muenchen-dom-102.jpg?width=1280",
-          "published": "2026-12-25T16:02:39+00:00"
+          "image": "https://images.tagesschau.de/image/b3b8af1f-e41e-4a60-82a9-43b1b7b7c613/AAABop31GJo/AAABnSSvrFg/16x9-big/costa-vdl-100.jpg?width=1280",
+          "published": "2026-12-25T19:21:23+00:00"
         },
         {
-          "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-          "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
-          "summary": "Am Weihnachtstag spendet Papst Leo XIV. den Segen \"Urbi et Orbi\". In seiner Ansprache erinnert er an das Leid von Kindern, die in Konflikten aufwachsen - und erklärt, was es aus seiner Sicht für Frieden braucht. Von Anna Giordano.",
+          "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
+          "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
+          "summary": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/766385e2-e564-44dc-8d9e-7c048999634b/AAABoq16XJg/AAABnSSvrFg/16x9-big/papst-1222.jpg?width=1280",
-          "published": "2026-12-25T14:57:35+00:00"
+          "image": "https://images.tagesschau.de/image/892e5b74-7dbb-4f3d-a758-5b8a1c12a82e/AAABoq3mmBk/AAABnSSvrFg/16x9-big/koenig-charles-750.jpg?width=1280",
+          "published": "2026-12-25T18:41:30+00:00"
         },
         {
-          "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-          "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-          "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+          "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+          "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+          "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/03a815ed-cfae-4cb2-9862-a61bfd37898a/AAABoq0hEGA/AAABnSSvrFg/16x9-big/finnland-238.jpg?width=1280",
-          "published": "2026-12-25T14:09:48+00:00"
+          "image": "https://images.tagesschau.de/image/2555e630-6155-40bf-8eca-be4169d5e541/AAABoq4okKY/AAABnSSvrFg/16x9-big/finnland-marschflugkoerper-100.jpg?width=1280",
+          "published": "2026-12-25T18:09:04+00:00"
         }
       ]
     },
@@ -145,10 +145,10 @@
         {
           "title": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
           "url": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
-          "summary": "An Heiligabend wird erneut versucht, die syrische Mutter und ihre vierjährige Tochter vom Münchner Flughafen nach Syrien zu fliegen. Zuvor hatte der UN-Kinderrechteausschuss gefordert, sie zum Vater einreisen zu lassen.",
+          "summary": "An Heiligabend wird erneut versucht, die syrische Mutter und ihre vierjährige Tochter vom Münchner Flughafen nach Syrien zu fliegen. Zuvor hatte der UN-Kinderrechteausschuss gefordert, sie zum Vater einreisen zu lassen. Die Bundespolizei hält den Beschluss aber für nicht bindend.",
           "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/25/6746b443-8bd0-4654-a9ac-1b5b0156dc51.jpg?q=60&fm=webp&width=1200&rect=0%2C236%2C4000%2C2250",
+          "paywall": null,
+          "image": null,
           "published": "2026-12-25T14:04:21+00:00"
         },
         {
@@ -156,8 +156,8 @@
           "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-kuba-li.3593852",
           "summary": "Präsident Trump schließt ein Eingreifen auf der Insel nicht explizit aus und betont, das Land dürfe keine Waffen besitzen, die den USA schaden könnten. Außenminister Rubio sei im Gespräch mit Havanna.",
           "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/25/5ee9a841-b5fc-4baa-b3df-015c9a8f01b3.jpg?q=60&fm=webp&width=1200&rect=0%2C67%2C4000%2C2250",
+          "paywall": null,
+          "image": null,
           "published": "2026-12-25T03:30:16+00:00"
         }
       ]
