@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-26T21:16:30.992148+00:00",
-  "timestamp": "26.12.2026, 22:16:30",
+  "generated": "2026-12-27T01:16:52.390022+00:00",
+  "timestamp": "27.12.2026, 02:16:52",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Liveblog Nahost: Israel: Ranghohes Hisbollah-Mitglied im Libanon getötet",
+          "title": "Liveblog Nahost: Israel: Ranghohes Hizbullah-Mitglied in Libanon getötet",
           "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-ranghohes-hisbollah-mitglied-im-libanon-getoetet-faz-200583539.html",
           "summary": "Angriff südlich von Beirut +++ Tödliche Huthi-Angriffe auf Riad und eine Schule im Jemen +++ Kataib Hizbullah warnt Anwohner nahe US-Botschaft in Bagdad +++ alle Entwicklungen im Liveblog",
           "source": "FAZ",
-          "paywall": true,
+          "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/fd17f31ea73b/w5760h3009x0y415o/202612/dfe518f2-ca43-4115-a051-a13eb5f22066/aus-dem-zerstoerten-dorf-kfar.webp",
-          "published": "2026-12-26T20:14:15+00:00"
+          "published": "2026-12-27T00:24:09+00:00"
         },
         {
           "title": "USA unter Trump: USA verstärken Luft- und Seepräsenz vor Kuba",
@@ -38,13 +38,13 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Libanon: Israel meldet Tötung von Hisbollah-Generalstabschef",
-          "url": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a",
-          "summary": "Bei einem israelischen Luftschlag nahe Beirut soll ein hochrangiger Anführer der Hisbollah getötet worden sein. Der Angriff könnte die ohnehin angespannte Lage im Libanon weiter verschärfen.",
+          "title": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
+          "url": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6",
+          "summary": "Die Demonstrationen gegen die neue israelische Regierung sind wieder eskaliert. Premier Eisenkot und sein Sicherheitsminister planen eine Dringlichkeitssitzung wegen der steigenden Zahl versuchter Lynchmorde.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/23f022e7-8b14-4a09-9af4-c9597bfb5bca_w1200_r1.778_fpx33.34_fpy50.jpg",
-          "published": "2026-12-26T21:07:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/5e65cadc-9be0-4534-b269-3d8a416f37b1_w1200_r1.778_fpx66.57_fpy49.85.jpg",
+          "published": "2026-12-26T22:03:00+00:00"
         },
         {
           "title": "Gastronomie ohne Alkohol: Was der Verzicht für Restaurants bedeutet",
@@ -70,6 +70,15 @@
       "source": "Tagesschau",
       "headlines": [
         {
+          "title": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+          "summary": "Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorSdhmQ/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1280",
+          "published": "2026-12-26T23:53:19+00:00"
+        },
+        {
           "title": "Erneut Proteste gegen Regierung in Israel",
           "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
           "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
@@ -86,15 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1280",
           "published": "2026-12-26T19:45:20+00:00"
-        },
-        {
-          "title": "Selenskyj warnt vor neuen russischen Angriffen",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-          "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1280",
-          "published": "2026-12-26T19:15:12+00:00"
         }
       ]
     },
@@ -134,6 +134,15 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Krieg in der Ukraine: Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-russland-nato-luftraum-verletzt-ostsee-li.3597521",
+          "summary": "Das Flugzeug sei ohne eingeschaltete Identifikationssignale und ohne Flugplan über die Ostsee geflogen.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/26/ad3baf45-a7b3-488b-85dc-4e40ab3edc3c.jpg?q=60&fm=webp&width=1200&rect=0%2C130%2C2481%2C1396",
+          "published": "2026-12-26T21:57:52+00:00"
+        },
+        {
           "title": "Rückführung von syrischer Mutter und Tochter: Das ist an Zynismus kaum zu überbieten",
           "url": "https://www.sueddeutsche.de/meinung/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-bundesregierung-zynismus-kommentar-li.3601303",
           "summary": "Sechs Wochen lang hat die Bundesregierung einen inhumanen Wettkampf aufgeführt – jetzt hat sie ihn gewonnen. Dabei hätte es eine andere Möglichkeit gegeben, um gesichtswahrend aus der Angelegenheit herauszukommen.\nEine syrische Mutter und ihre Tochter wurden zurück nach Syrien …",
@@ -150,15 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/26/0aa781b9-f10a-44c0-96f0-789abb83b467.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
           "published": "2026-12-26T13:59:00+00:00"
-        },
-        {
-          "title": "Krieg in der Ukraine: Nach Ende der Waffenruhe: Russische Luftangriffe auf die Ukraine, Kiew meldet Opfer",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-angriffe-russland-li.3597521",
-          "summary": "In der Hauptstadt ist nach ukrainischen Angaben ein Mensch getötet worden, mehrere weitere wurden verletzt. Auch die Energieinfrastruktur des Landes nahm schweren Schaden.\nNach ukrainischen Angaben wurde in Kiew ein Mensch getötet. Es gibt auch mehrere Verletzte.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/26/6f7907d9-ff11-4d60-8a85-d048e62c0c3d.jpg?q=60&fm=webp&width=1200&rect=0%2C345%2C4000%2C2250",
-          "published": "2026-12-26T08:55:00+00:00"
         }
       ]
     }
