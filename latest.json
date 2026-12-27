@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-27T13:17:12.207410+00:00",
-  "timestamp": "27.12.2026, 14:17:12",
+  "generated": "2026-12-27T17:16:39.373429+00:00",
+  "timestamp": "27.12.2026, 18:16:39",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Russischer Flugkörper: Ein Vorfall, wie aus einem Lehrbuch der hybriden Kriegführung",
-          "url": "https://www.faz.net/aktuell/politik/ausland/russischer-marschflugkoerper-war-es-ein-gezielter-angriff-gegen-finnland-accg-201807035.html",
-          "summary": "Wurde Finnland über die Weihnachtstage von Russland angegriffen? Russische Behörden warnten zwar, dass sich ein Objekt dem finnischen Luftraum nähert, aber auch das könnte Teil der Täuschung sein.",
+          "title": "Weihnachten: Warum der Papst vor den Gefahren der KI warnt",
+          "url": "https://www.faz.net/aktuell/politik/ausland/weihnachten-papst-warnt-vor-den-gefahren-von-ki-accg-201807365.html",
+          "summary": "Der Papst hat an den Weihnachtstagen zu einer Einhaltung des humanitären Völkerrechts in der Ukraine, im Sudan und im Gazastreifen aufgerufen. Die Adressaten nennt er nicht beim Namen.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/499c4122413f/w3072h1605x0y61o/202612/413fd398-3e62-4186-93ae-d06c9880da52/papst-leo-xiv-am-fenster-des.webp",
+          "published": "2026-12-27T16:43:26+00:00"
+        },
+        {
+          "title": "Elfriede Jelinek: „Heute ist mein letzter Text ins Netz gegangen“",
+          "url": "https://www.faz.net/aktuell/feuilleton/buecher/autoren/was-steht-im-angeblich-letzten-text-von-elfriede-jelinek-accg-201807526.html",
+          "summary": "Elfriede Jelinek scheut die Öffentlichkeit, ihre Lieblingspublikationsform ist die eigene Homepage. Dort hat die 80 Jahre alte Nobelpreisträgerin ihren nach eigener Aussage letzten Text veröffentlicht. Was besagt er, was besagt das?",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/405a6861d9da/w1900h992x0y80o/202610/43601.0.2767080906/die-oesterreichische.webp",
+          "published": "2026-12-27T15:59:21+00:00"
+        },
+        {
+          "title": "Toxisch und Trigger?: Was bedeuten diese ganzen Therapie-Begriffe?",
+          "url": "https://www.faz.net/aktuell/besser-leben/stil/von-red-flag-bis-safe-space-was-bedeuten-diese-therapie-begriffe-accg-201763091.html",
+          "summary": "Therapiesprech ist längst in die Alltagssprache eingedrungen. Die Begriffe sind aber nicht immer verständlich. Wie kann man mitreden, wenn man über Gefühle sprechen möchte?",
           "source": "FAZ",
           "paywall": false,
-          "image": "https://media0.faz.net/image/w1200h627/5dd8d4bb01e0/w5112h2671x0y368o/202612/220f95e2-bb87-4405-ab0f-47bd2b373d87/finnische-wehrpflichtige.webp",
-          "published": "2026-12-27T12:49:54+00:00"
-        },
-        {
-          "title": "Was kommt 2027: Wie David Bowie noch einmal auf die Bühne zurückkehrt",
-          "url": "https://www.faz.net/aktuell/feuilleton/ueber-die-doku-stage-und-den-umgang-mit-dem-erbe-david-bowies-accg-201797102.html",
-          "summary": "Seit David Bowie im Januar vor elf Jahren starb, wird sein Nachlass nach und nach geplündert. Jetzt kommt ein Konzertfilm ins Kino, dessen Bilder er erst nicht veröffentlichen wollte: „Stage“ feiert bei der Berlinale 2027 Premiere.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/3766dfa5a9e9/w2953h1542x0y59o/202612/63ce2d61-cb76-4030-8fa9-83236f9551d6/david-bowie-am-14-mai-1978-in.webp",
-          "published": "2026-12-27T11:21:51+00:00"
-        },
-        {
-          "title": "Filmstar unter Verdacht: So stellte das FBI Marlene Dietrich nach",
-          "url": "https://www.faz.net/aktuell/gesellschaft/menschen/marlene-dietrich-und-das-fbi-wie-j-edgar-hoover-den-star-ueberwachen-liess-accg-201750480.html",
-          "summary": "Marlene Dietrich, deren Geburtstag sich an diesem Sonntag zum 125. Mal jährt, wurde intensiv vom FBI überwacht – obwohl sich der Filmstar konsequent gegen die Nationalsozialisten einsetzte.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/b3c6fc5d4f43/w3731h1949x0y398o/202612/cf5afffa-dc14-4c3f-a914-bc15fce1a4b9/ein-verdaechtiges-paar-marlene.webp",
-          "published": "2026-12-27T10:57:00+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/66c2c928b8b3/w6708h3504x0y794o/202604/43601.0.2026881021/mental-load-fuer-anfaenger-in.webp",
+          "published": "2026-12-27T15:11:35+00:00"
         }
       ]
     },
@@ -38,31 +38,31 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-          "url": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556",
-          "summary": "Die Grünen wollen die Prüfung eines AfD-Verbots zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
+          "title": "Netflix, Amazon Prime Video, Disney+, Apple TV: Wenn nicht einmal die teuerste Serie der Geschichte mehr reizt",
+          "url": "https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105",
+          "summary": "Streamingdienste wie Netflix stecken in der Krise zwischen Kunst, Kommerz und hohen Kosten. Und mit YouTube haben sie einen mächtigen Konkurrenten bekommen. Müssen wir uns von guten Serien verabschieden?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/a6bfb8ca-eec2-411c-806c-09b30e124ad8_w1200_r1.778_fpx46.54_fpy51.jpg",
-          "published": "2026-12-27T12:56:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/1affdf1c-eb3b-406d-a870-c28774c6f554_w720_r1.778_fpx50_fpy50.jpg",
+          "published": "2026-12-27T16:49:00+00:00"
         },
         {
-          "title": "Ukraine: Ich war in der Stadt, die Russland seit Monaten fast ununterbrochen bombardiert",
-          "url": "https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498",
-          "summary": "Tote, Trümmer, abgemagerte Hunde: Es ist ein Wunder, dass in Slowjansk im Osten der Ukraine der Strom noch funktioniert. Was hält die Bewohner in der Stadt?",
+          "title": "Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird",
+          "url": "https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933",
+          "summary": "Unter Gadi Eisenkot zeigt Israel ein freundlicheres Gesicht. Aber wird die Welt das Land nun mit anderen Augen sehen?",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/e05716f0-cabc-442e-b0c7-19544a47f313_w1200_r1.778_fpx47_fpy83.jpg",
-          "published": "2026-12-27T12:47:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/bc266402-d6da-4a07-8091-40bf16248e9d_w1200_r1.778_fpx63_fpy62.jpg",
+          "published": "2026-12-27T16:00:00+00:00"
         },
         {
-          "title": "Elektroautos: Hohe Nachfrage 2026 lässt Neuwagen deutlich teurer werden",
-          "url": "https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667",
-          "summary": "2026 gilt als »Jahr des Elektroautos«. Doch bedingt durch die starke Nachfrage ist der Preisabstand zu Verbrennern auf durchschnittlich 3327 Euro gestiegen. Auch die Lieferzeiten sind länger.",
+          "title": "Ukrainekrieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
+          "url": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca",
+          "summary": "Die Ukraine hat erneut eine im eigenen Land entwickelte ballistische Rakete vom Typ FP-7 eingesetzt – diesmal angeblich im russischen Hinterland.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/bb67b0d9-7149-48f8-8f6a-18522603f244_w1200_r1.778_fpx63.33_fpy45.jpg",
-          "published": "2026-12-27T12:22:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/df5c334e-2b8e-4bf5-8e10-04ff6b461028_w1200_r1.778_fpx60.67_fpy54.99.jpg",
+          "published": "2026-12-27T15:40:00+00:00"
         }
       ]
     },
@@ -70,37 +70,46 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Noch schnell tanken vor dem Jahreswechsel?",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
-          "summary": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
+          "title": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
+          "summary": "Nach einer Explosion im nordrhein-westfälischen Jülich hat die Polizei Sprengstoff in einem Wohnhaus gefunden. Der 18-jährige Sohn wird vermisst, die Rettungskräfte vermuten ihn unter den Trümmern. Das Haus ist einsturzgefährdet.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1280",
-          "published": "2026-12-27T12:51:28+00:00"
+          "image": "https://images.tagesschau.de/image/7c3243ba-fffb-43ef-a0ef-15a81f0d9c68/AAABorhzz4M/AAABnSSvrFg/16x9-big/wdr-drohnenaufnahme-explosion-juelich-100.jpg?width=1280",
+          "published": "2026-12-27T16:56:00+00:00"
         },
         {
-          "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
-          "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
-          "summary": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+          "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
+          "summary": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1280",
-          "published": "2026-12-27T11:02:27+00:00"
+          "image": "https://images.tagesschau.de/image/c752223d-8131-4ec0-8597-096976d83bb0/AAABolUXSl8/AAABnSSvrFg/16x9-big/weihnachtsgeschenke-134.jpg?width=1280",
+          "published": "2026-12-27T16:28:14+00:00"
         },
         {
-          "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-          "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-          "summary": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+          "title": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
+          "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+          "summary": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1280",
-          "published": "2026-12-27T09:38:33+00:00"
+          "image": "https://images.tagesschau.de/image/a9a85f3b-78a8-4b02-bfe1-ec5960bd6c0d/AAABorfhGVg/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-104.jpg?width=1280",
+          "published": "2026-12-27T16:10:27+00:00"
         }
       ]
     },
     {
       "source": "Telepolis",
       "headlines": [
+        {
+          "title": "Wie das Smartphone Viellesern beim Lesen hilft",
+          "url": "https://www.telepolis.de/article/Wie-das-Smartphone-Viellesern-beim-Lesen-hilft-11572157.html",
+          "summary": "Manche Menschen lesen mehrere Hundert Bücher im Jahr. Was sie von anderen unterscheidet, ist auch ihr Verhältnis zur Zeit – und zum Vergessen.",
+          "source": "Telepolis",
+          "paywall": false,
+          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/3/6/5/Master_Lesen-21ab74028a459c3b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+          "published": "2026-12-27T15:00:00+00:00"
+        },
         {
           "title": "Böllerverbot: Wie lange will Deutschland noch warten?",
           "url": "https://www.telepolis.de/article/Boellerverbot-Wie-lange-will-Deutschland-noch-warten-11570797.html",
@@ -118,15 +127,6 @@
           "paywall": false,
           "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/3/2/1/master_suchsland-8a5cd020fcc5a826.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
           "published": "2026-12-27T12:00:00+00:00"
-        },
-        {
-          "title": "Krankheitsbedingte Kündigung: Erst verschlissen, dann entlassen",
-          "url": "https://www.telepolis.de/article/Krankheitsbedingte-Kuendigung-Erst-verschlissen-dann-entlassen-11570281.html",
-          "summary": "Unternehmen suchen nach kostengünstigen Wegen zum Personalabbau. Ausgerechnet langjährig Beschäftigte geraten dabei ins Visier.",
-          "source": "Telepolis",
-          "paywall": false,
-          "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/4/4/7/handschnipp-01-48cf475e3e0299b2.gif?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-          "published": "2026-12-27T10:15:00+00:00"
         }
       ]
     },
@@ -134,31 +134,31 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "USA: Trump will den Regime Change auf Kuba erzwingen",
-          "url": "https://www.sueddeutsche.de/meinung/usa-kuba-trump-regime-change-kommentar-li.3601395",
-          "summary": "Der US-Präsident droht der Karibikinsel, vor der Küste wird ein Landungsschiff der US-Marine gesichtet. Und vielleicht reicht das, um das Regime in Havanna weiter zu destabilisieren.",
+          "title": "Krieg in der Ukraine: Selenskij: Ukraine greift Russland erstmals nur mit eigenen Raketen an",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-raketen-russland-li.3597521",
+          "summary": "Der Angriff habe dem Werk Elektrodetal in der Grenzregion Brjansk gegolten, teilt der ukrainische Präsident mit. Die Anlage stelle Elektronik für russische „Kinschal“- und „Iskander“-Raketen her.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/27/3e95e4a6-c891-45b0-879d-1fc3db767299.jpg?q=60&fm=webp&width=1200&rect=0%2C197%2C3777%2C2125",
-          "published": "2026-12-27T11:30:08+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/27/2f819192-bbef-4e73-a86d-ed3812542ac3.jpg?q=60&fm=webp&width=1200&rect=0%2C111%2C4000%2C2250",
+          "published": "2026-12-27T15:54:57+00:00"
         },
         {
-          "title": "Leute: Chelsea allein im Kreml",
-          "url": "https://www.sueddeutsche.de/panorama/promi-news-chelsea-clinton-hillary-clinton-kreml-koenig-charles-aaron-taylor-johnson-li.3601525",
-          "summary": "Die Tochter des ehemaligen Präsidenten Bill Clinton wurde von ihren Eltern vergessen, König Charles dröselt die Vor- und Nachteile des technischen Fortschritts auf, und Aaron Taylor-Johnson überlässt in seinem neuen Film nicht viel der Fantasie.",
+          "title": "Ukraine: Unfriedliche Weihnachten in Kiew und Charkiw",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-russland-weihnachten-gebrochene-waffenruhe-li.3601558",
+          "summary": "Drei Feuerpausen in der Ukraine um Weihnachten und Neujahr hat Russland zugestimmt. Schon die erste wird vielfach gebrochen.\nMoskau nutzt die vereinbarte Waffenruhe für Umgruppierungen – und bombardiert vor und nach der Pause massiv.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/27/ade62ea0-126c-47b6-a7e8-cde0370a91fc.jpg?q=60&fm=webp&width=1200&rect=0%2C271%2C2887%2C1624",
-          "published": "2026-12-27T11:20:16+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/26/2e91ead6-8277-4d66-9175-4b2b5c42b611.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2026-12-27T14:11:12+00:00"
         },
         {
-          "title": "Libanon: Ein blockierter Flughafen nährt die Angst vor dem nächsten Krieg",
-          "url": "https://www.sueddeutsche.de/politik/libanon-hisbollah-flughafen-beirut-israel-iran-li.3601506",
-          "summary": "Die Hisbollah schafft es mit einfachen Mitteln, den Betrieb am Flughafen von Beirut zu sabotieren – und so die libanesische Führung herauszufordern.",
+          "title": "Doku-Serie über Uli Hoeneß: Was alles in ein Leben passt",
+          "url": "https://www.sueddeutsche.de/medien/being-uli-hoeness-doku-serie-ard-mediathek-li.3596227",
+          "summary": "Eine ARD-Doku-Serie versucht sich an einer Tiefenrecherche in der Biografie des Uli Hoeneß. Man versteht: Dass beim FC Bayern immer alles gewaltiger als anderswo ist, hat viel mit diesem einen Menschen zu tun.\nVersuch einer Tiefenrecherche in der Biografie des Uli Hoeneß: Dass …",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/27/0dc4bb47-7ed8-48de-8061-2d6f471641dc.jpg?q=60&fm=webp&width=1200&rect=0%2C206%2C3320%2C1867",
-          "published": "2026-12-27T10:32:35+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/27/0c1e2d57-2dec-4ad7-91fc-b54829321013.jpg?q=60&fm=webp&width=1200&rect=11%2C6%2C1909%2C1074",
+          "published": "2026-12-27T13:24:47+00:00"
         }
       ]
     }
