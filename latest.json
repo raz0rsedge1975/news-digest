@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T21:16:00.909395+00:00",
-  "timestamp": "27.12.2026, 22:16:00",
+  "generated": "2026-12-28T01:17:40.483981+00:00",
+  "timestamp": "28.12.2026, 02:17:40",
   "news": [
     {
       "source": "FAZ",
@@ -38,6 +38,24 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
+          "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6",
+          "summary": "Die Krankenhausreform soll die Versorgung verbessern – doch die gesetzlichen Krankenkassen sehen ihre Ziele verfehlt. Die Patientenversorgung verbessere sich nicht, die bisherige Umsetzung sei ein »Trauerspiel«.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/7c5a0961-bd7e-4e4c-b607-71a9ab6f82c5_w1200_r1.778_fpx66.67_fpy50.jpg",
+          "published": "2026-12-28T00:29:00+00:00"
+        },
+        {
+          "title": "Serbien: Oppositionskandidat Radomir Saičić liegt bei Präsidentenwahl klar vorn",
+          "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5",
+          "summary": "Der 65-jährige Chemieprofessor Radomir Saičić wird aller Voraussicht nach neuer Präsident von Serbien. Bei der Wahl holte er ersten Ergebnissen zufolge mehr als 80 Prozent der Stimmen. Eine Stichwahl bleibt damit aus.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/4b95bd74-8e25-4eaa-a86c-74a82b72e5a6_w1200_r1.778_fpx40_fpy36.jpg",
+          "published": "2026-12-27T21:18:00+00:00"
+        },
+        {
           "title": "China: Star-Podcasterin Zhuge Yiyang über den Westen, die Gen Z und KI",
           "url": "https://www.spiegel.de/ausland/china-star-podcasterin-zhuge-yiyang-ueber-den-westen-die-gen-z-und-ki-a-b8e67c10-9448-4d3d-adc4-77aa49535b23",
           "summary": "Hier erklärt die chinesische Starpodcasterin Zhuge Yiyang, 29, was der Westen an ihrer Heimat missversteht – und warum die Gen Z in China und den USA dieselben Ängste hat.",
@@ -45,24 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/767daa5e-d1f2-45e1-8f14-8f8b6d941b15_w1200_r1.778_fpx35_fpy42.jpg",
           "published": "2026-12-27T20:25:00+00:00"
-        },
-        {
-          "title": "USA: Eine Demokratin und eine Republikanerin kämpfen gegen KI-Datenzentren",
-          "url": "https://www.spiegel.de/ausland/usa-eine-demokratin-und-eine-republikanerin-kaempfen-gegen-ki-datenzentren-a-bc6e814c-216d-43db-b7c8-1ed0e12fb05f",
-          "summary": "Terri Saunders ist Demokratin, Mary Patrick ist Republikanerin. Die beiden verbindet nicht viel. Doch nun haben sie ein gemeinsames Ziel: den Ausbau von Datenzentren in den USA zu stoppen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/c5a60a4c-5570-4de0-b9d3-8d5b9eb28c79_w1200_r1.778_fpx55_fpy33.jpg",
-          "published": "2026-12-27T19:03:00+00:00"
-        },
-        {
-          "title": "Iran-Krieg offenbart Schwächen des US-Militärs – die China ausnutzen könnte",
-          "url": "https://www.spiegel.de/ausland/iran-krieg-offenbart-schwaechen-des-us-militaers-die-china-ausnutzen-koennte-a-c0c37dd9-4b41-467b-a22b-83d0ebd443bb",
-          "summary": "Zu wenig Personal, zu hoher Munitionsverbrauch: Ein neuer Report zeigt, wie die USA in den Irankrieg gestolpert sind. Die Autoren warnen, man sei »auf einen Krieg mit einem mächtigeren Rivalen wie China« nicht vorbereitet.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/3fb9110e-46b0-4032-a4ec-072e3d9d1153_w1200_r1.778_fpx61.98_fpy55.01.jpg",
-          "published": "2026-12-27T18:48:00+00:00"
         }
       ]
     },
@@ -70,13 +70,13 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
+          "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
           "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
           "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/4dffcd34-17f7-47ab-97c8-912d1c84eebd/AAABorku1Lg/AAABnSSvrFg/16x9-big/radomir-saicic-106.jpg?width=1280",
-          "published": "2026-12-27T21:09:58+00:00"
+          "image": "https://images.tagesschau.de/image/bf207a77-7b7d-44aa-beb6-560ca97ea374/AAABorlixGg/AAABnSSvrFg/16x9-big/radomir-saicic-108.jpg?width=1280",
+          "published": "2026-12-27T23:36:34+00:00"
         },
         {
           "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
