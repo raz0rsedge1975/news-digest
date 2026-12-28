@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T01:17:40.483981+00:00",
-  "timestamp": "28.12.2026, 02:17:40",
+  "generated": "2026-12-28T05:17:14.114921+00:00",
+  "timestamp": "28.12.2026, 06:17:14",
   "news": [
     {
       "source": "FAZ",
@@ -38,6 +38,15 @@
       "source": "Spiegel",
       "headlines": [
         {
+          "title": "Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben",
+          "url": "https://www.spiegel.de/ausland/donald-trump-soll-wegen-chipgesetz-vor-drittem-weltkrieg-gewarnt-haben-a-08c1beae-1d73-4645-9538-70cb583f43c3",
+          "summary": "Die neuen Exportregeln für KI-Chips könnten das Verhältnis zu China zerrütten, fürchtet Donald Trump. Ein chinesischer Angriff auf Taiwan sei »unvermeidlich«, erklärte er laut Medienberichten. Gestoppt hat er das Gesetz jedoch nicht.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/5efe4dae-59b7-49b6-98b0-f2c33b7a907e_w1200_r1.778_fpx59.99_fpy49.99.jpg",
+          "published": "2026-12-28T03:28:00+00:00"
+        },
+        {
           "title": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
           "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6",
           "summary": "Die Krankenhausreform soll die Versorgung verbessern – doch die gesetzlichen Krankenkassen sehen ihre Ziele verfehlt. Die Patientenversorgung verbessere sich nicht, die bisherige Umsetzung sei ein »Trauerspiel«.",
@@ -54,15 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/4b95bd74-8e25-4eaa-a86c-74a82b72e5a6_w1200_r1.778_fpx40_fpy36.jpg",
           "published": "2026-12-27T21:18:00+00:00"
-        },
-        {
-          "title": "China: Star-Podcasterin Zhuge Yiyang über den Westen, die Gen Z und KI",
-          "url": "https://www.spiegel.de/ausland/china-star-podcasterin-zhuge-yiyang-ueber-den-westen-die-gen-z-und-ki-a-b8e67c10-9448-4d3d-adc4-77aa49535b23",
-          "summary": "Hier erklärt die chinesische Starpodcasterin Zhuge Yiyang, 29, was der Westen an ihrer Heimat missversteht – und warum die Gen Z in China und den USA dieselben Ängste hat.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/767daa5e-d1f2-45e1-8f14-8f8b6d941b15_w1200_r1.778_fpx35_fpy42.jpg",
-          "published": "2026-12-27T20:25:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-          "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
+          "title": "Ausschreitungen vor Rückkehr von Ex-Premier Hasina nach Bangladesch",
+          "url": "https://www.tagesschau.de/ausland/bangladesch-hasina-rueckkehr-102.html",
+          "summary": "Bangladeschs Ex-Regierungschefin Hasina will heute aus dem Exil in Indien in ihr Heimatland zurückkehren - obwohl sie dort wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt ist. Vor ihrer erwarteten Ankunft gab es Ausschreitungen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/bf207a77-7b7d-44aa-beb6-560ca97ea374/AAABorlixGg/AAABnSSvrFg/16x9-big/radomir-saicic-108.jpg?width=1280",
-          "published": "2026-12-27T23:36:34+00:00"
+          "image": "https://images.tagesschau.de/image/f9610261-e83f-4a07-adb4-3e94b6c8a97c/AAABorq0TdU/AAABnSSvrFg/16x9-big/bangladesch-252.jpg?width=1280",
+          "published": "2026-12-28T04:54:08+00:00"
         },
         {
-          "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
-          "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
-          "summary": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+          "title": "US-Präsident Trump will Gesetz zu Chip-Exporten nicht unterzeichnen",
+          "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
+          "summary": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren und hat dafür ein entsprechendes Gesetz verabschiedet. Präsident Trump kündigte nun an, dieses nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/9d7048ea-7f4e-4492-921a-1eca406ed856/AAABorj0ha8/AAABnSSvrFg/16x9-big/usa-kriegsschiff-kuba-100.jpg?width=1280",
-          "published": "2026-12-27T20:12:12+00:00"
+          "image": "https://images.tagesschau.de/image/82ef0422-dd8d-4d92-a3ac-eed710395b0b/AAABornxviE/AAABnSSvrFg/16x9-big/trump-5504.jpg?width=1280",
+          "published": "2026-12-28T04:44:17+00:00"
         },
         {
-          "title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
-          "url": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
-          "summary": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.",
+          "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+          "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+          "summary": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1280",
-          "published": "2026-12-27T18:56:23+00:00"
+          "image": "https://images.tagesschau.de/image/c635c7ba-ab83-4c69-a3af-c01990c33491/AAABoroqoEU/AAABnSSvrFg/16x9-big/kraene-104.jpg?width=1280",
+          "published": "2026-12-28T02:17:21+00:00"
         }
       ]
     },
@@ -134,6 +134,24 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Bundespolitik: Deutsche Rüstungsexporte erreichen Rekordwert",
+          "url": "https://www.sueddeutsche.de/politik/bundesregierung-ruestungsexporte-rekord-ukraine-israel-li.3600890",
+          "summary": "Bis Anfang Dezember gab die Bundesregierung grünes Licht für die Ausfuhr von Rüstungsgütern im Wert von 20,71 Milliarden Euro. Im Vergleich zu den Vorjahren ist das deutlich mehr.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/28/899f15bf-460f-442f-b6c5-6cea6a9b0b6e.jpg?q=60&fm=webp&width=1200&rect=138%2C0%2C2724%2C1532",
+          "published": "2026-12-28T03:23:03+00:00"
+        },
+        {
+          "title": "USA: Trump lässt Exportkontrollgesetz zu KI-Chips ohne seine Unterschrift in Kraft treten",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-ki-chips-kongress-exportkontrollen-trump-handel-li.3593852",
+          "summary": "Der Nvidia-Skandal brachte den US-Kongress dazu, ungewöhnlich zügig striktere Exportkontrollen für KI-Chips zu beschließen. Präsident Trump findet das unnötig.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/28/106a9f2d-ed53-40fa-922f-94195f19ab1c.jpg?q=60&fm=webp&width=1200&rect=0%2C208%2C4000%2C2250",
+          "published": "2026-12-28T02:57:28+00:00"
+        },
+        {
           "title": "Krieg in der Ukraine: Selenskij: Ukraine greift Russland erstmals nur mit eigenen Raketen an",
           "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-raketen-russland-li.3597521",
           "summary": "Der Angriff habe dem Werk Elektrodetal in der Grenzregion Brjansk gegolten, teilt der ukrainische Präsident mit. Die Anlage stelle Elektronik für russische „Kinschal“- und „Iskander“-Raketen her.",
@@ -141,24 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/27/2f819192-bbef-4e73-a86d-ed3812542ac3.jpg?q=60&fm=webp&width=1200&rect=0%2C111%2C4000%2C2250",
           "published": "2026-12-27T15:54:57+00:00"
-        },
-        {
-          "title": "Ukraine: Unfriedliche Weihnachten in Kiew und Charkiw",
-          "url": "https://www.sueddeutsche.de/politik/ukraine-russland-weihnachten-gebrochene-waffenruhe-li.3601558",
-          "summary": "Drei Feuerpausen in der Ukraine um Weihnachten und Neujahr hat Russland zugestimmt. Schon die erste wird vielfach gebrochen.\nMoskau nutzt die vereinbarte Waffenruhe für Umgruppierungen – und bombardiert vor und nach der Pause massiv.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/26/2e91ead6-8277-4d66-9175-4b2b5c42b611.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-27T14:11:12+00:00"
-        },
-        {
-          "title": "Doku-Serie über Uli Hoeneß: Was alles in ein Leben passt",
-          "url": "https://www.sueddeutsche.de/medien/being-uli-hoeness-doku-serie-ard-mediathek-li.3596227",
-          "summary": "Eine ARD-Doku-Serie versucht sich an einer Tiefenrecherche in der Biografie des Uli Hoeneß. Man versteht: Dass beim FC Bayern immer alles gewaltiger als anderswo ist, hat viel mit diesem einen Menschen zu tun.\nVersuch einer Tiefenrecherche in der Biografie des Uli Hoeneß: Dass …",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/27/0c1e2d57-2dec-4ad7-91fc-b54829321013.jpg?q=60&fm=webp&width=1200&rect=11%2C6%2C1909%2C1074",
-          "published": "2026-12-27T13:24:47+00:00"
         }
       ]
     }
