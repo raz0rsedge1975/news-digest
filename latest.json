@@ -1,18 +1,27 @@
 {
-  "generated": "2026-12-29T01:18:40.959712+00:00",
-  "timestamp": "29.12.2026, 02:18:40",
+  "generated": "2026-12-29T05:17:21.731106+00:00",
+  "timestamp": "29.12.2026, 06:17:21",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "USA unter Trump: „Hier ergibt sich niemand, verdammt noch mal!“",
-          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-diaz-canel-schwoert-kubaner-auf-widerstand-gegen-die-usa-ein-faz-19444916.html",
-          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nRede von Präsident Díaz-Canel in Havanna +++ UN-Sicherheitsrat tagt am Dienstag zu Kuba +++ Proteste in Europa gegen US-Angriff auf Kuba …",
+          "title": "USA unter Trump: EU-Länder fordern Deeskalation nach US-Angriff auf Kuba",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-eu-laender-fordern-deeskalation-nach-us-angriff-auf-kuba-faz-19444916.html",
+          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nEU-Außenbeauftragte Kallas: Völkerrecht muss eingehalten werden +++ US-Außenminister vor Kongress geladen +++ Díaz-Canel schwört Kubaner auf Widerstand …",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/80e124705f9c/w5000h2612x0y355o/202612/ae486c24-1155-4a9c-b611-9adaabe61050/kubas-praesident-miguel-d-az.webp",
-          "published": "2026-12-28T22:04:13+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/5e89694f6a43/w2464h1287x0y121o/202612/bd2a5feb-ae8c-4147-82a2-c56ba0ec9c7b/eu-aussenbeauftragte-kaja.webp",
+          "published": "2026-12-29T03:35:00+00:00"
+        },
+        {
+          "title": "„ein freies kuba“: 32 amerikanische Bomben auf Kuba – und jetzt?",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/was-trump-mit-dem-angriff-auf-kuba-erreichen-will-accg-201811245.html",
+          "summary": "Laut Donald Trump ging es bei dem Angriff auf Havanna um ein gefährliches Drohnenarsenal. Fachleute stellen die Bedrohung in Frage. Aber das Wort Regimewechsel will der US-Präsident nicht in den Mund nehmen.",
+          "source": "FAZ",
+          "paywall": false,
+          "image": "https://media0.faz.net/image/w1200h627/6d9470144888/w6144h3210x0y395o/202612/9c80febd-29f4-4903-84a7-b90d2da9b391/cuba-libre-exil-kubaner-in.webp",
+          "published": "2026-12-29T03:00:17+00:00"
         },
         {
           "title": "Liveblog Ukrainekrieg: Selenskyj: Russland plant Großangriffe auf ukrainische Infrastruktur",
@@ -22,15 +31,6 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/19972f441f9f/w3168h1655x0y458o/202612/e62e5c8c-0917-41b0-902f-870ecf85892a/der-ukrainische-praesident.webp",
           "published": "2026-12-28T19:49:54+00:00"
-        },
-        {
-          "title": "Angriff auf Kuba: Trump erhöht den Druck im Kessel von Havanna",
-          "url": "https://www.faz.net/aktuell/politik/ausland/trumps-angriffe-auf-kuba-erhoehter-druck-auf-das-regime-in-havanna-201810006.html",
-          "summary": "Dass Amerika mit den Schlägen in Havanna eine akute Bedrohung abwehren musste, ist nicht ersichtlich. Aber das Regime ist angeschlagener denn je.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/a92f7cc5247e/w8256h4313x0y754o/202612/abc8a7f9-224d-421e-be80-0548d3e2bf65/truemmer-der-von-den-us.webp",
-          "published": "2026-12-28T19:01:05+00:00"
         }
       ]
     },
@@ -38,13 +38,22 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Klimakatastrophen sollen 2026 mindestens 136 Milliarden Dollar gekostet haben",
-          "url": "https://www.spiegel.de/wissenschaft/klimakatastrophen-sollen-2026-mindestens-136-milliarden-dollar-gekostet-haben-a-4a64d158-2143-47ab-9c00-fb0304d309e9",
-          "summary": "Die Klimakrise hat ihren Preis, und er wird längst bezahlt. Dies zeigt eine Analyse der teuersten Katastrophen des vergangenen Jahres. Die tatsächlichen Kosten dürften noch sehr viel höher sein.",
+          "title": "News: USA greifen Ziele in Kuba an, Geschäfte mit KI-Apokalypse, Last-Minute-Erledigungen",
+          "url": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474",
+          "summary": "Mit dem Angriff auf Havanna hat Trump die Annäherung an Kuba zerstört – und Putin und Xi ein Argument geliefert. Mit der KI-Apokalypse lässt sich gut abkassieren. Und: zehn digitale Last-Minute-Erledigungen. Das ist die Lage am Dienstagmorgen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/6c758f76-523c-422d-83d0-d521c04e1af2_w1200_r1.778_fpx47.99_fpy50.jpg",
-          "published": "2026-12-29T01:03:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/2ae93e2b-e7d1-4cc5-9934-fcff99dcb163_w1200_r1.778_fpx55.04_fpy50.jpg",
+          "published": "2026-12-29T04:47:00+00:00"
+        },
+        {
+          "title": "SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen",
+          "url": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816",
+          "summary": "Bislang wählt der Bundestag den Regierungschef in geheimer Abstimmung. Der SPD-Politiker Dirk Wiese meint: Bürger sollten wissen, wie ihre Abgeordneten bei dieser wichtigen Personalie abstimmen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/c766bccd-9e04-442f-bc4e-0c22585345f4_w1200_r1.778_fpx53.99_fpy45.jpg",
+          "published": "2026-12-29T02:17:00+00:00"
         },
         {
           "title": "Ukraine: Spezialeinheiten sollen beim Sturm auf Aleppo in Syrien mitgekämpft haben",
@@ -54,15 +63,6 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/cb5fd3f8-57a4-48f6-a051-e93748a00950_w1200_r1.778_fpx56_fpy32.jpg",
           "published": "2026-12-28T19:25:00+00:00"
-        },
-        {
-          "title": "USA greifen Ziele in Kuba an: Drei Erkenntnisse aus Donald Trumps Pressekonferenz",
-          "url": "https://www.spiegel.de/ausland/usa-greifen-ziele-in-kuba-an-drei-erkenntnisse-aus-donald-trumps-pressekonferenz-a-d07a944a-f6e4-4323-b113-9f7e2f47878a",
-          "summary": "In seinem Privatclub Mar-a-Lago erklärt US-Präsident Trump seine Entscheidung, militärische Ziele in Kuba anzugreifen. Doch wie belastbar sind die Rechtfertigungen der Regierung? Die drei wichtigsten Erkenntnisse.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/1ad2b7f8-3c00-4a38-9d64-82b5c01aa9f6_w1200_r1.778_fpx38.66_fpy49.99.jpg",
-          "published": "2026-12-28T18:46:00+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
+          "title": "Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende",
           "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-          "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog,",
+          "summary": "In Leverkusen geht nach dem Einsturz eines Mehrfamilienhauses die Suche nach den Vermissten weiter. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog.",
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/49b28aa4-f624-4794-82ad-d42730d3f8f2/AAABor4uq4E/AAABnSSvrFg/16x9-big/leverkusen-hauseinsturz-100.jpg?width=1280",
-          "published": "2026-12-29T00:10:00+00:00"
+          "published": "2026-12-29T05:06:00+00:00"
         },
         {
-          "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-          "summary": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
+          "title": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+          "summary": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/48dfafac-f1f0-4d8a-a88f-ff9fb2b88526/AAABor6Me-U/AAABnSSvrFg/16x9-big/havanna-demonstration-100.jpg?width=1280",
-          "published": "2026-12-28T22:12:21+00:00"
+          "image": "https://images.tagesschau.de/image/cb64d0c4-6a64-49cb-8538-96242b8be875/AAABor8IOG4/AAABnSSvrFg/16x9-big/kaja-kallas-158.jpg?width=1280",
+          "published": "2026-12-29T03:18:07+00:00"
         },
         {
-          "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
-          "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
-          "summary": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+          "title": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+          "url": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+          "summary": "Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel gekürzt.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/609e5890-ddd7-419c-bb01-520c68c1c7a2/AAABor4ZAVQ/AAABnSSvrFg/16x9-big/usa-kuba-136.jpg?width=1280",
-          "published": "2026-12-28T19:02:28+00:00"
+          "image": "https://images.tagesschau.de/image/bbacbaa5-28c0-4a7d-b213-0ac35a688b15/AAABor-7Txg/AAABnSSvrFg/16x9-big/sudan-fluechtlinge-118.jpg?width=1280",
+          "published": "2026-12-29T03:12:51+00:00"
         }
       ]
     },
@@ -134,6 +134,15 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Angriff auf Kuba: Die Demokraten erhöhen den Druck, um Trump zu bremsen",
+          "url": "https://www.sueddeutsche.de/politik/havanna-trump-kongress-militaer-luftschlag-resolution-rubio-li.3602161",
+          "summary": "Der Angriff auf Kuba stößt auf Kritik – und am Sonntag tritt der neue Kongress zusammen. US-Außenminister Rubio soll sich vor den Abgeordneten erklären.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2026/12/29/a7683afa-43ff-4d87-bbdb-77e0455753fa.jpg?q=60&fm=webp&width=1200&rect=0%2C99%2C4000%2C2250",
+          "published": "2026-12-29T02:33:37+00:00"
+        },
+        {
           "title": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
           "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-li.3593852",
           "summary": "Nach dem US-Angriff auf kubanische Militäranlagen beantragten Russland und China eine Dringlichkeitssitzung in New York. Die Bundesregierung erlässt eine Reisewarnung.\nNach dem US-Angriff auf kubanische Militäranlagen hatten Russland und China eine Dringlichkeitssitzung in New …",
@@ -143,22 +152,13 @@
           "published": "2026-12-28T21:32:54+00:00"
         },
         {
-          "title": "Kuba: „Wir brauchen nicht noch eine internationale Krise“: Reaktionen auf Trumps Militärschlag",
-          "url": "https://www.sueddeutsche.de/politik/trump-kuba-militaerschlag-reaktionen-deutschland-frankreich-grossbritannien-china-russland-li.3602030",
-          "summary": "SPD und Grüne reagieren scharf auf Trumps Militärschlag in Kuba, die Union zeigt Verständnis. Iran verurteilt die Vorgehensweise des Weißen Hauses als „Gesetz des Dschungels“.",
+          "title": "US-Angriff: „Kuba war nie eine Gefahr für die USA und kann auch keine sein“",
+          "url": "https://www.sueddeutsche.de/kultur/kuba-interview-rainer-schultz-trump-li.3602117",
+          "summary": "Warum also hat Donald Trump den Hafen von Havanna bombardieren lassen? Der Historiker Rainer Schultz hat elf Jahre in der kubanischen Hauptstadt gelebt und weiß, was US-Politiker mehr als alles andere fürchten.",
           "source": "SZ",
           "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/28/5562f102-04ca-4ba3-bade-9cee835f556d.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2026-12-28T18:19:34+00:00"
-        },
-        {
-          "title": "Leverkusen: Als wäre das Haus weggesprengt worden",
-          "url": "https://www.sueddeutsche.de/panorama/leverkusen-explosion-hauseinsturz-vermisste-unglueck-li.3601878",
-          "summary": "In Leverkusen ist ein vierstöckiges Haus explodiert, und es ist nichts mehr übrig, kein Fassadenrest, keine Mauerteile, nur Trümmer. Zwei Menschen sind gestorben, mindestens zehn Menschen werden noch vermisst.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2026/12/28/646f3f7a-64e6-4b6c-95cc-e7fc78daf700.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C4000%2C2250",
-          "published": "2026-12-28T18:05:48+00:00"
+          "image": "https://www.sueddeutsche.de/2026/12/28/1ef5bd1c-da92-4b8e-aa3f-566395c2bec3.jpg?q=60&fm=webp&width=1200&rect=0%2C0%2C4000%2C2250",
+          "published": "2026-12-28T20:25:59+00:00"
         }
       ]
     }
