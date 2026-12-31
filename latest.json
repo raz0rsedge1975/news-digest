@@ -1,10 +1,28 @@
 {
-  "generated": "2026-12-31T01:16:46.630164+00:00",
-  "timestamp": "31.12.2026, 02:16:46",
+  "generated": "2026-12-31T05:16:26.650089+00:00",
+  "timestamp": "31.12.2026, 06:16:26",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
+        {
+          "title": "USA unter Trump: Kuba: Es gibt keinen formellen Dialog mit Washington",
+          "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kuba-es-gibt-keinen-formellen-dialog-mit-washington-faz-19444916.html",
+          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nUSA: Botschaft riet Amerikanern zur Ausreise aus Kuba +++ Díaz-Canel: US-Angriff wird uns nicht spalten +++ Austritt der USA aus Unesco wird wirksam +++ …",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/a04ac44178f6/w600h313x0y12o/202612/89f5fce8-ebff-4680-a7c9-49f4a2150dc6/kuubas-aussenminister-arlos.webp",
+          "published": "2026-12-31T04:55:00+00:00"
+        },
+        {
+          "title": "Liveblog Nahost: Trump erwägt laut US-Medien neue Angriffe gegen den Iran",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-trump-erwaegt-laut-us-medien-neue-angriffe-gegen-den-iran-faz-200583539.html",
+          "summary": "Wenige Tage nach dem US-Angriff auf Kuba +++ Staatsmedien: Israelische Soldaten in Ortschaft in Südsyrien vorgerückt +++ alle Entwicklungen im Liveblog",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/f0438fb21446/w3936h2056x0y288o/202612/3d9d6bd9-0ece-42a1-b62f-34ca9d9f4de7/us-praesident-donald-trump.webp",
+          "published": "2026-12-31T03:26:00+00:00"
+        },
         {
           "title": "Neujahrsansprache: Merz warnt vor dem Einfluss radikaler Kräfte",
           "url": "https://www.faz.net/aktuell/politik/inland/merz-ruft-in-neujahrsrede-zu-vertrauen-in-deutschlands-staerke-auf-201815185.html",
@@ -13,24 +31,6 @@
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/7ffc00c0bfe6/w8640h4514x0y589o/202612/49219367-65ca-40f1-aa85-6a26b6a7822d/bundeskanzler-friedrich-merz.webp",
           "published": "2026-12-30T23:00:00+00:00"
-        },
-        {
-          "title": "Kleidermüll in Chile: Wo die Mode zum Himmel stinkt",
-          "url": "https://www.faz.net/aktuell/politik/ausland/kleiderberge-in-der-atacamawueste-wo-europas-mode-endet-201759523.html",
-          "summary": "Die ausrangierten Kleider Europas sind im Norden Chiles ein gutes Geschäft. Doch ein großer Teil landet auf Müllhalden in der Atacamawüste.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/19cb7f805a36/w4032h2106x0y445o/202612/6f99e8a1-1535-45fb-acb2-d868e619083d/bolivianische-frauen-suchen.webp",
-          "published": "2026-12-30T21:34:00+00:00"
-        },
-        {
-          "title": "Wust von Vorschriften: Wie Bauvorschriften Pflegeheime in Deutschland verteuern",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/uwe-ufer-wie-bauvorschriften-pflegeheime-in-deutschland-verteuern-201802578.html",
-          "summary": "Dass Pflege heute so teuer ist, liege auch an den Bauvorschriften, sagt der Kölner Diakonie-Chef Uwe Ufer. Nordrhein-Westfalens Bauministerin Scharrenbach stimmt zu. Aber haben sie ein Gegenmittel?",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/583b255a83d9/w3000h1567x0y370o/202107/43600.0.327212653/uebertrieben-viel-platz-fuer.webp",
-          "published": "2026-12-30T19:42:17+00:00"
         }
       ]
     },
@@ -70,31 +70,31 @@
       "source": "Tagesschau",
       "headlines": [
         {
-          "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
-          "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
-          "summary": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+          "title": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
+          "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
+          "summary": "Seit 120 Jahren sinkt am Times Square in New York kurz vor Mitternacht eine leuchtende Kugel herab. Der Ball Drop ist legendär. Wer dabei sein will, braucht Geduld - und sollte vorher zur Toilette gehen. Von M. Ganslmeier.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/e1ed313b-afb0-4824-8f54-ed53d5542fd5/AAABoslJz4Q/AAABnSSvrFg/16x9-big/flucht-mittelmeer-116.jpg?width=1280",
-          "published": "2026-12-31T00:03:17+00:00"
+          "image": "https://images.tagesschau.de/image/a2b4e04e-88b2-4bdb-a690-30e663717364/AAABosocIkM/AAABnSSvrFg/16x9-big/ball-drop-new-york-100.jpg?width=1280",
+          "published": "2026-12-31T04:25:46+00:00"
         },
         {
-          "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-          "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+          "title": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+          "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+          "summary": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1280",
-          "published": "2026-12-30T23:00:35+00:00"
+          "image": "https://images.tagesschau.de/image/fc44b9d4-dac6-47ef-baae-8b8edfeba66f/AAABosmlmOA/AAABnSSvrFg/16x9-big/kuba-428.jpg?width=1280",
+          "published": "2026-12-31T04:10:29+00:00"
         },
         {
-          "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
-          "summary": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
+          "title": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+          "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+          "summary": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien. Haushalte sind ohne Strom, einige Viertel wurden evakuiert. In Pasadena wurde die traditionsreiche Neujahrsparade verschoben.",
           "source": "Tagesschau",
           "paywall": false,
-          "image": "https://images.tagesschau.de/image/1e4eea8b-ab66-4392-9284-d710dabb12dc/AAABosiS6HU/AAABnSSvrFg/16x9-big/ukraine-waffenruhe-154.jpg?width=1280",
-          "published": "2026-12-30T21:17:57+00:00"
+          "image": "https://images.tagesschau.de/image/447ac85c-e99d-49c0-b7a4-92b493444615/AAABosnd1C8/AAABnSSvrFg/16x9-big/kalifornien-unwetter-130.jpg?width=1280",
+          "published": "2026-12-31T02:44:43+00:00"
         }
       ]
     },
