@@ -1,36 +1,36 @@
 {
-  "generated": "2027-01-01T01:17:23.827060+00:00",
-  "timestamp": "01.01.2027, 02:17:23",
+  "generated": "2027-01-01T05:17:10.020058+00:00",
+  "timestamp": "01.01.2027, 06:17:10",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
+          "title": "Silvesternacht: Deutschland feiert weitgehend friedlich ins neue Jahr – Dutzende Festnahmen in Berlin",
           "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
-          "summary": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Auf der Sonnenallee in Berlin-Neukölln kommt es noch vor Mitternacht zu Festnahmen. Zu einem ungewöhnlichen Vorfall kommt es in Gelsenkirchen.",
+          "summary": "Millionen Menschen begrüßen in Deutschland feierlich und friedlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Noch vor Mitternacht nimmt die Polizei in Berlin mehr als 200 Menschen fest.",
           "source": "FAZ",
-          "paywall": true,
+          "paywall": false,
           "image": "https://media0.faz.net/image/w1200h627/9cccee99d494/w5176h2704x0y539o/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp",
-          "published": "2027-01-01T00:19:32+00:00"
+          "published": "2027-01-01T02:08:20+00:00"
         },
         {
-          "title": "Rhein-Main-Liveblog: Silvester in Frankfurt: Polizei mit 1500 Beamten im Einsatz",
-          "url": "https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-polizei-mit-1500-beamten-im-einsatz-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+          "title": "Bilder der Feierlichkeiten: Die Welt begrüßt das Jahr 2027",
+          "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html",
+          "summary": "Mit Feuerwerk und Hoffnung auf Frieden wird das neue Jahr begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen jedoch mit Sorge in die Zukunft. Die Bilder zum Jahreswechsel.",
+          "source": "FAZ",
+          "paywall": true,
+          "image": "https://media0.faz.net/image/w1200h627/85992d61d400/w9428h4926x0y679o/202612/5b2f30cc-ebce-4cde-9030-18e916baf863/sydney-war-eine-der-ersten.webp",
+          "published": "2027-01-01T01:40:28+00:00"
+        },
+        {
+          "title": "Rhein-Main-Liveblog: Böller und Raketen trotz Feuerwerkverbots am Main",
+          "url": "https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-illegale-boellerei-und-festnahmen-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
           "summary": "Was ist los in Frankfurt & Hessen? Lesen Sie aktuelle News & Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.\nGen-Z-Proteste in Frankfurt bleiben friedlich +++ Ermittlungen nach Dachstuhlbrand in Lampertheim +++ Raubüberfall mit Messer in …",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/9bb54c354b7a/w8101h4232x0y584o/69758620-c21c-44d6-b4be-df0e8594f294-_1VL8326.jpg/polizeibeamte-sichern-eine.webp",
-          "published": "2026-12-31T21:52:27+00:00"
-        },
-        {
-          "title": "Frankfurt: „Gen Z regelt“: 100 Teilnehmer bei Silvesterprotest",
-          "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-100-teilnehmer-bei-silvester-protest-in-frankfurt-201813512.html",
-          "summary": "Aus Sorge vor möglichen Ausschreitungen warnte die Bundesinitiative von „Gen Z regelt“ vor den Silvesterprotesten in Frankfurt. Doch die Demonstration bleibt friedlich – mit weit weniger Teilnehmern als erwartet.",
-          "source": "FAZ",
-          "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/5f340de49e0d/w7818h4084x0y564o/d17b5c4c-394b-4fb8-80f1-84bd06e36219-_1VL8286.jpg/der-demonstrationszug-begann.webp",
-          "published": "2026-12-31T21:37:40+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/506f30998c80/w7450h3892x0y587o/61832079-8eff-4ede-bc23-51e3c56bce9e-_1VL8468.jpg/ein-mann-zuendet-eine-rakete.webp",
+          "published": "2027-01-01T01:27:40+00:00"
         }
       ]
     },
@@ -38,22 +38,22 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "7 Fragen, die 2027 über unsere Welt entscheiden",
-          "url": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1",
-          "summary": "Die EU bangt vor der Wahl in Frankreich, dem Kreml fällt der Krieg immer schwerer, und die Republikaner suchen einen Weg aus Trumps Schatten: Wo sich 2027 die Weltlage entscheidet – und was sich schon jetzt abzeichnet.",
+          "title": "Iran-Krieg: Donald Trump wettert gegen Teheran und vertagt Angriff",
+          "url": "https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770",
+          "summary": "Zum Jahreswechsel bleibt US-Präsident Trump bei möglichen Angriffen auf Iran vage. Irans Außenminister schlägt kämpferische Töne an, hält sich jedoch einen diplomatischen Weg offen.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/7e3172ec-5f1b-4223-b786-3300d4f1a40a_w1200_r1.778_fpx59_fpy44.jpg",
-          "published": "2026-12-31T23:02:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/39afa7a7-6fbc-437d-b59a-4808cbde4276_w1200_r1.778_fpx33.33_fpy49.98.jpg",
+          "published": "2027-01-01T04:24:00+00:00"
         },
         {
-          "title": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
-          "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2",
-          "summary": "Werden die USA neue Militärschläge gegen Iran ausführen? Medienberichte über entsprechende Beratungen des US-Präsidenten mit Regierungsmitgliedern treiben den Ölpreis. Irans Außenminister verkündet derweil, die Armee seines Landes stehe »Gewehr bei Fuß«.",
+          "title": "Silvester in Deutschland: Feuerwerk und Zwischenfälle zum Jahreswechsel 2027",
+          "url": "https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10",
+          "summary": "Neujahrsfeiern von Hamburg bis Stuttgart: Volksfest und Ausnahmezustand zugleich. Die erste Bilanz fällt je nach Stadt unterschiedlich aus. In Berlin flogen Kugelbomben vom Dach, in Hamburg blieb es ruhig, im Saterland starb ein Mann.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/b1f64c31-08ee-4b27-acc5-fa5391275766_w1200_r1.778_fpx47.33_fpy45.jpg",
-          "published": "2026-12-31T21:58:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/8c02e524-809c-4465-b665-7af107e12233_w1200_r1.778_fpx37.33_fpy49.99.jpg",
+          "published": "2027-01-01T02:26:00+00:00"
         },
         {
           "title": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
@@ -72,11 +72,11 @@
         {
           "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
           "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-          "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
+          "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
           "source": "Tagesschau",
           "paywall": false,
           "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1280",
-          "published": "2027-01-01T00:45:44+00:00"
+          "published": "2027-01-01T03:17:31+00:00"
         },
         {
           "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
@@ -134,13 +134,13 @@
       "source": "SZ",
       "headlines": [
         {
-          "title": "Einsatzgeschehen an Silvester: Deutschland feiert überwiegend friedlich ins neue Jahr",
+          "title": "Einsatzgeschehen an Silvester: Deutschland feiert ins neue Jahr – mehrere Festnahmen",
           "url": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
-          "summary": "Die Silvesterfeiern verliefen fast überall ohne Zwischenfälle. Dennoch musste die Polizei vielfach einschreiten, es kam zu Festnahmen. Eine erste Bilanz.\nDie Silvesterfeiern verliefen fast überall ohne Zwischenfälle. Dennoch musste die Polizei vielfach einschreiten.",
+          "summary": "Die Silvesterfeiern verliefen weitgehend ohne Tumulte. Dennoch musste die Polizei vielfach einschreiten, es kam zu Festnahmen. Eine erste Bilanz.\nDie Silvesterfeiern verliefen fast überall ohne Zwischenfälle. Dennoch musste die Polizei vielfach einschreiten. Eine erste Bilanz.",
           "source": "SZ",
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2027/01/01/63f52daa-7ef8-4b86-a9a6-49ffb0c1f2f8.jpg?q=60&fm=webp&width=1200&rect=0%2C371%2C3568%2C2007",
-          "published": "2027-01-01T01:03:38+00:00"
+          "published": "2027-01-01T04:01:21+00:00"
         },
         {
           "title": "Silvester-Bilder: So heißt die Welt 2027 willkommen",
@@ -152,9 +152,9 @@
           "published": "2026-12-31T22:40:40+00:00"
         },
         {
-          "title": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause",
+          "title": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause und drei Tote",
           "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521",
-          "summary": "Dazu gehörten nach Angaben der Generalität 3142 Drohnenangriffe, 750 Artillerieüberfälle sowie 48 Infanterie-Angriffe. Zuvor hatte auch Russland der Ukraine Angriffe vorgeworfen.\nDazu gehörten 3.142 Drohnenangriffe, 750 Artillerieüberfälle sowie 48 Infanterie-Angriffe, listete …",
+          "summary": "Nach Angaben der Generalität kommt es zu 3142 Drohnenangriffen, 750 Artillerie- und 48 Infanterieangriffen. Zuvor hatte auch Russland der Ukraine Attacken vorgeworfen.\nDazu gehörten 3.142 Drohnenangriffe, 750 Artillerieüberfälle sowie 48 Infanterie-Angriffe, listete die …",
           "source": "SZ",
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2026/12/31/ab29ae3b-4d36-4d76-b3b7-095d4074df27.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
