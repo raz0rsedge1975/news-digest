@@ -1,36 +1,36 @@
 {
-  "generated": "2027-01-01T21:17:39.624511+00:00",
-  "timestamp": "01.01.2027, 22:17:39",
+  "generated": "2027-01-02T01:16:46.227953+00:00",
+  "timestamp": "02.01.2027, 02:16:46",
   "news": [
     {
       "source": "FAZ",
       "headlines": [
         {
-          "title": "Deutsche Inschriften: Unter dem Putz kommt das alte Breslau zum Vorschein",
-          "url": "https://www.faz.net/aktuell/politik/ausland/inschriften-polen-entdeckt-die-spuren-deutscher-vergangenheit-201787889.html",
-          "summary": "1945 sollten in Polen alle deutschen Spuren verschwinden. Nun werden sie wieder ans Tageslicht geholt. Der jungen Generation geht es auch darum, die Wurzeln ihrer Heimat zu entdecken.",
+          "title": "Liveblog Nahost: USA und Israel greifen Iran an",
+          "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html",
+          "summary": "Trump: Haben Iran mit Raketen und Drohnenangriffen getroffen +++ Iran: Vergeltungsangriffe mit Raketen begonnen +++ Israelische Armee meldet Angriffe aus Iran +++ Iranische Staatsmedien melden Explosionen in mehreren Städten +++ alle Entwicklungen im Liveblog\nTrump: Haben Iran …",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/9104702d914a/w4844h2530x0y403o/0e7479eb-3f50-48ec-8808-49cb9b0d8ecd-261204_PIL_Breslau_24.jpg/blick-auf-eine.webp",
-          "published": "2027-01-01T21:06:44+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/40f548c3274e/w6000h3135x0y589o/202701/4c9bbdf0-a4cf-4410-8a11-4a7f4153f709/die-iranische-hauptstadt.webp",
+          "published": "2027-01-01T23:31:11+00:00"
         },
         {
-          "title": "Liveblog Nahost: Briten ziehen Botschaftspersonal aus Iran ab",
-          "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-briten-ziehen-botschaftspersonal-aus-iran-ab-faz-200583539.html",
-          "summary": "London begründet Schritt mit Sicherheitslage +++ Trump tritt Spekulationen über mögliche amerikanische Militärschläge gegen Iran entgegen +++ alle Entwicklungen im Liveblog",
+          "title": "Hyperloop bekommt Teststrecke: Mit 1000 Stundenkilometern durch Deutschland",
+          "url": "https://www.faz.net/aktuell/wirtschaft/hyperloop-in-deutschland-bundesregierung-plant-teststrecke-fuer-1000-km-h-accg-201677937.html",
+          "summary": "Elon Musk hat eine Idee aufgegriffen: Menschen werden in einer Art Rohrpost durchs Land geschossen. Jetzt lässt die Bundesregierung das testen.",
           "source": "FAZ",
           "paywall": true,
-          "image": "https://media0.faz.net/image/w1200h627/2df67ea667df/w3000h1567x0y120o/201508/431.0.32738649/die-britische-botschaft-in.webp",
-          "published": "2027-01-01T18:56:56+00:00"
+          "image": "https://media0.faz.net/image/w1200h627/9d38a5f3c695/w6048h3160x0y326o/e5882f10-112a-47df-ac9c-4a08b7c19962-20261021_13-43_FR58698_TUM-Hyperloop_-Felix-Kaspar-Rosic-_FAZ-Job-201605434.jpg/in-ottobrunn-bei-muenchen.webp",
+          "published": "2027-01-01T23:05:58+00:00"
         },
         {
           "title": "USA unter Trump: US-Geheimdienste: Kuba hat Drohnenkapazitäten ausgebaut",
           "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-geheimdienste-kuba-hat-drohnenkapazitaeten-ausgebaut-faz-19444916.html",
-          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nMehrere US-Geheimdienstchefs senden Brief an Kongressmitglieder +++ Früherer kubanischer Präsident Raúl Castro wendet sich mit Botschaft an Bevölkerung …",
+          "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ\nMehrere US-Geheimdienstchefs senden Brief an Kongressmitglieder +++ USA bereiten laut Medienbericht zweite Angriffswelle auf Kuba vor +++ alle …",
           "source": "FAZ",
           "paywall": true,
           "image": "https://media0.faz.net/image/w1200h627/eb92ccdef446/w6144h3210x0y763o/202701/63fd815e-4952-4cf8-b8f9-6528e7917486/die-kubanische-seite-zeigt.webp",
-          "published": "2027-01-01T18:37:59+00:00"
+          "published": "2027-01-01T21:34:39+00:00"
         }
       ]
     },
@@ -38,13 +38,22 @@
       "source": "Spiegel",
       "headlines": [
         {
-          "title": "Israel-Gaza-Krieg: Mindestens 14 Tote nach Angriffen Israels in Gaza",
-          "url": "https://www.spiegel.de/ausland/israel-gaza-krieg-mindestens-14-tote-nach-angriffen-israels-in-gaza-a-8716be9a-9c9c-4846-abc0-ac8f3f36e4e0",
-          "summary": "Bei Luft- und Drohnenangriffen in Gaza starben mehr als ein Dutzend Personen. Israels Premierminister Gadi Eisenkot hatte zuvor angekündigt, die Hamas weiter zerschlagen zu wollen.",
+          "title": "USA und Israel greifen Iran an: Liveticker zum Krieg in Nahost",
+          "url": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2",
+          "summary": "Donald Trump hat einen gemeinsamen Militäreinsatz der USA und Israels gegen Iran verkündet. Aus mehreren Städten werden Explosionen gemeldet, Iran hat mit Vergeltungsschlägen begonnen. Die Entwicklungen in der Liveanalyse.",
           "source": "Spiegel",
           "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/d6554475-6802-48ad-8534-17cd288d5cf7_w1200_r1.778_fpx60.66_fpy54.99.jpg",
-          "published": "2027-01-01T20:25:00+00:00"
+          "image": "https://cdn.prod.www.spiegel.de/images/d5de96c0-f8f4-4769-84d8-3afa3b507409_w1200_r1.778_fpx66.67_fpy50.jpg",
+          "published": "2027-01-02T00:00:00+00:00"
+        },
+        {
+          "title": "Kuba: USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
+          "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5",
+          "summary": "Laut »Wall Street Journal« bringen die USA derzeit offensive Militärausrüstung gegen Kuba in Stellung. Der Inselstaat soll der US-Regierung zufolge nun weitreichendere Forderungen erfüllen.",
+          "source": "Spiegel",
+          "paywall": true,
+          "image": "https://cdn.prod.www.spiegel.de/images/8bc1dd59-9fc2-440c-9991-b681fcb3751c_w1200_r1.778_fpx66.67_fpy50.jpg",
+          "published": "2027-01-01T22:37:00+00:00"
         },
         {
           "title": "Politik: Das wird 2027 für Deutschland wichtig",
@@ -54,21 +63,30 @@
           "paywall": true,
           "image": "https://cdn.prod.www.spiegel.de/images/ab1c1777-8b40-445b-9a8a-e95fd645e9c0_w1200_r1.778_fpx39.34_fpy45.jpg",
           "published": "2027-01-01T20:11:00+00:00"
-        },
-        {
-          "title": "Iran-USA-Spannungen: Großbritannien zieht Botschaftspersonal aus Iran ab",
-          "url": "https://www.spiegel.de/ausland/iran-usa-spannungen-grossbritannien-zieht-botschaftspersonal-aus-iran-ab-a-8f84283d-0880-48d5-b62b-7b51396e1f0f",
-          "summary": "Wegen wachsender Spannungen zwischen den USA und Iran bringen die Briten Botschaftsmitarbeiter in Sicherheit. Trump hatte kurz zuvor Spekulationen über bevorstehende US-Schläge widersprochen.",
-          "source": "Spiegel",
-          "paywall": true,
-          "image": "https://cdn.prod.www.spiegel.de/images/5bb796ac-0a71-4536-af39-d418004ea0a9_w1200_r1.778_fpx59.32_fpy55.jpg",
-          "published": "2027-01-01T19:10:00+00:00"
         }
       ]
     },
     {
       "source": "Tagesschau",
       "headlines": [
+        {
+          "title": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+          "summary": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/24fdf3e8-fb55-4598-9155-a1d11c5b0360/AAABotPaTM8/AAABnSSvrFg/16x9-big/israel-1448.jpg?width=1280",
+          "published": "2027-01-02T01:11:45+00:00"
+        },
+        {
+          "title": "USA und Israel greifen Iran an",
+          "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+          "summary": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+          "source": "Tagesschau",
+          "paywall": false,
+          "image": "https://images.tagesschau.de/image/ef4ea26b-95b2-4806-a009-2aeb86f56425/AAABotO0xm8/AAABnSSvrFg/16x9-big/iran-usa-246.jpg?width=1280",
+          "published": "2027-01-02T00:02:49+00:00"
+        },
         {
           "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
           "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
@@ -77,24 +95,6 @@
           "paywall": false,
           "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1280",
           "published": "2027-01-01T19:52:14+00:00"
-        },
-        {
-          "title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
-          "summary": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen. Um den Verkauf heimischer E-Autos voranzubringen, will die CSU die staatliche Förderung am Produktionsstandort ausrichten.",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/edcfa4a5-0cb3-43eb-a0de-1b84369f0ee4/AAABotLFnUA/AAABnSSvrFg/16x9-big/e-auto-268.jpg?width=1280",
-          "published": "2027-01-01T19:41:36+00:00"
-        },
-        {
-          "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
-          "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
-          "summary": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
-          "source": "Tagesschau",
-          "paywall": false,
-          "image": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1280",
-          "published": "2027-01-01T17:45:53+00:00"
         }
       ]
     },
@@ -134,6 +134,24 @@
       "source": "SZ",
       "headlines": [
         {
+          "title": "Krieg in Nahost: USA und Israel greifen Iran an",
+          "url": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806",
+          "summary": "US-Präsident Donald Trump bestätigte die Luftangriffe. Der Rundfunk in Teheran berichtet von Explosionen in mehreren Landesteilen. Irans Streitkräfte starten Vergeltungsangriffe auf Israel.\nUS-Präsident Trump bestätigte die Luftangriffe.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2027/01/01/d968dbed-78a7-4c27-aae8-f78e8097f2d6.jpg?q=60&fm=webp&width=1200&rect=222%2C0%2C3556%2C2000",
+          "published": "2027-01-02T00:21:53+00:00"
+        },
+        {
+          "title": "Krieg in Nahost: Explosionen in Maschhad und Teheran",
+          "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
+          "summary": "In der iranischen Hauptstadt Teheran sind Explosionen zu hören gewesen. Iranische Staatsmedien meldeten zudem drei Explosionen in der nordöstlichen Großstadt Maschhad.",
+          "source": "SZ",
+          "paywall": true,
+          "image": "https://www.sueddeutsche.de/2027/01/01/83eb691e-8db2-4ec4-8e68-d5f5e7804a73.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
+          "published": "2027-01-01T23:21:33+00:00"
+        },
+        {
           "title": "Autofahren: Adieu, Tankrabatt. Gut, dass es dich nicht mehr gibt",
           "url": "https://www.sueddeutsche.de/meinung/kommentar-tankrabatt-benzinpreis-spritpreisdeckel-elektroauto-li.3603599",
           "summary": "Den Staat hat die Subvention an den Zapfsäulen viele Milliarden Euro gekostet, den Bürgern hat sie wenig gebracht. Viele von ihnen ziehen aus den hohen Benzinpreisen ohnehin eine viel klügere Konsequenz.\nVier Milliarden Euro für eine Entlastung von 13 Euro im Monat – die …",
@@ -141,24 +159,6 @@
           "paywall": true,
           "image": "https://www.sueddeutsche.de/2027/01/01/b3e06d65-f4d3-405b-b259-7b5fe49b53ac.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
           "published": "2027-01-01T18:40:01+00:00"
-        },
-        {
-          "title": "Krieg in Nahost: Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
-          "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
-          "summary": "Trotz des Regierungswechsels in Israel gehen die Angriffe auf den Küstenstreifen weiter. Allein in Gaza-Stadt wurden offenbar sieben Mitglieder einer Familie getötet.\nTrotz Waffenruhe und Regierungswechsel in Israel gehen die Angriffe auf den Küstenstreifen weiter.",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2027/01/01/83eb691e-8db2-4ec4-8e68-d5f5e7804a73.jpg?q=60&fm=webp&width=1200&rect=0%2C209%2C4000%2C2250",
-          "published": "2027-01-01T14:48:40+00:00"
-        },
-        {
-          "title": "Leverkusen: Manche Männer denken immer noch, Gewalt gegen Frauen stünde ihnen zu",
-          "url": "https://www.sueddeutsche.de/meinung/gewalt-gegen-frauen-femizid-leverkusen-stefanie-hubig-kommentar-li.3603596",
-          "summary": "Ein 56-Jähriger soll ein Haus in die Luft gesprengt haben, weil seine Partnerin ihn verließ. Das Denken hinter solch einem Femizid ist jahrhundertealt, ganz unabhängig von Region und Religion, von Status und Ständen.\nEin 56-Jähriger soll ein Haus gesprengt haben, um seine …",
-          "source": "SZ",
-          "paywall": true,
-          "image": "https://www.sueddeutsche.de/2027/01/01/40068374-706b-4442-992f-2a00b79e13bb.jpg?q=60&fm=webp&width=1200&rect=0%2C177%2C3376%2C1899",
-          "published": "2027-01-01T13:55:45+00:00"
         }
       ]
     }
